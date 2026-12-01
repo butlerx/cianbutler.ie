@@ -4,8 +4,8 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5490,
-      "forks": 770,
+      "stars": 5491,
+      "forks": 771,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -20,7 +20,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14027,
+      "stars": 14028,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -36,7 +36,7 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10165,
       "forks": 1123,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -44,7 +44,7 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4383,
+      "stars": 4382,
       "forks": 912,
       "language": { "name": "Python", "color": "#3572A5" }
     }
@@ -54,23 +54,23 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96295,
-      "forks": 10708,
+      "stars": 96330,
+      "forks": 10704,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37478,
-      "forks": 3226,
+      "stars": 37485,
+      "forks": 3235,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14027,
+      "stars": 14028,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -78,15 +78,15 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12754,
-      "forks": 579,
+      "stars": 12759,
+      "forks": 581,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10165,
       "forks": 1123,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -94,8 +94,8 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5490,
-      "forks": 770,
+      "stars": 5491,
+      "forks": 771,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -109,7 +109,7 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4383,
+      "stars": 4382,
       "forks": 912,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -220,88 +220,88 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/recipes",
+      "sha": "e428f938ea5eeaac6045bf06c644cd6c2cde0d7f",
+      "message": "Bump jdx/mise-action from 5.2.9 to 5.3.0",
+      "url": "https://github.com/butlerx/recipes/commit/e428f938ea5eeaac6045bf06c644cd6c2cde0d7f",
+      "date": "2026-11-30T08:41:13Z"
+    },
+    {
+      "repo": "butlerx/hugo-recipes",
+      "sha": "250fb098360f76a0b7ade4dd0508583770bee50f",
+      "message": "Use .Site.Language.Locale instead of deprecated .Site.LanguageCode",
+      "url": "https://github.com/butlerx/hugo-recipes/commit/250fb098360f76a0b7ade4dd0508583770bee50f",
+      "date": "2026-11-30T08:42:34Z"
+    },
+    {
+      "repo": "butlerx/hugo-recipes",
+      "sha": "11dd512f254dd479cbffe481a73a8499d90a1f1f",
+      "message": "Add markdown output templates for home, list and taxonomy pages",
+      "url": "https://github.com/butlerx/hugo-recipes/commit/11dd512f254dd479cbffe481a73a8499d90a1f1f",
+      "date": "2026-11-30T08:48:35Z"
+    },
+    {
+      "repo": "butlerx/hugo-recipes",
+      "sha": "6fab1d027d05b453078b643d082de1aaad906380",
+      "message": "Enable markdown output and use locale in example config",
+      "url": "https://github.com/butlerx/hugo-recipes/commit/6fab1d027d05b453078b643d082de1aaad906380",
+      "date": "2026-11-30T08:47:37Z"
+    },
+    {
+      "repo": "butlerx/hugo-recipes",
+      "sha": "86f4a123507dd5f273b2fb393a4126b4d37ea101",
+      "message": "Add markdown output template for recipe pages",
+      "url": "https://github.com/butlerx/hugo-recipes/commit/86f4a123507dd5f273b2fb393a4126b4d37ea101",
+      "date": "2026-11-30T08:46:57Z"
+    },
+    {
+      "repo": "butlerx/fosdem-video-downloader",
+      "sha": "96cab02e81d9a4234967e8ed1fdd011c1ca976ba",
+      "message": "deps(deps): bump env_logger from 0.11.11 to 0.11.12 (#18)",
+      "url": "https://github.com/butlerx/fosdem-video-downloader/commit/96cab02e81d9a4234967e8ed1fdd011c1ca976ba",
+      "date": "2026-12-01T09:39:22Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "ad1e9098cfd9832db1cf24b58a79d80c2d58ddb2",
+      "message": "make 2025 day 12 not chock CI",
+      "url": "https://github.com/butlerx/advent-of-code/commit/ad1e9098cfd9832db1cf24b58a79d80c2d58ddb2",
+      "date": "2026-12-01T09:37:04Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "a249fe537b559c90b5bdf6680462d0e2d14ec8f5",
+      "message": "2026: day 1 solution",
+      "url": "https://github.com/butlerx/advent-of-code/commit/a249fe537b559c90b5bdf6680462d0e2d14ec8f5",
+      "date": "2026-12-01T08:45:54Z"
+    },
+    {
+      "repo": "butlerx/asciify",
+      "sha": "b7cbc0bf403f1d749bbbda5cbb10147517984851",
+      "message": "ci(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.4 (#10)",
+      "url": "https://github.com/butlerx/asciify/commit/b7cbc0bf403f1d749bbbda5cbb10147517984851",
+      "date": "2026-11-30T08:55:06Z"
+    },
+    {
+      "repo": "butlerx/recipes",
+      "sha": "0ae7afc0605b1c582a7c2d5b6bb1a01e5bd8872a",
+      "message": "Publish every page as markdown via the theme's templates",
+      "url": "https://github.com/butlerx/recipes/commit/0ae7afc0605b1c582a7c2d5b6bb1a01e5bd8872a",
+      "date": "2026-11-30T08:50:48Z"
+    },
+    {
       "repo": "butlerx/invbeertory",
-      "sha": "e751c68b4f9dd9221c0cbdaf545c656d5143ac34",
-      "message": "Bump jdx/mise-action from 5.2.8 to 5.2.10 (#75)",
-      "url": "https://github.com/butlerx/invbeertory/commit/e751c68b4f9dd9221c0cbdaf545c656d5143ac34",
-      "date": "2026-11-28T10:54:08Z"
-    },
-    {
-      "repo": "butlerx/jellyfin-utils",
-      "sha": "063197d7b6488c61e5b535ca18e900554b220c60",
-      "message": "chore: bump pytest from 9.1.1 to 9.2.0 (#45)",
-      "url": "https://github.com/butlerx/jellyfin-utils/commit/063197d7b6488c61e5b535ca18e900554b220c60",
-      "date": "2026-11-28T10:28:39Z"
-    },
-    {
-      "repo": "butlerx/jellyfin-utils",
-      "sha": "8c19d909a4ddac11fc4f1961209142aec932a81d",
-      "message": "feat: add user progress and together/requested filters to user watched",
-      "url": "https://github.com/butlerx/jellyfin-utils/commit/8c19d909a4ddac11fc4f1961209142aec932a81d",
-      "date": "2026-11-25T14:06:22Z"
-    },
-    {
-      "repo": "butlerx/jellyfin-utils",
-      "sha": "ede293c08321f65422307132d241ae08f86ce4ed",
-      "message": "fix: read requester names from jellyfinUsername",
-      "url": "https://github.com/butlerx/jellyfin-utils/commit/ede293c08321f65422307132d241ae08f86ce4ed",
-      "date": "2026-11-25T14:06:21Z"
+      "sha": "82eef7c5f89650adcefbcb30c0377e9fd9a91250",
+      "message": "fix: show the 404 page for beer URLs that match no beer",
+      "url": "https://github.com/butlerx/invbeertory/commit/82eef7c5f89650adcefbcb30c0377e9fd9a91250",
+      "date": "2026-11-28T17:17:07Z"
     },
     {
       "repo": "butlerx/invbeertory",
-      "sha": "e3f0fd9a6de0e009098337fc97f932c57d02b961",
-      "message": "fix: accept html in card children",
-      "url": "https://github.com/butlerx/invbeertory/commit/e3f0fd9a6de0e009098337fc97f932c57d02b961",
-      "date": "2026-11-28T10:35:32Z"
-    },
-    {
-      "repo": "butlerx/jellyfin-utils",
-      "sha": "c15a37b73efff070de66edb8b4d3e20f3c85df38",
-      "message": "chore: bump ruff from 0.17.4 to 0.17.5 (#49)",
-      "url": "https://github.com/butlerx/jellyfin-utils/commit/c15a37b73efff070de66edb8b4d3e20f3c85df38",
-      "date": "2026-11-28T10:27:14Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "45420e45c6584f7ab155cbc175032668219a49b6",
-      "message": "fix(ci): correct zigbuild action version comment (#61)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/45420e45c6584f7ab155cbc175032668219a49b6",
-      "date": "2026-11-27T17:44:51Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "fcb71d0834849a6d3707ad939433f585ce71911d",
-      "message": "deps(deps): bump sha2 from 0.10.9 to 0.11.1 (#50)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/fcb71d0834849a6d3707ad939433f585ce71911d",
-      "date": "2026-11-27T11:17:50Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "5b80df94e9b72aaa931b839083a988521dd5f57e",
-      "message": "fix(reqwest): update lockfile features",
-      "url": "https://github.com/butlerx/travel-mapper/commit/5b80df94e9b72aaa931b839083a988521dd5f57e",
-      "date": "2026-11-27T18:02:40Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "8d9bf5f21af4117ad855e99f64efca3c2290eab7",
-      "message": "fix(quick-xml): adapt parser to 0.42 API",
-      "url": "https://github.com/butlerx/travel-mapper/commit/8d9bf5f21af4117ad855e99f64efca3c2290eab7",
-      "date": "2026-11-27T18:00:56Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "456a0e31d425d02e57bcc82972eb7d8ebae834fb",
-      "message": "fix(server): don't crash when env is not GNU coreutils (#746)",
-      "url": "https://github.com/butlerx/wetty/commit/456a0e31d425d02e57bcc82972eb7d8ebae834fb",
-      "date": "2026-11-27T07:21:21Z"
-    },
-    {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "dd895165c43c33a5f4038bbee2e57859bdbf4168",
-      "message": ":file_folder: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/dd895165c43c33a5f4038bbee2e57859bdbf4168",
-      "date": "2026-11-27T13:18:52Z"
+      "sha": "6b4437a189b75942d149c5a9da2b11b05a4c12e9",
+      "message": "fix: show an apostrophe, not \u0026#39;, on the 404 page",
+      "url": "https://github.com/butlerx/invbeertory/commit/6b4437a189b75942d149c5a9da2b11b05a4c12e9",
+      "date": "2026-11-28T17:17:06Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5804
+        "stars": 5805
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
@@ -318,7 +318,7 @@
       "bodyHTML": "## Summary\n\nFixes several inaccuracies in the Prometheus metrics and adds a metrics test suite.\n\n- **Respawn overlap:** during a graceful respawn (lifetime/RSS) the old and new worker both report to the same slot, so `worker=\"N\"` series flip between old and new values and Prometheus sees repeated counter resets. Reports now carry the worker's birth timestamp and the aggregator ignores reports from an older worker.\n- **Stale data after crash:** a crashed worker's last snapshot stayed exported until its replacement's first report. The slot is now cleared (`MetricsAggregator.clear`) before respawn.\n- **`workers_respawns_for_err`:** was incremented by 1 per crash cycle regardless of how many workers crashed; now counts each worker.\n- **`blocking_busy_cumulative`:** in GIL builds it included GIL re-acquire wait (already reported in `py_wait_cumulative`); now matches the free-threaded build semantics.\n- **`blocking_queue`:** was incremented after `send`, so a consumer could decrement first and scrapes could observe `-1`.\n- **Exposition format:** output now ends with a newline and uses `text/plain; version=0.0.4; charset=utf-8`.\n\nNote: `ipc::Message::Metrics` now carries the birth timestamp; parent and workers always run the same binary, so there's no compatibility concern.\n\n## Tests\n\nNew `tests/test_metrics.py` (10 tests, ~35s) running real servers with metrics enabled:\n\n- exposition format + all metrics present per worker (asgi/rsgi/wsgi)\n- request/connection counting (asgi/rsgi/wsgi)\n- `blocking_queue` never negative under concurrent WSGI load\n- respawn overlap never re-exposes the old worker's values (RSS-forced respawn)\n- crashed worker series is cleared then restored\n- simultaneous crashes counted per worker (in-process `_serve_loop` test)\n\nVerified the format, respawn, crash and respawn-count tests fail against the pre-fix code. Windows is skipped (metrics unavailable); respawn/crash tests are skipped on free-threaded builds.\n\n`make lint` clean; full suite: 185 passed, 4 skipped locally (macOS, CPython 3.12).\n"
     },
     {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5490 },
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5491 },
       "title": "feat: migrate WeTTY server to Rust (axum + tower + socketioxide) with napi-rs Node.js bridge",
       "url": "https://github.com/butlerx/wetty/pull/636",
       "state": "OPEN",
@@ -371,54 +371,6 @@
       "url": "https://github.com/butlerx/tower-telemetry/pull/18",
       "state": "MERGED",
       "bodyHTML": "## What\n\n- **`process-metrics` feature**: `export_process_metrics()` spawns a sampler that records the standard Prometheus process metrics every 5 seconds, via [`metrics-process`](https://crates.io/crates/metrics-process) (Linux, macOS, Windows, BSDs):\n  `process_cpu_seconds_total`, `process_resident_memory_bytes`, `process_virtual_memory_bytes`, `process_virtual_memory_max_bytes`, `process_open_fds`, `process_max_fds`, `process_threads`, `process_start_time_seconds`.\n- **`tokio_unstable` runtime metrics**: built with `RUSTFLAGS=\"--cfg tokio_unstable\"`, `export_runtime_metrics()` also records\n  `tokio_runtime_poll_duration_mean_seconds`, `_poll_duration_mean_max_seconds`, `_polls_total`, `_steals_total`, `_local_queue_depth`, `_local_queue_depth_max`, `_blocking_threads`, `_blocking_threads_idle`, `_blocking_queue_depth`. Without the cfg nothing changes.\n- **Descriptions**: the panic counter and every `tokio_runtime_*` metric are now described with a unit. StatsD has no metadata channel, so this only shows up in Prometheus `# HELP` / OTLP.\n- **CI**: a step runs the lib tests with `--cfg tokio_unstable`.\n\nLater commits pushed here after the merge (OpenTelemetry names, busy time in seconds, one sampler per process) are in the follow-up PR."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/tower-telemetry",
-        "name": "tower-telemetry",
-        "owner": "butlerx",
-        "stars": 0
-      },
-      "title": "fix: bound url.scheme and redact credentials in url.query",
-      "url": "https://github.com/butlerx/tower-telemetry/pull/15",
-      "state": "MERGED",
-      "bodyHTML": "## Problem\n\n- **Credentials in server span query strings.** `OtelTraceLayer` recorded the raw query as `url.query`, so a request with `?access_token=...` exported the credential with the span. The client layer already redacted signed-URL parameters in `url.full`, but the server side had no equivalent.\n- **Unbounded `url.scheme` metric series.** `url.scheme` came from `X-Forwarded-Proto`, or from the scheme of an absolute-form request URI, verbatim. The metric label kept any value, so each distinct value sent by an unauthenticated client created a new series.\n- **No way to extend the redacted names.** The built-in list is fixed, so an application whose own parameter names carry credentials couldn't have them redacted.\n\n## Change\n\n- `url.scheme` is `http`, `https` or `_OTHER` on server spans and metric labels, as `http.request.method` already is for methods. The bound lives in `request::scheme`, so spans and metrics agree.\n- `url.query` on the server span keeps parameter names and replaces credential values with `REDACTED`. The server span and the client's `url.full` share one built-in list: `AWSAccessKeyId`, `Signature`, `sig`, `X-Goog-Signature`, `X-Amz-Signature`, `X-Amz-Credential`, `X-Amz-Security-Token`, `access_token`, `refresh_token`, `id_token`, `token`, `api_key` and `client_secret`. Names match case-insensitively. A query with nothing to redact is borrowed, so the common case doesn't allocate.\n\n### Adding names to redact\n\nBoth hooks extend the built-in list and never replace it.\n\n- **Server:** `SpanDecorator::SENSITIVE_QUERY_KEYS`, an associated const that defaults to empty.\n\n  ```rust\n  impl SpanDecorator for ApiKeyDecorator {\n      const SENSITIVE_QUERY_KEYS: \u0026'static [\u0026'static str] = \u0026[\"x-api-key\"];\n  }\n  let layer = OtelTraceLayer::\u003cApiKeyDecorator\u003e::default();\n  ```\n\n- **Client:** `OtelClientTraceLayer::with_redacted_query_keys(keys: \u0026'static [\u0026'static str]) -\u003e RedactingClientTraceLayer`. `OtelClientTraceLayer` is unchanged, so `.layer(OtelClientTraceLayer)` still compiles. The new layer type is what carries the names.\n\n  ```rust\n  let layer = OtelClientTraceLayer::with_redacted_query_keys(\u0026[\"x-api-key\"]);\n  ```\n\nTests cover both hooks, the built-in list still applying with extras present, and case-insensitive matching.\n\n## Behaviour changes to be aware of\n\n- `url.scheme` values other than `http` and `https` now appear as `_OTHER`, on spans and metrics.\n- The client's `url.full` redacts more parameter names than before.\n- The only public additions are `SpanDecorator::SENSITIVE_QUERY_KEYS`, `OtelClientTraceLayer::with_redacted_query_keys` and the `RedactingClientTraceLayer` type. Version and CHANGELOG are untouched; release-please generates the CHANGELOG from commits.\n\n## Not included\n\n- No switch to stop recording the query entirely. Redaction removes credential values; an opt-out would be a further hook for one attribute.\n- Parameter names are matched as sent. A percent-encoded name such as `access%5Ftoken` isn't decoded before matching.\n"
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/cianbutler.ie",
-        "name": "cianbutler.ie",
-        "owner": "butlerx",
-        "stars": 1
-      },
-      "title": ":pager: fix(ci): push github data via deploy key",
-      "url": "https://github.com/butlerx/cianbutler.ie/pull/31",
-      "state": "MERGED",
-      "bodyHTML": "The default-branch ruleset blocks direct pushes from GITHUB_TOKEN.\nCheck out with a deploy key that is a ruleset bypass actor so the\nauto-commit step can push to main.\n"
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/tower-telemetry",
-        "name": "tower-telemetry",
-        "owner": "butlerx",
-        "stars": 0
-      },
-      "title": "perf!: fewer allocations per request; leave span status unset on success",
-      "url": "https://github.com/butlerx/tower-telemetry/pull/14",
-      "state": "MERGED",
-      "bodyHTML": "Measured with the new `benches/layers.rs` (criterion; one request through each layer with a Prometheus recorder and an OpenTelemetry tracer installed):\n\n| Benchmark | Before | After | Change |\n| --- | --- | --- | --- |\n| server: no layers | 543 ns | 538 ns | none |\n| server: `HttpMetricsLayer` | 2.69 µs | 2.32 µs | −14% |\n| server: `OtelTraceLayer` | 2.76 µs | 2.74 µs | none |\n| client: metrics and trace | 3.10 µs | 2.93 µs | −7% |\n| messaging: process | 1.68 µs | 1.58 µs | −17% |\n\nChanges:\n- Metric label values are static for known values (common status codes, ports 80/443, schemes, well-known messaging systems, default operation names), and `Arc`-backed for computed ones (route, host, `MetricLabels`). Each metric copies the labels, and copies are now pointer or refcount copies, not string allocations.\n- Label vectors are allocated once with room for the outcome labels.\n- `url.full` is built in one allocation.\n- **Breaking:** `SpanDecorator::on_response` no longer takes the span's `opentelemetry::Context`. Call `span.context()` when needed; `PropagatingSpanDecorator` does.\n- **Fix:** `mark_server_errors` leaves the span status unset on success instead of setting `OK`, as the conventions ask of instrumentation, and sets `error.type` on `5xx`.\n\nBEGIN_COMMIT_OVERRIDE\nperf: cheaper metric labels: static for known values, shared for computed ones\nfeat!: SpanDecorator::on_response no longer takes the span's context; call span.context() when needed\nfix: leave HTTP server span status unset on success, and set error.type on 5xx\nEND_COMMIT_OVERRIDE"
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/tower-telemetry",
-        "name": "tower-telemetry",
-        "owner": "butlerx",
-        "stars": 0
-      },
-      "title": "perf: inline small hot-path helpers and builder methods",
-      "url": "https://github.com/butlerx/tower-telemetry/pull/13",
-      "state": "MERGED",
-      "bodyHTML": "The layers' generic code (`Service::call`, the futures, the bodies) is compiled in the user's crate. Calls from it into this crate's non-generic helpers cross a crate boundary, and can't be inlined without `#[inline]` or LTO.\n\n- `#[inline]` on the small per-request helpers: header, host and port parsing, method and version names, health-check matching, label building, and `Side::is_error`.\n- `#[inline]` on the tiny public builders and accessors: the `MessagingSpan` setters, `MessagingOperation::as_str`/`span_kind`, `with_names`, `with_host_label`, and `MetricNames::durations`/`body_sizes`.\n- `server.port` labels for 80 and 443 are static strings, not a fresh allocation per request.\n\nNo behaviour change."
     }
   ]
 }
