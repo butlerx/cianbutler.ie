@@ -4,8 +4,8 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5491,
-      "forks": 771,
+      "stars": 5492,
+      "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -20,7 +20,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14028,
+      "stars": 14030,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -36,16 +36,16 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10165,
-      "forks": 1123,
+      "stars": 10167,
+      "forks": 1122,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4382,
-      "forks": 912,
+      "stars": 4383,
+      "forks": 913,
       "language": { "name": "Python", "color": "#3572A5" }
     }
   ],
@@ -54,23 +54,23 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96330,
-      "forks": 10704,
+      "stars": 96354,
+      "forks": 10705,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37485,
-      "forks": 3235,
+      "stars": 37488,
+      "forks": 3234,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14028,
+      "stars": 14030,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -78,7 +78,7 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12759,
+      "stars": 12768,
       "forks": 581,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -86,16 +86,16 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10165,
-      "forks": 1123,
+      "stars": 10167,
+      "forks": 1122,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5491,
-      "forks": 771,
+      "stars": 5492,
+      "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -109,15 +109,15 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4382,
-      "forks": 912,
+      "stars": 4383,
+      "forks": 913,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "chromebrew",
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
-      "stars": 2536,
+      "stars": 2537,
       "forks": 421,
       "language": { "name": "Ruby", "color": "#701516" }
     },
@@ -125,8 +125,8 @@
       "repo": "helm-charts",
       "user": "grafana",
       "description": "",
-      "stars": 2014,
-      "forks": 2494,
+      "stars": 2015,
+      "forks": 2493,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -165,7 +165,7 @@
       "repo": "scripts",
       "user": "weechat",
       "description": "Official scripts for WeeChat.",
-      "stars": 242,
+      "stars": 243,
       "forks": 245,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -220,6 +220,55 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/advent-of-code",
+      "sha": "02b77af0bc0631a5d08a296cca0f9209ad19cf5b",
+      "message": "2026: day 2 solution",
+      "url": "https://github.com/butlerx/advent-of-code/commit/02b77af0bc0631a5d08a296cca0f9209ad19cf5b",
+      "date": "2026-12-02T06:38:28Z"
+    },
+    {
+      "repo": "butlerx/SynologyCloudflareDDNS",
+      "sha": "1b4c2ef77e41a0954532984204b59625216fc130",
+      "message": "ci: bump astral-sh/setup-uv from 10.3.3 to 10.4.0 (#18)",
+      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/1b4c2ef77e41a0954532984204b59625216fc130",
+      "date": "2026-12-01T18:04:47Z"
+    },
+    {
+      "repo": "butlerx/SynologyCloudflareDDNS",
+      "sha": "928a1a7e7aa439bb276135bd6eb3ec882ac19b40",
+      "message": "chore: bump ruff from 0.17.5 to 0.17.6 (#19)",
+      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/928a1a7e7aa439bb276135bd6eb3ec882ac19b40",
+      "date": "2026-12-01T18:04:24Z"
+    },
+    {
+      "repo": "butlerx/fosdem-video-downloader",
+      "sha": "ed5156425e36ec6306f96bfb0271bafa98aa1caf",
+      "message": "deps(deps): bump clap from 4.6.8 to 4.6.9 in the cli-tools group (#17)",
+      "url": "https://github.com/butlerx/fosdem-video-downloader/commit/ed5156425e36ec6306f96bfb0271bafa98aa1caf",
+      "date": "2026-12-01T10:18:38Z"
+    },
+    {
+      "repo": "butlerx/SynologyCloudflareDDNS",
+      "sha": "be791f9bc204ba50819126c6838217533cfd2558",
+      "message": "chore: bump ty from 0.0.104 to 0.0.109 (#20)",
+      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/be791f9bc204ba50819126c6838217533cfd2558",
+      "date": "2026-12-01T18:03:53Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "6a74bf83f9323808760d26525a3f8c80b555a5f4",
+      "message": "2026: day 1 solution",
+      "url": "https://github.com/butlerx/advent-of-code/commit/6a74bf83f9323808760d26525a3f8c80b555a5f4",
+      "date": "2026-12-01T08:45:54Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "6a1bdd8436642c646a2e375c64589227146824b2",
+      "message": "2026: day 1 solution",
+      "url": "https://github.com/butlerx/advent-of-code/commit/6a1bdd8436642c646a2e375c64589227146824b2",
+      "date": "2026-12-01T08:45:54Z"
+    },
+    {
       "repo": "butlerx/recipes",
       "sha": "e428f938ea5eeaac6045bf06c644cd6c2cde0d7f",
       "message": "Bump jdx/mise-action from 5.2.9 to 5.3.0",
@@ -253,55 +302,6 @@
       "message": "Add markdown output template for recipe pages",
       "url": "https://github.com/butlerx/hugo-recipes/commit/86f4a123507dd5f273b2fb393a4126b4d37ea101",
       "date": "2026-11-30T08:46:57Z"
-    },
-    {
-      "repo": "butlerx/fosdem-video-downloader",
-      "sha": "96cab02e81d9a4234967e8ed1fdd011c1ca976ba",
-      "message": "deps(deps): bump env_logger from 0.11.11 to 0.11.12 (#18)",
-      "url": "https://github.com/butlerx/fosdem-video-downloader/commit/96cab02e81d9a4234967e8ed1fdd011c1ca976ba",
-      "date": "2026-12-01T09:39:22Z"
-    },
-    {
-      "repo": "butlerx/advent-of-code",
-      "sha": "ad1e9098cfd9832db1cf24b58a79d80c2d58ddb2",
-      "message": "make 2025 day 12 not chock CI",
-      "url": "https://github.com/butlerx/advent-of-code/commit/ad1e9098cfd9832db1cf24b58a79d80c2d58ddb2",
-      "date": "2026-12-01T09:37:04Z"
-    },
-    {
-      "repo": "butlerx/advent-of-code",
-      "sha": "a249fe537b559c90b5bdf6680462d0e2d14ec8f5",
-      "message": "2026: day 1 solution",
-      "url": "https://github.com/butlerx/advent-of-code/commit/a249fe537b559c90b5bdf6680462d0e2d14ec8f5",
-      "date": "2026-12-01T08:45:54Z"
-    },
-    {
-      "repo": "butlerx/asciify",
-      "sha": "b7cbc0bf403f1d749bbbda5cbb10147517984851",
-      "message": "ci(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.4 (#10)",
-      "url": "https://github.com/butlerx/asciify/commit/b7cbc0bf403f1d749bbbda5cbb10147517984851",
-      "date": "2026-11-30T08:55:06Z"
-    },
-    {
-      "repo": "butlerx/recipes",
-      "sha": "0ae7afc0605b1c582a7c2d5b6bb1a01e5bd8872a",
-      "message": "Publish every page as markdown via the theme's templates",
-      "url": "https://github.com/butlerx/recipes/commit/0ae7afc0605b1c582a7c2d5b6bb1a01e5bd8872a",
-      "date": "2026-11-30T08:50:48Z"
-    },
-    {
-      "repo": "butlerx/invbeertory",
-      "sha": "82eef7c5f89650adcefbcb30c0377e9fd9a91250",
-      "message": "fix: show the 404 page for beer URLs that match no beer",
-      "url": "https://github.com/butlerx/invbeertory/commit/82eef7c5f89650adcefbcb30c0377e9fd9a91250",
-      "date": "2026-11-28T17:17:07Z"
-    },
-    {
-      "repo": "butlerx/invbeertory",
-      "sha": "6b4437a189b75942d149c5a9da2b11b05a4c12e9",
-      "message": "fix: show an apostrophe, not \u0026#39;, on the 404 page",
-      "url": "https://github.com/butlerx/invbeertory/commit/6b4437a189b75942d149c5a9da2b11b05a4c12e9",
-      "date": "2026-11-28T17:17:06Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5805
+        "stars": 5811
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
@@ -318,7 +318,7 @@
       "bodyHTML": "## Summary\n\nFixes several inaccuracies in the Prometheus metrics and adds a metrics test suite.\n\n- **Respawn overlap:** during a graceful respawn (lifetime/RSS) the old and new worker both report to the same slot, so `worker=\"N\"` series flip between old and new values and Prometheus sees repeated counter resets. Reports now carry the worker's birth timestamp and the aggregator ignores reports from an older worker.\n- **Stale data after crash:** a crashed worker's last snapshot stayed exported until its replacement's first report. The slot is now cleared (`MetricsAggregator.clear`) before respawn.\n- **`workers_respawns_for_err`:** was incremented by 1 per crash cycle regardless of how many workers crashed; now counts each worker.\n- **`blocking_busy_cumulative`:** in GIL builds it included GIL re-acquire wait (already reported in `py_wait_cumulative`); now matches the free-threaded build semantics.\n- **`blocking_queue`:** was incremented after `send`, so a consumer could decrement first and scrapes could observe `-1`.\n- **Exposition format:** output now ends with a newline and uses `text/plain; version=0.0.4; charset=utf-8`.\n\nNote: `ipc::Message::Metrics` now carries the birth timestamp; parent and workers always run the same binary, so there's no compatibility concern.\n\n## Tests\n\nNew `tests/test_metrics.py` (10 tests, ~35s) running real servers with metrics enabled:\n\n- exposition format + all metrics present per worker (asgi/rsgi/wsgi)\n- request/connection counting (asgi/rsgi/wsgi)\n- `blocking_queue` never negative under concurrent WSGI load\n- respawn overlap never re-exposes the old worker's values (RSS-forced respawn)\n- crashed worker series is cleared then restored\n- simultaneous crashes counted per worker (in-process `_serve_loop` test)\n\nVerified the format, respawn, crash and respawn-count tests fail against the pre-fix code. Windows is skipped (metrics unavailable); respawn/crash tests are skipped on free-threaded builds.\n\n`make lint` clean; full suite: 185 passed, 4 skipped locally (macOS, CPython 3.12).\n"
     },
     {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5491 },
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5492 },
       "title": "feat: migrate WeTTY server to Rust (axum + tower + socketioxide) with napi-rs Node.js bridge",
       "url": "https://github.com/butlerx/wetty/pull/636",
       "state": "OPEN",
@@ -335,42 +335,6 @@
       "url": "https://github.com/butlerx/travel-mapper/pull/61",
       "state": "MERGED",
       "bodyHTML": "## Summary\n- Correct the taiki-e/install-action version comment to match the pinned v2.90.5 commit.\n\n## Validation\n- Pre-commit hooks pass, including zizmor."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/tower-telemetry",
-        "name": "tower-telemetry",
-        "owner": "butlerx",
-        "stars": 0
-      },
-      "title": "feat!: OpenTelemetry metric names, busy time in seconds, one runtime sampler per process",
-      "url": "https://github.com/butlerx/tower-telemetry/pull/20",
-      "state": "MERGED",
-      "bodyHTML": "## What\n\nAll metrics follow OpenTelemetry naming: dotted names, no unit or `_total` in the name, semantic convention names where they exist. Prometheus with recommended naming adds the suffixes back (`process.cpu.time` → `process_cpu_time_seconds_total`).\n\n- **Process metrics** use the semantic conventions: `process.cpu.time{cpu.mode=user|system}` (split with `getrusage` on Unix), `process.memory.usage`, `process.memory.virtual`, `process.unix.file_descriptor.count` (`process.windows.handle.count` on Windows), `process.thread.count`, `process.uptime`. Two limits not in the conventions, named in their style: `process.memory.virtual.limit`, `process.unix.file_descriptor.limit`.\n- **Runtime metrics** are named `tokio.runtime.*` in the same style.\n- **Units**: seconds, bytes, 0–1 ratios and counts, everywhere. Integer counters (`process.cpu.time`, `tokio.runtime.worker.busy.time`) keep an exact total and record whole seconds; the error is at most 1 s per `rate()` window.\n- **One runtime sampler per process**: `export_runtime_metrics()` returns `None` while one is running, since a second would double-count or overwrite the counters and the metrics have no runtime label. A new one can start once the first stops.\n- Tests fail if a process or runtime metric has no description or isn't named in its OpenTelemetry namespace.\n\n## Breaking (against 0.2.2)\n\nProcess metrics, released in 0.2.2:\n\n| Before | After |\n| --- | --- |\n| `process_cpu_seconds_total` | `process.cpu.time{cpu.mode}` |\n| `process_resident_memory_bytes` | `process.memory.usage` |\n| `process_virtual_memory_bytes` | `process.memory.virtual` |\n| `process_virtual_memory_max_bytes` | `process.memory.virtual.limit` |\n| `process_open_fds` | `process.unix.file_descriptor.count` / `process.windows.handle.count` |\n| `process_max_fds` | `process.unix.file_descriptor.limit` |\n| `process_threads` | `process.thread.count` |\n| `process_start_time_seconds` | `process.uptime` (seconds since start) |\n\nRuntime metrics:\n\n| Before | After |\n| --- | --- |\n| `tokio_runtime_workers` | `tokio.runtime.worker.count` |\n| `tokio_runtime_live_tasks` | `tokio.runtime.task.count` |\n| `tokio_runtime_global_queue_depth` | `tokio.runtime.global_queue.depth` |\n| `tokio_runtime_worker_busy_ratio` (`_max`, `_min`) | `tokio.runtime.worker.utilization` (`.max`, `.min`) |\n| `tokio_runtime_worker_busy_microseconds_total` (µs) | `tokio.runtime.worker.busy.time` (**seconds**) |\n| `tokio_runtime_worker_parks_total` | `tokio.runtime.worker.parks` |\n| `tokio_runtime_poll_duration_mean_seconds` (`_max_`) | `tokio.runtime.poll.duration.mean` (`.max`) |\n| `tokio_runtime_polls_total`, `_steals_total` | `tokio.runtime.worker.polls`, `.steals` |\n| `tokio_runtime_local_queue_depth` (`_max`) | `tokio.runtime.local_queue.depth` (`.max`) |\n| `tokio_runtime_blocking_threads` (`_idle`) | `tokio.runtime.blocking.thread.count` (`.idle.count`) |\n| `tokio_runtime_blocking_queue_depth` | `tokio.runtime.blocking.queue.depth` |\n\n`export_runtime_metrics()` returns `Option\u003cJoinHandle\u003c()\u003e\u003e` instead of `JoinHandle\u003c()\u003e`.\n\nDashboards and alerts on the old names need updating.\n\n## Testing\n\n- `cargo test --locked --all-features`, with and without `RUSTFLAGS=\"--cfg tokio_unstable\"`\n- `cargo clippy --all-features --all-targets`: clean\n- `prek run --all-files`: passes"
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/tower-telemetry",
-        "name": "tower-telemetry",
-        "owner": "butlerx",
-        "stars": 0
-      },
-      "title": "fix: redact credential query names that are percent-encoded",
-      "url": "https://github.com/butlerx/tower-telemetry/pull/17",
-      "state": "MERGED",
-      "bodyHTML": "## Problem\n\nQuery parameter names were matched as sent, so a credential whose name is percent-encoded got past redaction. `?access%5Ftoken=secret\u0026page=2` recorded `secret` in the server span's `url.query`, and the client's `url.full` had the same gap. `+` as a space and mixed-case escapes such as `ACCESS%5fTOKEN` had the same problem.\n\n## Change\n\n- Each parameter name is decoded before matching: `%XX` is that byte and `+` is a space. The built-in names and the names added through `SpanDecorator::SENSITIVE_QUERY_KEYS` or `OtelClientTraceLayer::with_redacted_query_keys` are all matched this way, still without regard to case.\n- The output keeps each name as it was sent, and only the value becomes `REDACTED`.\n- A name is decoded only when it contains `%` or `+`, so the common case still borrows and doesn't allocate.\n- An escape that isn't two hex digits, or a decoded result that isn't UTF-8, doesn't match. Such a name can't be one of the credential names, so nothing panics.\n\n## Behaviour changes\n\n- Credential names are redacted in encoded form too, on the server span and in the client's `url.full`.\n- No public API changes.\n\n## Tests\n\n- Unit (`src/request.rs`): `access%5Ftoken`, `ACCESS%5fTOKEN`, `%61ccess_token`, a user-added name written encoded, `+` as a space, a decoded name that isn't a credential left alone, and invalid escapes (`%zz`, `%5`, `%`, `%FF`, `%2`) that don't match and don't panic.\n- Server span (`tests/trace.rs`): an encoded built-in name and an encoded user-added name are redacted and kept as sent.\n- Client `url.full` (`tests/trace.rs`): an encoded built-in name is redacted.\n- README and rustdoc on the matching rules now say names are matched after percent-decoding.\n"
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/tower-telemetry",
-        "name": "tower-telemetry",
-        "owner": "butlerx",
-        "stars": 0
-      },
-      "title": "feat: process metrics, tokio_unstable runtime metrics, metric descriptions",
-      "url": "https://github.com/butlerx/tower-telemetry/pull/18",
-      "state": "MERGED",
-      "bodyHTML": "## What\n\n- **`process-metrics` feature**: `export_process_metrics()` spawns a sampler that records the standard Prometheus process metrics every 5 seconds, via [`metrics-process`](https://crates.io/crates/metrics-process) (Linux, macOS, Windows, BSDs):\n  `process_cpu_seconds_total`, `process_resident_memory_bytes`, `process_virtual_memory_bytes`, `process_virtual_memory_max_bytes`, `process_open_fds`, `process_max_fds`, `process_threads`, `process_start_time_seconds`.\n- **`tokio_unstable` runtime metrics**: built with `RUSTFLAGS=\"--cfg tokio_unstable\"`, `export_runtime_metrics()` also records\n  `tokio_runtime_poll_duration_mean_seconds`, `_poll_duration_mean_max_seconds`, `_polls_total`, `_steals_total`, `_local_queue_depth`, `_local_queue_depth_max`, `_blocking_threads`, `_blocking_threads_idle`, `_blocking_queue_depth`. Without the cfg nothing changes.\n- **Descriptions**: the panic counter and every `tokio_runtime_*` metric are now described with a unit. StatsD has no metadata channel, so this only shows up in Prometheus `# HELP` / OTLP.\n- **CI**: a step runs the lib tests with `--cfg tokio_unstable`.\n\nLater commits pushed here after the merge (OpenTelemetry names, busy time in seconds, one sampler per process) are in the follow-up PR."
     }
   ]
 }
