@@ -20,7 +20,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14030,
+      "stars": 14032,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -36,15 +36,15 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10167,
-      "forks": 1122,
+      "stars": 10166,
+      "forks": 1121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4383,
+      "stars": 4384,
       "forks": 913,
       "language": { "name": "Python", "color": "#3572A5" }
     }
@@ -54,23 +54,23 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96354,
-      "forks": 10705,
+      "stars": 96368,
+      "forks": 10709,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37488,
-      "forks": 3234,
+      "stars": 37491,
+      "forks": 3229,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14030,
+      "stars": 14032,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -78,16 +78,16 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12768,
-      "forks": 581,
+      "stars": 12780,
+      "forks": 587,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10167,
-      "forks": 1122,
+      "stars": 10166,
+      "forks": 1121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -103,13 +103,13 @@
       "user": "vegasbrianc",
       "description": "A docker-compose stack for Prometheus monitoring",
       "stars": 4552,
-      "forks": 1515
+      "forks": 1514
     },
     {
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4383,
+      "stars": 4384,
       "forks": 913,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -117,8 +117,8 @@
       "repo": "chromebrew",
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
-      "stars": 2537,
-      "forks": 421,
+      "stars": 2538,
+      "forks": 422,
       "language": { "name": "Ruby", "color": "#701516" }
     },
     {
@@ -220,6 +220,62 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/jetlag",
+      "sha": "2a17ab693409d807276428cf4bb6ee9378fcb12b",
+      "message": "ci: bump jdx/mise-action from 5.2.10 to 5.3.0 (#14)",
+      "url": "https://github.com/butlerx/jetlag/commit/2a17ab693409d807276428cf4bb6ee9378fcb12b",
+      "date": "2026-12-03T10:19:53Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "ef8e7511b12b870c9ce4f264ade0e20332b7e6e1",
+      "message": "deps(deps): bump cookie from 0.18.1 to 0.18.3 (#62)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/ef8e7511b12b870c9ce4f264ade0e20332b7e6e1",
+      "date": "2026-12-02T10:54:16Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "949b49dbb1813f32495e83f6094bfca5655d379c",
+      "message": "deps(deps): bump rand from 0.9.2 to 0.10.4 (#68)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/949b49dbb1813f32495e83f6094bfca5655d379c",
+      "date": "2026-12-02T11:04:03Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "ab9015b8d23da636ef55907d203d434efadfca6b",
+      "message": "fix: flaxy test",
+      "url": "https://github.com/butlerx/advent-of-code/commit/ab9015b8d23da636ef55907d203d434efadfca6b",
+      "date": "2026-12-02T10:07:55Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "29a2655f5954e08b94c9e82d85569d6bfa02b050",
+      "message": "deps(deps): bump uuid from 1.29.2 to 1.29.3 (#69)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/29a2655f5954e08b94c9e82d85569d6bfa02b050",
+      "date": "2026-12-02T10:50:45Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "c71369b787b7a1a8393a7e1a78ccdadeeba89879",
+      "message": "deps(deps): bump url from 2.5.8 to 2.5.9 (#73)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/c71369b787b7a1a8393a7e1a78ccdadeeba89879",
+      "date": "2026-12-02T10:48:18Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "b1ee800abe7064b78ab9b5aeac0f36ae45de268f",
+      "message": "fix: use rand::Rng for fill_bytes after rand 0.10 upgrade",
+      "url": "https://github.com/butlerx/travel-mapper/commit/b1ee800abe7064b78ab9b5aeac0f36ae45de268f",
+      "date": "2026-12-02T11:00:50Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "cdb3475a52732303dded8d788f0dc8edc9835356",
+      "message": "deps(deps): bump sqlx from 0.9.0 to 0.9.1 (#70)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/cdb3475a52732303dded8d788f0dc8edc9835356",
+      "date": "2026-12-02T10:54:29Z"
+    },
+    {
       "repo": "butlerx/advent-of-code",
       "sha": "02b77af0bc0631a5d08a296cca0f9209ad19cf5b",
       "message": "2026: day 2 solution",
@@ -246,62 +302,6 @@
       "message": "deps(deps): bump clap from 4.6.8 to 4.6.9 in the cli-tools group (#17)",
       "url": "https://github.com/butlerx/fosdem-video-downloader/commit/ed5156425e36ec6306f96bfb0271bafa98aa1caf",
       "date": "2026-12-01T10:18:38Z"
-    },
-    {
-      "repo": "butlerx/SynologyCloudflareDDNS",
-      "sha": "be791f9bc204ba50819126c6838217533cfd2558",
-      "message": "chore: bump ty from 0.0.104 to 0.0.109 (#20)",
-      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/be791f9bc204ba50819126c6838217533cfd2558",
-      "date": "2026-12-01T18:03:53Z"
-    },
-    {
-      "repo": "butlerx/advent-of-code",
-      "sha": "6a74bf83f9323808760d26525a3f8c80b555a5f4",
-      "message": "2026: day 1 solution",
-      "url": "https://github.com/butlerx/advent-of-code/commit/6a74bf83f9323808760d26525a3f8c80b555a5f4",
-      "date": "2026-12-01T08:45:54Z"
-    },
-    {
-      "repo": "butlerx/advent-of-code",
-      "sha": "6a1bdd8436642c646a2e375c64589227146824b2",
-      "message": "2026: day 1 solution",
-      "url": "https://github.com/butlerx/advent-of-code/commit/6a1bdd8436642c646a2e375c64589227146824b2",
-      "date": "2026-12-01T08:45:54Z"
-    },
-    {
-      "repo": "butlerx/recipes",
-      "sha": "e428f938ea5eeaac6045bf06c644cd6c2cde0d7f",
-      "message": "Bump jdx/mise-action from 5.2.9 to 5.3.0",
-      "url": "https://github.com/butlerx/recipes/commit/e428f938ea5eeaac6045bf06c644cd6c2cde0d7f",
-      "date": "2026-11-30T08:41:13Z"
-    },
-    {
-      "repo": "butlerx/hugo-recipes",
-      "sha": "250fb098360f76a0b7ade4dd0508583770bee50f",
-      "message": "Use .Site.Language.Locale instead of deprecated .Site.LanguageCode",
-      "url": "https://github.com/butlerx/hugo-recipes/commit/250fb098360f76a0b7ade4dd0508583770bee50f",
-      "date": "2026-11-30T08:42:34Z"
-    },
-    {
-      "repo": "butlerx/hugo-recipes",
-      "sha": "11dd512f254dd479cbffe481a73a8499d90a1f1f",
-      "message": "Add markdown output templates for home, list and taxonomy pages",
-      "url": "https://github.com/butlerx/hugo-recipes/commit/11dd512f254dd479cbffe481a73a8499d90a1f1f",
-      "date": "2026-11-30T08:48:35Z"
-    },
-    {
-      "repo": "butlerx/hugo-recipes",
-      "sha": "6fab1d027d05b453078b643d082de1aaad906380",
-      "message": "Enable markdown output and use locale in example config",
-      "url": "https://github.com/butlerx/hugo-recipes/commit/6fab1d027d05b453078b643d082de1aaad906380",
-      "date": "2026-11-30T08:47:37Z"
-    },
-    {
-      "repo": "butlerx/hugo-recipes",
-      "sha": "86f4a123507dd5f273b2fb393a4126b4d37ea101",
-      "message": "Add markdown output template for recipe pages",
-      "url": "https://github.com/butlerx/hugo-recipes/commit/86f4a123507dd5f273b2fb393a4126b4d37ea101",
-      "date": "2026-11-30T08:46:57Z"
     }
   ],
   "contributions": [
@@ -323,18 +323,6 @@
       "url": "https://github.com/butlerx/wetty/pull/636",
       "state": "OPEN",
       "bodyHTML": "Replaces the Express/Socket.IO server with a Rust crate while keeping the TypeScript browser client and CLI entry point untouched. A napi-rs native addon maintains a backward-compatible `start()` / `decorateServerWithSsh()` API. `mise` manages the mixed Rust + Node.js toolchain.\n\n## Rust crate (`crates/wetty-server/`)\n\n- **`app.rs`** — axum `Router` with tower middleware: `SecurityLayer` (CSP/X-Frame-Options), `CompressionLayer`, `ServeDir`, `TraceLayer`, prometheus `/metrics` route\n- **`socket.rs`** — socketioxide connection handler wiring PTY lifecycle to Socket.IO events\n- **`pty.rs`** — portable-pty spawner bridged to tokio channels; uses `rt.enter()` so `tokio::spawn` works correctly from OS threads\n- **`flowcontrol.rs`** — port of `TinyBuffer` (2 ms / 512 KiB flush) + `FlowControlServer` low/high watermark\n- **`command.rs`** — SSH command builder mirroring `src/server/command/`\n- **`ssl.rs`** — rustls TLS config (ring backend); supports cert/key path and Unix socket binding\n- **`lib.rs`** — napi bindings behind optional `node-binding` feature so `cargo test` links without Node.js\n\n## TypeScript shim\n\n`src/server.ts` becomes a thin wrapper — same exported signatures, delegates to the `.node` addon:\n\n```ts\nimport addon from '../build/wetty_server.node';\nexport const start: typeof addon.start = addon.start;\nexport const decorateServerWithSsh: typeof addon.decorateServerWithSsh = addon.decorateServerWithSsh;\n```\n\n**Breaking:** return type changes from `Promise\u003cSocketIO.Server\u003e` to `Promise\u003cServerHandle\u003e`. Callers that interact with the returned server instance will need to adapt.\n\n## Toolchain \u0026 build\n\n- **`.mise.toml`** — pins Node 22, Rust 1.96.0, pnpm 9.4.0; defines `build`, `test`, `lint`, `check:rust` tasks\n- **`scripts/copy-addon.sh`** — single source of truth for copying `.so`/`.dylib`/`.dll` → `build/wetty_server.node`; referenced by mise, `build.js`, and the `build:rust` npm script\n- **CI** — replaced `actions/setup-node` + `pnpm/action-setup` with `jdx/mise-action@v2`; added `cargo test` step\n\n## Tests\n\n- 48 Rust unit tests across all modules\n- 10 HTTP integration tests (`tests/app_test.rs`) — routes, security headers, redirect behaviour\n- 3 TLS integration tests (`tests/ssl_test.rs`)\n- `src/server.spec.ts` — TypeScript smoke tests for the shim"
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/travel-mapper",
-        "name": "travel-mapper",
-        "owner": "butlerx",
-        "stars": 2
-      },
-      "title": "fix(ci): correct zigbuild action version comment",
-      "url": "https://github.com/butlerx/travel-mapper/pull/61",
-      "state": "MERGED",
-      "bodyHTML": "## Summary\n- Correct the taiki-e/install-action version comment to match the pinned v2.90.5 commit.\n\n## Validation\n- Pre-commit hooks pass, including zizmor."
     }
   ]
 }
