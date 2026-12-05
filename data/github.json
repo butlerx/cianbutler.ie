@@ -20,7 +20,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14032,
+      "stars": 14031,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -37,7 +37,7 @@
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
       "stars": 10166,
-      "forks": 1121,
+      "forks": 1122,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -45,7 +45,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4384,
-      "forks": 913,
+      "forks": 914,
       "language": { "name": "Python", "color": "#3572A5" }
     }
   ],
@@ -54,23 +54,23 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96371,
-      "forks": 10709,
+      "stars": 96378,
+      "forks": 10711,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37493,
-      "forks": 3231,
+      "stars": 37500,
+      "forks": 3233,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14032,
+      "stars": 14031,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -78,7 +78,7 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12786,
+      "stars": 12791,
       "forks": 590,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -87,7 +87,7 @@
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
       "stars": 10166,
-      "forks": 1121,
+      "forks": 1122,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -110,7 +110,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4384,
-      "forks": 913,
+      "forks": 914,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -133,7 +133,7 @@
       "repo": "grafanalib",
       "user": "weaveworks",
       "description": "Python library for building Grafana dashboards",
-      "stars": 1980,
+      "stars": 1979,
       "forks": 320,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -173,7 +173,7 @@
       "repo": "hawkeye",
       "user": "fast",
       "description": "Simple license header checker and formatter, in multiple distribution forms.",
-      "stars": 189,
+      "stars": 190,
       "forks": 23,
       "language": { "name": "Rust", "color": "#dea584" }
     },
@@ -219,6 +219,27 @@
     }
   ],
   "commits": [
+    {
+      "repo": "butlerx/wetty",
+      "sha": "c2c847e425a821964d8e893342d491ffe22ce3d8",
+      "message": "chore(deps): bump all-contributors-cli from 7.0.3 to 7.0.4 (#752)",
+      "url": "https://github.com/butlerx/wetty/commit/c2c847e425a821964d8e893342d491ffe22ce3d8",
+      "date": "2026-12-04T15:23:13Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "9d8784481d451d69cad22450417daa9b5ce5f1b2",
+      "message": "2026: day 3 solution",
+      "url": "https://github.com/butlerx/advent-of-code/commit/9d8784481d451d69cad22450417daa9b5ce5f1b2",
+      "date": "2026-12-03T08:53:57Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "c9d7f55687584e53a321b87c8f00454c82a65c11",
+      "message": ":cancer: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/c9d7f55687584e53a321b87c8f00454c82a65c11",
+      "date": "2026-12-03T03:17:25Z"
+    },
     {
       "repo": "butlerx/jetlag",
       "sha": "2a17ab693409d807276428cf4bb6ee9378fcb12b",
@@ -281,27 +302,6 @@
       "message": "2026: day 2 solution",
       "url": "https://github.com/butlerx/advent-of-code/commit/02b77af0bc0631a5d08a296cca0f9209ad19cf5b",
       "date": "2026-12-02T06:38:28Z"
-    },
-    {
-      "repo": "butlerx/SynologyCloudflareDDNS",
-      "sha": "1b4c2ef77e41a0954532984204b59625216fc130",
-      "message": "ci: bump astral-sh/setup-uv from 10.3.3 to 10.4.0 (#18)",
-      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/1b4c2ef77e41a0954532984204b59625216fc130",
-      "date": "2026-12-01T18:04:47Z"
-    },
-    {
-      "repo": "butlerx/SynologyCloudflareDDNS",
-      "sha": "928a1a7e7aa439bb276135bd6eb3ec882ac19b40",
-      "message": "chore: bump ruff from 0.17.5 to 0.17.6 (#19)",
-      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/928a1a7e7aa439bb276135bd6eb3ec882ac19b40",
-      "date": "2026-12-01T18:04:24Z"
-    },
-    {
-      "repo": "butlerx/fosdem-video-downloader",
-      "sha": "ed5156425e36ec6306f96bfb0271bafa98aa1caf",
-      "message": "deps(deps): bump clap from 4.6.8 to 4.6.9 in the cli-tools group (#17)",
-      "url": "https://github.com/butlerx/fosdem-video-downloader/commit/ed5156425e36ec6306f96bfb0271bafa98aa1caf",
-      "date": "2026-12-01T10:18:38Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5813
+        "stars": 5815
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
@@ -323,6 +323,18 @@
       "url": "https://github.com/butlerx/wetty/pull/636",
       "state": "OPEN",
       "bodyHTML": "Replaces the Express/Socket.IO server with a Rust crate while keeping the TypeScript browser client and CLI entry point untouched. A napi-rs native addon maintains a backward-compatible `start()` / `decorateServerWithSsh()` API. `mise` manages the mixed Rust + Node.js toolchain.\n\n## Rust crate (`crates/wetty-server/`)\n\n- **`app.rs`** — axum `Router` with tower middleware: `SecurityLayer` (CSP/X-Frame-Options), `CompressionLayer`, `ServeDir`, `TraceLayer`, prometheus `/metrics` route\n- **`socket.rs`** — socketioxide connection handler wiring PTY lifecycle to Socket.IO events\n- **`pty.rs`** — portable-pty spawner bridged to tokio channels; uses `rt.enter()` so `tokio::spawn` works correctly from OS threads\n- **`flowcontrol.rs`** — port of `TinyBuffer` (2 ms / 512 KiB flush) + `FlowControlServer` low/high watermark\n- **`command.rs`** — SSH command builder mirroring `src/server/command/`\n- **`ssl.rs`** — rustls TLS config (ring backend); supports cert/key path and Unix socket binding\n- **`lib.rs`** — napi bindings behind optional `node-binding` feature so `cargo test` links without Node.js\n\n## TypeScript shim\n\n`src/server.ts` becomes a thin wrapper — same exported signatures, delegates to the `.node` addon:\n\n```ts\nimport addon from '../build/wetty_server.node';\nexport const start: typeof addon.start = addon.start;\nexport const decorateServerWithSsh: typeof addon.decorateServerWithSsh = addon.decorateServerWithSsh;\n```\n\n**Breaking:** return type changes from `Promise\u003cSocketIO.Server\u003e` to `Promise\u003cServerHandle\u003e`. Callers that interact with the returned server instance will need to adapt.\n\n## Toolchain \u0026 build\n\n- **`.mise.toml`** — pins Node 22, Rust 1.96.0, pnpm 9.4.0; defines `build`, `test`, `lint`, `check:rust` tasks\n- **`scripts/copy-addon.sh`** — single source of truth for copying `.so`/`.dylib`/`.dll` → `build/wetty_server.node`; referenced by mise, `build.js`, and the `build:rust` npm script\n- **CI** — replaced `actions/setup-node` + `pnpm/action-setup` with `jdx/mise-action@v2`; added `cargo test` step\n\n## Tests\n\n- 48 Rust unit tests across all modules\n- 10 HTTP integration tests (`tests/app_test.rs`) — routes, security headers, redirect behaviour\n- 3 TLS integration tests (`tests/ssl_test.rs`)\n- `src/server.spec.ts` — TypeScript smoke tests for the shim"
+    },
+    {
+      "repo": {
+        "url": "https://github.com/butlerx/invbeertory",
+        "name": "invbeertory",
+        "owner": "butlerx",
+        "stars": 4
+      },
+      "title": "fix: build Dependabot and fork PRs from the sample inventory",
+      "url": "https://github.com/butlerx/invbeertory/pull/79",
+      "state": "MERGED",
+      "bodyHTML": "Dependabot PRs (#76, #77, #78) fail the `build` job in *Deploy Site to Cloudflare Pages*:\n\n```\nError: \"SPREADSHEET_ID is set but GOOGLE_SERVICE_ACCOUNT_KEY is not\"\n```\n\nDependabot and fork runs can read repo variables but not secrets. This change passes `SPREADSHEET_ID` to *Validate inventory* and *Build Yew project* only when `GOOGLE_SERVICE_ACCOUNT_KEY` is set, so those runs build from `fixtures/inventory.sample.csv`.\n\nProduction is unchanged: *Require sheet credentials* still fails non-PR builds that are missing either value."
     }
   ]
 }
