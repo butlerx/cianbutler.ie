@@ -20,7 +20,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14031,
+      "stars": 14029,
       "forks": 1488,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -36,7 +36,7 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10166,
+      "stars": 10165,
       "forks": 1122,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -44,8 +44,8 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4384,
-      "forks": 915,
+      "stars": 4385,
+      "forks": 916,
       "language": { "name": "Python", "color": "#3572A5" }
     }
   ],
@@ -54,23 +54,23 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96392,
-      "forks": 10717,
+      "stars": 96390,
+      "forks": 10715,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37503,
-      "forks": 3237,
+      "stars": 37504,
+      "forks": 3230,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14031,
+      "stars": 14029,
       "forks": 1488,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -78,15 +78,15 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12798,
-      "forks": 590,
+      "stars": 12802,
+      "forks": 592,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10166,
+      "stars": 10165,
       "forks": 1122,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -109,8 +109,8 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4384,
-      "forks": 915,
+      "stars": 4385,
+      "forks": 916,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -126,7 +126,7 @@
       "user": "grafana",
       "description": "",
       "stars": 2014,
-      "forks": 2493,
+      "forks": 2494,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -220,88 +220,88 @@
   ],
   "commits": [
     {
-      "repo": "butlerx/hugo-recipes",
-      "sha": "0cbf5f432b573b8bd20d8dc1caa29d11285e638e",
-      "message": "Bump jdx/mise-action from 5.3.0 to 5.4.0 (#9)",
-      "url": "https://github.com/butlerx/hugo-recipes/commit/0cbf5f432b573b8bd20d8dc1caa29d11285e638e",
-      "date": "2026-12-06T10:11:48Z"
+      "repo": "butlerx/asciify",
+      "sha": "a933c513d6742fc1a30a0f56880f6b2d69f101ff",
+      "message": "ci(deps): bump github/codeql-action/autobuild from 4.39.4 to 4.39.5 (#16)",
+      "url": "https://github.com/butlerx/asciify/commit/a933c513d6742fc1a30a0f56880f6b2d69f101ff",
+      "date": "2026-12-06T06:59:28Z"
     },
     {
-      "repo": "butlerx/dotfiles",
-      "sha": "19eead3173811875ead7dce0087d5ce18800d525",
-      "message": "Merge pull request #2 from butlerx/dependabot/npm_and_yarn/cross-spawn-7.1.2",
-      "url": "https://github.com/butlerx/dotfiles/commit/19eead3173811875ead7dce0087d5ce18800d525",
-      "date": "2026-12-06T06:59:00Z"
+      "repo": "butlerx/asciify",
+      "sha": "5113012d9163324db5e3ce187d95c8934dad238b",
+      "message": "ci(deps): bump j178/prek-action from 3.1.1 to 3.1.2 (#17)",
+      "url": "https://github.com/butlerx/asciify/commit/5113012d9163324db5e3ce187d95c8934dad238b",
+      "date": "2026-12-06T06:59:16Z"
     },
     {
-      "repo": "butlerx/dotfiles",
-      "sha": "cd540469c706d6d6e248114ad5816a249d3e3852",
-      "message": "Bump cross-spawn from 7.0.6 to 7.1.2",
-      "url": "https://github.com/butlerx/dotfiles/commit/cd540469c706d6d6e248114ad5816a249d3e3852",
-      "date": "2026-12-05T18:42:00Z"
+      "repo": "butlerx/pets-configurator",
+      "sha": "b2761a9398af336fcdde346124dd99bf1ddba485",
+      "message": "build(deps): bump j178/prek-action from 3.1.1 to 3.1.2 (#70)",
+      "url": "https://github.com/butlerx/pets-configurator/commit/b2761a9398af336fcdde346124dd99bf1ddba485",
+      "date": "2026-12-07T09:51:03Z"
     },
     {
-      "repo": "butlerx/wetty",
-      "sha": "7d594ab08acb4ee826fa981dca32112c3bf82d5b",
-      "message": "chore(deps): bump @types/node from 26.6.6 to 26.6.11 in the types group across 1 directory (#750)",
-      "url": "https://github.com/butlerx/wetty/commit/7d594ab08acb4ee826fa981dca32112c3bf82d5b",
-      "date": "2026-12-04T15:27:13Z"
-    },
-    {
-      "repo": "butlerx/advent-of-code",
-      "sha": "b9e417028d20737b69ec3b58623b11a032f99ab6",
-      "message": "2026: day 4 solution",
-      "url": "https://github.com/butlerx/advent-of-code/commit/b9e417028d20737b69ec3b58623b11a032f99ab6",
-      "date": "2026-12-04T12:15:24Z"
+      "repo": "butlerx/recipes",
+      "sha": "56d3885af62c2683d446345ec4761bc23b0426e3",
+      "message": "Bump j178/prek-action from 3.1.1 to 3.1.2",
+      "url": "https://github.com/butlerx/recipes/commit/56d3885af62c2683d446345ec4761bc23b0426e3",
+      "date": "2026-12-07T09:40:09Z"
     },
     {
       "repo": "butlerx/advent-of-code",
-      "sha": "11fcea753c8b9a92ccd8f1bdb67e34f77e6c6e03",
-      "message": "use micro seconds for 2026",
-      "url": "https://github.com/butlerx/advent-of-code/commit/11fcea753c8b9a92ccd8f1bdb67e34f77e6c6e03",
-      "date": "2026-12-05T10:32:40Z"
+      "sha": "2472b7df87f3a11af08579bd2a0b96df31a91e72",
+      "message": "deps(deps): bump serde_json from 1.0.100 to 1.0.154 (#12)",
+      "url": "https://github.com/butlerx/advent-of-code/commit/2472b7df87f3a11af08579bd2a0b96df31a91e72",
+      "date": "2026-12-07T08:50:37Z"
     },
     {
       "repo": "butlerx/invbeertory",
-      "sha": "5720f0772ce021bc51e18730d24b2f9a486632ed",
-      "message": "deps(deps): bump the yew-stack group with 2 updates (#78)",
-      "url": "https://github.com/butlerx/invbeertory/commit/5720f0772ce021bc51e18730d24b2f9a486632ed",
-      "date": "2026-12-05T10:54:20Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "c2c847e425a821964d8e893342d491ffe22ce3d8",
-      "message": "chore(deps): bump all-contributors-cli from 7.0.3 to 7.0.4 (#752)",
-      "url": "https://github.com/butlerx/wetty/commit/c2c847e425a821964d8e893342d491ffe22ce3d8",
-      "date": "2026-12-04T15:23:13Z"
+      "sha": "c1ee820e3cfaace521237216841aefbfda3f1c93",
+      "message": "chore(deps): bump jdx/mise-action from 5.2.10 to 5.3.0 (#77)",
+      "url": "https://github.com/butlerx/invbeertory/commit/c1ee820e3cfaace521237216841aefbfda3f1c93",
+      "date": "2026-12-05T10:47:33Z"
     },
     {
       "repo": "butlerx/advent-of-code",
-      "sha": "9d8784481d451d69cad22450417daa9b5ce5f1b2",
-      "message": "2026: day 3 solution",
-      "url": "https://github.com/butlerx/advent-of-code/commit/9d8784481d451d69cad22450417daa9b5ce5f1b2",
-      "date": "2026-12-03T08:53:57Z"
+      "sha": "6f12e46ba36c3e766f96d0851c1a7dc667ee6484",
+      "message": "systems check mission 04",
+      "url": "https://github.com/butlerx/advent-of-code/commit/6f12e46ba36c3e766f96d0851c1a7dc667ee6484",
+      "date": "2026-12-06T19:30:50Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "668186d8321119dd87c9e590c2d90d88e62da646",
+      "message": "ci(deps): bump the codeql group with 3 updates (#749)",
+      "url": "https://github.com/butlerx/wetty/commit/668186d8321119dd87c9e590c2d90d88e62da646",
+      "date": "2026-12-04T15:24:25Z"
     },
     {
       "repo": "butlerx/cianbutler.ie",
-      "sha": "c9d7f55687584e53a321b87c8f00454c82a65c11",
-      "message": ":cancer: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/c9d7f55687584e53a321b87c8f00454c82a65c11",
-      "date": "2026-12-03T03:17:25Z"
+      "sha": "ee7f02a18315d04bf6a3ab19e38620ad29ad396f",
+      "message": ":part_alternation_mark: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/ee7f02a18315d04bf6a3ab19e38620ad29ad396f",
+      "date": "2026-12-04T15:22:50Z"
     },
     {
-      "repo": "butlerx/jetlag",
-      "sha": "2a17ab693409d807276428cf4bb6ee9378fcb12b",
-      "message": "ci: bump jdx/mise-action from 5.2.10 to 5.3.0 (#14)",
-      "url": "https://github.com/butlerx/jetlag/commit/2a17ab693409d807276428cf4bb6ee9378fcb12b",
-      "date": "2026-12-03T10:19:53Z"
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "be3de6a252ba9858fb62d23c603cd6b12bcf989c",
+      "message": "Bump jdx/mise-action from 5.2.10 to 5.3.0 (#34)",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/be3de6a252ba9858fb62d23c603cd6b12bcf989c",
+      "date": "2026-12-04T15:21:47Z"
     },
     {
-      "repo": "butlerx/travel-mapper",
-      "sha": "ef8e7511b12b870c9ce4f264ade0e20332b7e6e1",
-      "message": "deps(deps): bump cookie from 0.18.1 to 0.18.3 (#62)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/ef8e7511b12b870c9ce4f264ade0e20332b7e6e1",
-      "date": "2026-12-02T10:54:16Z"
+      "repo": "butlerx/asciify",
+      "sha": "4d9f7ec5dede0983118fd166545da2d43b29d7f5",
+      "message": "ci(deps): bump github/codeql-action/init from 4.39.4 to 4.39.5 (#15)",
+      "url": "https://github.com/butlerx/asciify/commit/4d9f7ec5dede0983118fd166545da2d43b29d7f5",
+      "date": "2026-12-06T06:59:37Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "b43812fbf4a427ca8ab0588f93c5d04fdc68aaa3",
+      "message": ":stew: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/b43812fbf4a427ca8ab0588f93c5d04fdc68aaa3",
+      "date": "2026-12-05T12:47:24Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5818
+        "stars": 5824
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
