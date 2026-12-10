@@ -4,7 +4,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5494,
+      "stars": 5495,
       "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -20,7 +20,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14031,
+      "stars": 14032,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -36,7 +36,7 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10166,
       "forks": 1122,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -44,8 +44,8 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4388,
-      "forks": 918,
+      "stars": 4387,
+      "forks": 920,
       "language": { "name": "Python", "color": "#3572A5" }
     }
   ],
@@ -54,15 +54,15 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96407,
-      "forks": 10706,
+      "stars": 96315,
+      "forks": 10701,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37519,
+      "stars": 37521,
       "forks": 3183,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -70,7 +70,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14031,
+      "stars": 14032,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -78,15 +78,15 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12807,
-      "forks": 593,
+      "stars": 12813,
+      "forks": 594,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10166,
       "forks": 1122,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -94,7 +94,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5494,
+      "stars": 5495,
       "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -103,14 +103,14 @@
       "user": "vegasbrianc",
       "description": "A docker-compose stack for Prometheus monitoring",
       "stars": 4553,
-      "forks": 1514
+      "forks": 1513
     },
     {
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4388,
-      "forks": 918,
+      "stars": 4387,
+      "forks": 920,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -125,8 +125,8 @@
       "repo": "helm-charts",
       "user": "grafana",
       "description": "",
-      "stars": 2013,
-      "forks": 2496,
+      "stars": 2015,
+      "forks": 2495,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -165,8 +165,8 @@
       "repo": "scripts",
       "user": "weechat",
       "description": "Official scripts for WeeChat.",
-      "stars": 243,
-      "forks": 245,
+      "stars": 244,
+      "forks": 246,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -214,11 +214,46 @@
       "user": "senecajs",
       "description": "User account business logic (Seneca microservice component)",
       "stars": 21,
-      "forks": 32,
+      "forks": 33,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     }
   ],
   "commits": [
+    {
+      "repo": "butlerx/SynologyCloudflareDDNS",
+      "sha": "79645d22beb363c42e5d3502115ee2f4e3dd0408",
+      "message": "chore: bump ty from 0.0.109 to 0.0.115 (#22)",
+      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/79645d22beb363c42e5d3502115ee2f4e3dd0408",
+      "date": "2026-12-09T09:39:29Z"
+    },
+    {
+      "repo": "butlerx/tower-telemetry",
+      "sha": "129cf7f8d2b60aeffb922f384abc986d493dfcc7",
+      "message": "chore(main): release 0.3.1 (#27)",
+      "url": "https://github.com/butlerx/tower-telemetry/commit/129cf7f8d2b60aeffb922f384abc986d493dfcc7",
+      "date": "2026-12-08T15:45:38Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "655b7695dd37a9214f9bebe041bff9f421c613f9",
+      "message": ":broken_heart: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/655b7695dd37a9214f9bebe041bff9f421c613f9",
+      "date": "2026-12-08T15:01:01Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "e68fe96832f04a5b76095f2a90286febb278e3a1",
+      "message": "2026: day 8 solution",
+      "url": "https://github.com/butlerx/advent-of-code/commit/e68fe96832f04a5b76095f2a90286febb278e3a1",
+      "date": "2026-12-08T11:35:23Z"
+    },
+    {
+      "repo": "butlerx/SynologyCloudflareDDNS",
+      "sha": "ebf087384443405850c3b4d827896a7c1e1447d7",
+      "message": "ci: bump j178/prek-action from 3.1.1 to 3.1.2 (#21)",
+      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/ebf087384443405850c3b4d827896a7c1e1447d7",
+      "date": "2026-12-09T09:40:36Z"
+    },
     {
       "repo": "butlerx/presentation",
       "sha": "1e6de8b931f1eeefcd98a403c32418ae605d23c1",
@@ -267,41 +302,6 @@
       "message": "build(deps): bump j178/prek-action from 3.1.1 to 3.1.2 (#34)",
       "url": "https://github.com/butlerx/hyper-tree-router/commit/4ba93c8205a075ea631ee1e3c2a485123259a813",
       "date": "2026-12-07T09:50:45Z"
-    },
-    {
-      "repo": "butlerx/presentation",
-      "sha": "3ea11c26cdb9caf745b9fb396ddcb8da7e51e850",
-      "message": "Bump j178/prek-action from 3.1.1 to 3.1.2 (#54)",
-      "url": "https://github.com/butlerx/presentation/commit/3ea11c26cdb9caf745b9fb396ddcb8da7e51e850",
-      "date": "2026-12-07T09:42:12Z"
-    },
-    {
-      "repo": "butlerx/hyper-tree-router",
-      "sha": "fb8f9340f4f7c7a90d91630461e1e52901d237d1",
-      "message": "deps(deps): bump hyper from 1.12.0 to 1.13.0 (#35)",
-      "url": "https://github.com/butlerx/hyper-tree-router/commit/fb8f9340f4f7c7a90d91630461e1e52901d237d1",
-      "date": "2026-12-07T09:37:27Z"
-    },
-    {
-      "repo": "butlerx/advent-of-code",
-      "sha": "33b1a2bb6d8d57df283a7f8099450145d23ef367",
-      "message": "deps(deps): bump regex from 1.13.1 to 1.13.2 (#13)",
-      "url": "https://github.com/butlerx/advent-of-code/commit/33b1a2bb6d8d57df283a7f8099450145d23ef367",
-      "date": "2026-12-07T08:50:17Z"
-    },
-    {
-      "repo": "butlerx/dotfiles",
-      "sha": "1b3b47cb6882fbfdae1521396ff0219089f6a1ed",
-      "message": "Merge pull request #3 from butlerx/dependabot/npm_and_yarn/multi-8d88b49781",
-      "url": "https://github.com/butlerx/dotfiles/commit/1b3b47cb6882fbfdae1521396ff0219089f6a1ed",
-      "date": "2026-12-06T10:11:41Z"
-    },
-    {
-      "repo": "butlerx/dotfiles",
-      "sha": "636fb232d5c45a12ea3cc7085931c88f70c5aa91",
-      "message": "Bump minimatch, eslint, eslint-plugin-import-x and typescript-eslint",
-      "url": "https://github.com/butlerx/dotfiles/commit/636fb232d5c45a12ea3cc7085931c88f70c5aa91",
-      "date": "2026-12-06T07:01:12Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5830
+        "stars": 5831
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
@@ -318,7 +318,7 @@
       "bodyHTML": "## Summary\n\nFixes several inaccuracies in the Prometheus metrics and adds a metrics test suite.\n\n- **Respawn overlap:** during a graceful respawn (lifetime/RSS) the old and new worker both report to the same slot, so `worker=\"N\"` series flip between old and new values and Prometheus sees repeated counter resets. Reports now carry the worker's birth timestamp and the aggregator ignores reports from an older worker.\n- **Stale data after crash:** a crashed worker's last snapshot stayed exported until its replacement's first report. The slot is now cleared (`MetricsAggregator.clear`) before respawn.\n- **`workers_respawns_for_err`:** was incremented by 1 per crash cycle regardless of how many workers crashed; now counts each worker.\n- **`blocking_busy_cumulative`:** in GIL builds it included GIL re-acquire wait (already reported in `py_wait_cumulative`); now matches the free-threaded build semantics.\n- **`blocking_queue`:** was incremented after `send`, so a consumer could decrement first and scrapes could observe `-1`.\n- **Exposition format:** output now ends with a newline and uses `text/plain; version=0.0.4; charset=utf-8`.\n\nNote: `ipc::Message::Metrics` now carries the birth timestamp; parent and workers always run the same binary, so there's no compatibility concern.\n\n## Tests\n\nNew `tests/test_metrics.py` (10 tests, ~35s) running real servers with metrics enabled:\n\n- exposition format + all metrics present per worker (asgi/rsgi/wsgi)\n- request/connection counting (asgi/rsgi/wsgi)\n- `blocking_queue` never negative under concurrent WSGI load\n- respawn overlap never re-exposes the old worker's values (RSS-forced respawn)\n- crashed worker series is cleared then restored\n- simultaneous crashes counted per worker (in-process `_serve_loop` test)\n\nVerified the format, respawn, crash and respawn-count tests fail against the pre-fix code. Windows is skipped (metrics unavailable); respawn/crash tests are skipped on free-threaded builds.\n\n`make lint` clean; full suite: 185 passed, 4 skipped locally (macOS, CPython 3.12).\n"
     },
     {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5494 },
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5495 },
       "title": "feat: migrate WeTTY server to Rust (axum + tower + socketioxide) with napi-rs Node.js bridge",
       "url": "https://github.com/butlerx/wetty/pull/636",
       "state": "OPEN",
