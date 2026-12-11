@@ -21,7 +21,7 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14032,
-      "forks": 1489,
+      "forks": 1488,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
@@ -45,7 +45,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4387,
-      "forks": 920,
+      "forks": 923,
       "language": { "name": "Python", "color": "#3572A5" }
     }
   ],
@@ -54,8 +54,8 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96315,
-      "forks": 10701,
+      "stars": 96314,
+      "forks": 10700,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
@@ -63,7 +63,7 @@
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
       "stars": 37521,
-      "forks": 3183,
+      "forks": 3186,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -71,15 +71,15 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14032,
-      "forks": 1489,
+      "forks": 1488,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12813,
-      "forks": 594,
+      "stars": 12823,
+      "forks": 596,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -102,7 +102,7 @@
       "repo": "prometheus",
       "user": "vegasbrianc",
       "description": "A docker-compose stack for Prometheus monitoring",
-      "stars": 4553,
+      "stars": 4554,
       "forks": 1513
     },
     {
@@ -110,7 +110,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4387,
-      "forks": 920,
+      "forks": 923,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -126,15 +126,15 @@
       "user": "grafana",
       "description": "",
       "stars": 2015,
-      "forks": 2495,
+      "forks": 2494,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
       "repo": "grafanalib",
       "user": "weaveworks",
       "description": "Python library for building Grafana dashboards",
-      "stars": 1979,
-      "forks": 319,
+      "stars": 1978,
+      "forks": 320,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -220,6 +220,13 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/travel-mapper",
+      "sha": "4c0a405f404bf0091485ead183140b67eebd7c08",
+      "message": "deps(deps): bump sha2 from 0.11.1 to 0.11.3 (#78)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/4c0a405f404bf0091485ead183140b67eebd7c08",
+      "date": "2026-12-10T20:25:41Z"
+    },
+    {
       "repo": "butlerx/SynologyCloudflareDDNS",
       "sha": "79645d22beb363c42e5d3502115ee2f4e3dd0408",
       "message": "chore: bump ty from 0.0.109 to 0.0.115 (#22)",
@@ -295,13 +302,6 @@
       "message": "ci: name pages artifact per run attempt so re-runs can deploy",
       "url": "https://github.com/butlerx/presentation/commit/a9bdcb92eedcd4a0bb79b4722ee35271409d6e01",
       "date": "2026-12-07T09:53:09Z"
-    },
-    {
-      "repo": "butlerx/hyper-tree-router",
-      "sha": "4ba93c8205a075ea631ee1e3c2a485123259a813",
-      "message": "build(deps): bump j178/prek-action from 3.1.1 to 3.1.2 (#34)",
-      "url": "https://github.com/butlerx/hyper-tree-router/commit/4ba93c8205a075ea631ee1e3c2a485123259a813",
-      "date": "2026-12-07T09:50:45Z"
     }
   ],
   "contributions": [
