@@ -20,7 +20,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14032,
+      "stars": 14033,
       "forks": 1488,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -54,7 +54,7 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96314,
+      "stars": 96312,
       "forks": 10700,
       "language": { "name": "Shell", "color": "#89e051" }
     },
@@ -62,7 +62,7 @@
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37521,
+      "stars": 37522,
       "forks": 3186,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -70,7 +70,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14032,
+      "stars": 14033,
       "forks": 1488,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -78,7 +78,7 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12823,
+      "stars": 12826,
       "forks": 596,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -125,7 +125,7 @@
       "repo": "helm-charts",
       "user": "grafana",
       "description": "",
-      "stars": 2015,
+      "stars": 2016,
       "forks": 2494,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
@@ -221,6 +221,13 @@
   "commits": [
     {
       "repo": "butlerx/travel-mapper",
+      "sha": "d44c6f7a571cf3366aa8e98dc55336ebda4d0f76",
+      "message": "chore(deps): bump taiki-e/install-action from 2.90.8 to 2.90.12 (#74)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/d44c6f7a571cf3366aa8e98dc55336ebda4d0f76",
+      "date": "2026-12-10T20:25:01Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
       "sha": "4c0a405f404bf0091485ead183140b67eebd7c08",
       "message": "deps(deps): bump sha2 from 0.11.1 to 0.11.3 (#78)",
       "url": "https://github.com/butlerx/travel-mapper/commit/4c0a405f404bf0091485ead183140b67eebd7c08",
@@ -295,13 +302,6 @@
       "message": "ci(deps): bump github/codeql-action/analyze from 4.39.4 to 4.39.5 (#14)",
       "url": "https://github.com/butlerx/asciify/commit/f08f15cd8e05bbe6a5b2a002cdec6ef0e51b5e4c",
       "date": "2026-12-06T06:59:45Z"
-    },
-    {
-      "repo": "butlerx/presentation",
-      "sha": "a9bdcb92eedcd4a0bb79b4722ee35271409d6e01",
-      "message": "ci: name pages artifact per run attempt so re-runs can deploy",
-      "url": "https://github.com/butlerx/presentation/commit/a9bdcb92eedcd4a0bb79b4722ee35271409d6e01",
-      "date": "2026-12-07T09:53:09Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5831
+        "stars": 5832
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
