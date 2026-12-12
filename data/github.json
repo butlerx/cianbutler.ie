@@ -37,7 +37,7 @@
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
       "stars": 10166,
-      "forks": 1122,
+      "forks": 1121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -45,7 +45,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4387,
-      "forks": 923,
+      "forks": 924,
       "language": { "name": "Python", "color": "#3572A5" }
     }
   ],
@@ -54,8 +54,8 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96312,
-      "forks": 10700,
+      "stars": 96318,
+      "forks": 10701,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
@@ -63,7 +63,7 @@
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
       "stars": 37522,
-      "forks": 3186,
+      "forks": 3187,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -78,8 +78,8 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12826,
-      "forks": 596,
+      "stars": 12831,
+      "forks": 598,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -87,7 +87,7 @@
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
       "stars": 10166,
-      "forks": 1122,
+      "forks": 1121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -103,14 +103,14 @@
       "user": "vegasbrianc",
       "description": "A docker-compose stack for Prometheus monitoring",
       "stars": 4554,
-      "forks": 1513
+      "forks": 1512
     },
     {
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4387,
-      "forks": 923,
+      "forks": 924,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -220,6 +220,69 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/jetlag",
+      "sha": "7eae40aba32434e5aa1a7045d638e54d270b0f7a",
+      "message": "refactor(storage): store notes under notes. instead of gameNotes.",
+      "url": "https://github.com/butlerx/jetlag/commit/7eae40aba32434e5aa1a7045d638e54d270b0f7a",
+      "date": "2026-12-11T13:25:49Z"
+    },
+    {
+      "repo": "butlerx/jetlag",
+      "sha": "112485e79a7f6b0bde7fc879b40db4e4b5ddfaa7",
+      "message": "feat(games): rename games",
+      "url": "https://github.com/butlerx/jetlag/commit/112485e79a7f6b0bde7fc879b40db4e4b5ddfaa7",
+      "date": "2026-12-11T13:10:28Z"
+    },
+    {
+      "repo": "butlerx/jetlag",
+      "sha": "2d6c650374f47673f47bd520be0366bbd3a61efb",
+      "message": "fix(games): make moving notes into games safe to interrupt and retry",
+      "url": "https://github.com/butlerx/jetlag/commit/2d6c650374f47673f47bd520be0366bbd3a61efb",
+      "date": "2026-12-11T13:09:02Z"
+    },
+    {
+      "repo": "butlerx/jetlag",
+      "sha": "6bb71973f0799c37eed95df3c8704c4bc297339a",
+      "message": "docs: describe multiple games and the game-scoped storage keys",
+      "url": "https://github.com/butlerx/jetlag/commit/6bb71973f0799c37eed95df3c8704c4bc297339a",
+      "date": "2026-12-11T12:37:48Z"
+    },
+    {
+      "repo": "butlerx/jetlag",
+      "sha": "ab8d093c06a49925532a03035b139e6614162c93",
+      "message": "feat: keep notes for multiple games",
+      "url": "https://github.com/butlerx/jetlag/commit/ab8d093c06a49925532a03035b139e6614162c93",
+      "date": "2026-12-11T12:37:40Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "62f73eaafe937cb005f2ee368854ed6c245651e8",
+      "message": "Bump jdx/mise-action from 5.3.0 to 5.5.0 (#35)",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/62f73eaafe937cb005f2ee368854ed6c245651e8",
+      "date": "2026-12-11T11:31:25Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "e30de13d597c6f811b37e26ac696546183b856f5",
+      "message": "2026: day 11 solution",
+      "url": "https://github.com/butlerx/advent-of-code/commit/e30de13d597c6f811b37e26ac696546183b856f5",
+      "date": "2026-12-11T10:31:40Z"
+    },
+    {
+      "repo": "butlerx/jetlag",
+      "sha": "5d89dfd9ac6824648b482f963249a78d13e87387",
+      "message": "ci: bump jdx/mise-action from 5.3.0 to 5.5.0 (#16)",
+      "url": "https://github.com/butlerx/jetlag/commit/5d89dfd9ac6824648b482f963249a78d13e87387",
+      "date": "2026-12-11T11:54:53Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "556f555b584c82597b7d74976e9a631a0e0ebbf9",
+      "message": "Bump j178/prek-action from 3.1.1 to 3.1.2 (#36)",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/556f555b584c82597b7d74976e9a631a0e0ebbf9",
+      "date": "2026-12-11T11:31:06Z"
+    },
+    {
       "repo": "butlerx/travel-mapper",
       "sha": "d44c6f7a571cf3366aa8e98dc55336ebda4d0f76",
       "message": "chore(deps): bump taiki-e/install-action from 2.90.8 to 2.90.12 (#74)",
@@ -239,69 +302,6 @@
       "message": "chore: bump ty from 0.0.109 to 0.0.115 (#22)",
       "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/79645d22beb363c42e5d3502115ee2f4e3dd0408",
       "date": "2026-12-09T09:39:29Z"
-    },
-    {
-      "repo": "butlerx/tower-telemetry",
-      "sha": "129cf7f8d2b60aeffb922f384abc986d493dfcc7",
-      "message": "chore(main): release 0.3.1 (#27)",
-      "url": "https://github.com/butlerx/tower-telemetry/commit/129cf7f8d2b60aeffb922f384abc986d493dfcc7",
-      "date": "2026-12-08T15:45:38Z"
-    },
-    {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "655b7695dd37a9214f9bebe041bff9f421c613f9",
-      "message": ":broken_heart: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/655b7695dd37a9214f9bebe041bff9f421c613f9",
-      "date": "2026-12-08T15:01:01Z"
-    },
-    {
-      "repo": "butlerx/advent-of-code",
-      "sha": "e68fe96832f04a5b76095f2a90286febb278e3a1",
-      "message": "2026: day 8 solution",
-      "url": "https://github.com/butlerx/advent-of-code/commit/e68fe96832f04a5b76095f2a90286febb278e3a1",
-      "date": "2026-12-08T11:35:23Z"
-    },
-    {
-      "repo": "butlerx/SynologyCloudflareDDNS",
-      "sha": "ebf087384443405850c3b4d827896a7c1e1447d7",
-      "message": "ci: bump j178/prek-action from 3.1.1 to 3.1.2 (#21)",
-      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/ebf087384443405850c3b4d827896a7c1e1447d7",
-      "date": "2026-12-09T09:40:36Z"
-    },
-    {
-      "repo": "butlerx/presentation",
-      "sha": "1e6de8b931f1eeefcd98a403c32418ae605d23c1",
-      "message": "Bump jdx/mise-action from 5.3.0 to 5.4.0 (#55)",
-      "url": "https://github.com/butlerx/presentation/commit/1e6de8b931f1eeefcd98a403c32418ae605d23c1",
-      "date": "2026-12-07T09:41:48Z"
-    },
-    {
-      "repo": "butlerx/pets-configurator",
-      "sha": "550e7ad318dcec90e8ca2651905817f6f54ab02c",
-      "message": "deps(deps): bump toml from 1.2.2+spec-1.1.0 to 1.2.3+spec-1.1.0 (#71)",
-      "url": "https://github.com/butlerx/pets-configurator/commit/550e7ad318dcec90e8ca2651905817f6f54ab02c",
-      "date": "2026-12-07T09:38:05Z"
-    },
-    {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "fcd6d2af7a82f388cbd9e2b4241ff244cca0b5a9",
-      "message": ":arrow_double_down: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/fcd6d2af7a82f388cbd9e2b4241ff244cca0b5a9",
-      "date": "2026-12-06T12:44:45Z"
-    },
-    {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "8fa552c81618c8115b3ca0dbf8897b604d05826f",
-      "message": ":cherries: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/8fa552c81618c8115b3ca0dbf8897b604d05826f",
-      "date": "2026-12-07T14:26:24Z"
-    },
-    {
-      "repo": "butlerx/asciify",
-      "sha": "f08f15cd8e05bbe6a5b2a002cdec6ef0e51b5e4c",
-      "message": "ci(deps): bump github/codeql-action/analyze from 4.39.4 to 4.39.5 (#14)",
-      "url": "https://github.com/butlerx/asciify/commit/f08f15cd8e05bbe6a5b2a002cdec6ef0e51b5e4c",
-      "date": "2026-12-06T06:59:45Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5832
+        "stars": 5833
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
