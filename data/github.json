@@ -20,8 +20,8 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14032,
-      "forks": 1488,
+      "stars": 14031,
+      "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
@@ -45,7 +45,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4388,
-      "forks": 925,
+      "forks": 924,
       "language": { "name": "Python", "color": "#3572A5" }
     }
   ],
@@ -54,32 +54,32 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96320,
-      "forks": 10700,
+      "stars": 96324,
+      "forks": 10698,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37492,
-      "forks": 3169,
+      "stars": 37494,
+      "forks": 3170,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14032,
-      "forks": 1488,
+      "stars": 14031,
+      "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12835,
-      "forks": 603,
+      "stars": 12839,
+      "forks": 604,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -110,7 +110,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4388,
-      "forks": 925,
+      "forks": 924,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -126,7 +126,7 @@
       "user": "grafana",
       "description": "",
       "stars": 2016,
-      "forks": 2494,
+      "forks": 2497,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -134,7 +134,7 @@
       "user": "weaveworks",
       "description": "Python library for building Grafana dashboards",
       "stars": 1978,
-      "forks": 320,
+      "forks": 321,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -150,7 +150,7 @@
       "user": "ema",
       "description": "A configuration management system for Pets, not Cattle",
       "stars": 464,
-      "forks": 8,
+      "forks": 7,
       "language": { "name": "Go", "color": "#00ADD8" }
     },
     {
@@ -220,6 +220,76 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/wetty",
+      "sha": "59e08e86edff93bc0e39458bd2c0460e70f7aeec",
+      "message": "ci: let release-please pick versions again after 5.0.0",
+      "url": "https://github.com/butlerx/wetty/commit/59e08e86edff93bc0e39458bd2c0460e70f7aeec",
+      "date": "2026-12-13T18:43:00Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "e64e2a425dd6471a8397cd1d31c3c428775fccd2",
+      "message": "chore(deps): move mocha onto patched glob and minimatch",
+      "url": "https://github.com/butlerx/wetty/commit/e64e2a425dd6471a8397cd1d31c3c428775fccd2",
+      "date": "2026-12-13T18:41:24Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "78e9eaddacf14b929eb78538ff8335a24eb26e9d",
+      "message": "chore(deps): bump the opentelemetry group with 2 updates (#761)",
+      "url": "https://github.com/butlerx/wetty/commit/78e9eaddacf14b929eb78538ff8335a24eb26e9d",
+      "date": "2026-12-13T16:37:41Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "a5aab475ee6988b156c8a45d28797552fd9c2004",
+      "message": ":date: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/a5aab475ee6988b156c8a45d28797552fd9c2004",
+      "date": "2026-12-11T11:32:24Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "932f983bae38af0bb5b4322f0e360b06e029e40f",
+      "message": "2026: day 10 solution",
+      "url": "https://github.com/butlerx/advent-of-code/commit/932f983bae38af0bb5b4322f0e360b06e029e40f",
+      "date": "2026-12-11T09:36:41Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "6fd2d285109021313bd822f09d4a5bcd094b04f5",
+      "message": "2026: day 9 solution",
+      "url": "https://github.com/butlerx/advent-of-code/commit/6fd2d285109021313bd822f09d4a5bcd094b04f5",
+      "date": "2026-12-09T07:17:36Z"
+    },
+    {
+      "repo": "butlerx/jetlag",
+      "sha": "eec5bf44102c7960e17d96cf0f124d4cf810b8fa",
+      "message": "chore: bump deps",
+      "url": "https://github.com/butlerx/jetlag/commit/eec5bf44102c7960e17d96cf0f124d4cf810b8fa",
+      "date": "2026-12-11T11:46:07Z"
+    },
+    {
+      "repo": "butlerx/jetlag",
+      "sha": "f2b59b311a3ade7caa1ad30befacf8dc1ecd217f",
+      "message": "feat: expert mode",
+      "url": "https://github.com/butlerx/jetlag/commit/f2b59b311a3ade7caa1ad30befacf8dc1ecd217f",
+      "date": "2026-12-11T11:37:09Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "9d782522ecd1557be645c4e23ff5b42dcd70f58e",
+      "message": ":pencil2: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/9d782522ecd1557be645c4e23ff5b42dcd70f58e",
+      "date": "2026-12-12T04:03:32Z"
+    },
+    {
+      "repo": "butlerx/invbeertory",
+      "sha": "35ca4088cd7066a9b8490469e3635fd43c7ccec2",
+      "message": "chore(deps): bump jdx/mise-action from 5.3.0 to 5.5.0 (#81)",
+      "url": "https://github.com/butlerx/invbeertory/commit/35ca4088cd7066a9b8490469e3635fd43c7ccec2",
+      "date": "2026-12-12T12:17:38Z"
+    },
+    {
       "repo": "butlerx/invbeertory",
       "sha": "9009102a179db9cdda89983f2f100068c1101591",
       "message": "chore(deps): bump dtolnay/rust-toolchain from 683b588c487a69d01f6c6ddf40f036ff682cc2c8 to d915a31d3cb64096b97269d1c7dd6373c82e7d31 (#80)",
@@ -232,76 +302,6 @@
       "message": "update template for last day being only one part",
       "url": "https://github.com/butlerx/advent-of-code/commit/552dedd83e3d2670b4f13af8343669b671dafc21",
       "date": "2026-12-12T10:37:14Z"
-    },
-    {
-      "repo": "butlerx/advent-of-code",
-      "sha": "9b6f3217b67e65e65381ccb6d296deda67da9b66",
-      "message": "2026: day 12 solution",
-      "url": "https://github.com/butlerx/advent-of-code/commit/9b6f3217b67e65e65381ccb6d296deda67da9b66",
-      "date": "2026-12-12T10:33:43Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "bbbe41b8fabd370cb754d207345ee1111b9e33fc",
-      "message": "deps(deps): bump metrics-exporter-prometheus from 0.18.3 to 0.19.0 (#77)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/bbbe41b8fabd370cb754d207345ee1111b9e33fc",
-      "date": "2026-12-10T20:25:22Z"
-    },
-    {
-      "repo": "butlerx/jetlag",
-      "sha": "7eae40aba32434e5aa1a7045d638e54d270b0f7a",
-      "message": "refactor(storage): store notes under notes. instead of gameNotes.",
-      "url": "https://github.com/butlerx/jetlag/commit/7eae40aba32434e5aa1a7045d638e54d270b0f7a",
-      "date": "2026-12-11T13:25:49Z"
-    },
-    {
-      "repo": "butlerx/jetlag",
-      "sha": "112485e79a7f6b0bde7fc879b40db4e4b5ddfaa7",
-      "message": "feat(games): rename games",
-      "url": "https://github.com/butlerx/jetlag/commit/112485e79a7f6b0bde7fc879b40db4e4b5ddfaa7",
-      "date": "2026-12-11T13:10:28Z"
-    },
-    {
-      "repo": "butlerx/jetlag",
-      "sha": "2d6c650374f47673f47bd520be0366bbd3a61efb",
-      "message": "fix(games): make moving notes into games safe to interrupt and retry",
-      "url": "https://github.com/butlerx/jetlag/commit/2d6c650374f47673f47bd520be0366bbd3a61efb",
-      "date": "2026-12-11T13:09:02Z"
-    },
-    {
-      "repo": "butlerx/jetlag",
-      "sha": "6bb71973f0799c37eed95df3c8704c4bc297339a",
-      "message": "docs: describe multiple games and the game-scoped storage keys",
-      "url": "https://github.com/butlerx/jetlag/commit/6bb71973f0799c37eed95df3c8704c4bc297339a",
-      "date": "2026-12-11T12:37:48Z"
-    },
-    {
-      "repo": "butlerx/jetlag",
-      "sha": "ab8d093c06a49925532a03035b139e6614162c93",
-      "message": "feat: keep notes for multiple games",
-      "url": "https://github.com/butlerx/jetlag/commit/ab8d093c06a49925532a03035b139e6614162c93",
-      "date": "2026-12-11T12:37:40Z"
-    },
-    {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "62f73eaafe937cb005f2ee368854ed6c245651e8",
-      "message": "Bump jdx/mise-action from 5.3.0 to 5.5.0 (#35)",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/62f73eaafe937cb005f2ee368854ed6c245651e8",
-      "date": "2026-12-11T11:31:25Z"
-    },
-    {
-      "repo": "butlerx/advent-of-code",
-      "sha": "e30de13d597c6f811b37e26ac696546183b856f5",
-      "message": "2026: day 11 solution",
-      "url": "https://github.com/butlerx/advent-of-code/commit/e30de13d597c6f811b37e26ac696546183b856f5",
-      "date": "2026-12-11T10:31:40Z"
-    },
-    {
-      "repo": "butlerx/jetlag",
-      "sha": "5d89dfd9ac6824648b482f963249a78d13e87387",
-      "message": "ci: bump jdx/mise-action from 5.3.0 to 5.5.0 (#16)",
-      "url": "https://github.com/butlerx/jetlag/commit/5d89dfd9ac6824648b482f963249a78d13e87387",
-      "date": "2026-12-11T11:54:53Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5837
+        "stars": 5838
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
@@ -318,10 +318,24 @@
       "bodyHTML": "## Summary\n\nFixes several inaccuracies in the Prometheus metrics and adds a metrics test suite.\n\n- **Respawn overlap:** during a graceful respawn (lifetime/RSS) the old and new worker both report to the same slot, so `worker=\"N\"` series flip between old and new values and Prometheus sees repeated counter resets. Reports now carry the worker's birth timestamp and the aggregator ignores reports from an older worker.\n- **Stale data after crash:** a crashed worker's last snapshot stayed exported until its replacement's first report. The slot is now cleared (`MetricsAggregator.clear`) before respawn.\n- **`workers_respawns_for_err`:** was incremented by 1 per crash cycle regardless of how many workers crashed; now counts each worker.\n- **`blocking_busy_cumulative`:** in GIL builds it included GIL re-acquire wait (already reported in `py_wait_cumulative`); now matches the free-threaded build semantics.\n- **`blocking_queue`:** was incremented after `send`, so a consumer could decrement first and scrapes could observe `-1`.\n- **Exposition format:** output now ends with a newline and uses `text/plain; version=0.0.4; charset=utf-8`.\n\nNote: `ipc::Message::Metrics` now carries the birth timestamp; parent and workers always run the same binary, so there's no compatibility concern.\n\n## Tests\n\nNew `tests/test_metrics.py` (10 tests, ~35s) running real servers with metrics enabled:\n\n- exposition format + all metrics present per worker (asgi/rsgi/wsgi)\n- request/connection counting (asgi/rsgi/wsgi)\n- `blocking_queue` never negative under concurrent WSGI load\n- respawn overlap never re-exposes the old worker's values (RSS-forced respawn)\n- crashed worker series is cleared then restored\n- simultaneous crashes counted per worker (in-process `_serve_loop` test)\n\nVerified the format, respawn, crash and respawn-count tests fail against the pre-fix code. Windows is skipped (metrics unavailable); respawn/crash tests are skipped on free-threaded builds.\n\n`make lint` clean; full suite: 185 passed, 4 skipped locally (macOS, CPython 3.12).\n"
     },
     {
+      "repo": { "url": "https://github.com/butlerx/glypher", "name": "glypher", "owner": "butlerx", "stars": 1 },
+      "title": "ci: auto-merge Dependabot updates and run CI on release PRs",
+      "url": "https://github.com/butlerx/glypher/pull/32",
+      "state": "MERGED",
+      "bodyHTML": "- Turns on GitHub auto-merge for Dependabot minor and patch updates. GitHub merges once the required checks pass. Major updates still need a review.\n- release-please now opens its PR with `AUTOMERGE_TOKEN` instead of `GITHUB_TOKEN`. A PR opened with `GITHUB_TOKEN` starts no workflows, so CI never ran on release PRs.\n\nBoth use a PAT, so merges to main still trigger the release workflow. Needs `AUTOMERGE_TOKEN` as both an Actions secret and a Dependabot secret."
+    },
+    {
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5495 },
+      "title": "feat(server)!: move the server to Rust as a native addon",
+      "url": "https://github.com/butlerx/wetty/pull/760",
+      "state": "MERGED",
+      "bodyHTML": "Moves WeTTY's HTTP and terminal server from TypeScript to a Rust crate (`crates/server`), loaded by the Node.js CLI\nas a napi-rs native addon, and replaces Socket.IO with a plain WebSocket plus a server-sent-events fallback for users\nbehind proxies that block WebSockets. npm users get a prebuilt addon for their platform and never build Rust.\n\n## What changes\n\n- **Server:** axum and portable-pty, laid out as `routes/`, `middleware/`, `services/`, `models/`.\n  It carries over every server fix and feature from `main`: origin checks, flow control, output batching, the login\n  prompt, ssh command building with log redaction, `env -S` detection, graceful shutdown and the security headers.\n  HTTP tracing and metrics come from `tower-telemetry`. TLS uses rustls with aws-lc-rs.\n- **Page:** the terminal page is an Askama template, checked at compile time and HTML-escaped.\n- **Transport:** a WebSocket at `{base}/ws` (binary frames for terminal bytes, JSON text frames for control). If it\n  doesn't open within 3 seconds, the client falls back to server-sent events at `{base}/events`, with input and\n  control sent as POSTs to `{base}/input` and `{base}/control`. `--transport auto|websocket|sse` (`TRANSPORT`,\n  `server.transport`) picks one. Terminal routes skip the page timeout and compression, and sit behind the origin\n  guard.\n- **Protocol:** `src/protocol/fixtures/messages.json` is the wire contract. The TypeScript tests check it against the\n  client's types, and the Rust tests parse it with the server's parsers.\n- **Publishing:** each release builds the addon for Linux (glibc and musl; x64, arm64, armv7) and macOS (x64,\n  arm64), and publishes it as `@wettyoss/wetty-\u003cplatform\u003e`. `wetty` lists those as `optionalDependencies`, so npm\n  installs only the one that matches.\n- **Container:** the Dockerfile cross-compiles the addon with cargo-zigbuild, so the arm images don't compile Rust\n  under emulation.\n- **Tooling:** the repository is a mise monorepo (the root npm package and `crates/server`). The pnpm scripts become\n  mise tasks, and CI runs those same tasks through `mise-action`. `mise run format` and `mise run lint` cover both\n  TypeScript and Rust. `mise run dev` rebuilds the addon, client and CLI\n  with watchexec. Compose files are renamed to `compose.yaml`.\n\n## Breaking changes\n\n- Socket.IO is gone. Reverse proxies must forward WebSocket upgrades on `{base}/ws` and pass `{base}/events`\n  unbuffered, instead of proxying `{base}/socket.io`. Older clients can't talk to the new server.\n- `start()` resolves to a `ServerHandle` with `close()` and `wait()`, not a Socket.IO server.\n- `decorateServerWithSsh` is removed: WeTTY no longer runs on Express. Run `start()` behind a reverse proxy instead.\n- Prometheus metric names follow OpenTelemetry conventions, except `wetty_connections`. The `nodejs_*` metrics are\n  gone.\n- SSL together with a Unix socket is refused at startup.\n- `allowIframe` now actually lets any site frame WeTTY: on `main`, helmet's default `frame-ancestors 'self'` still\n  blocked cross-origin parents. To allow specific sites instead, use the new `--frame-ancestor \u003corigin\u003e`\n  (`FRAMEANCESTORS`, `server.frameAncestors`).\n\n## Before the first release\n\nPublish each `@wettyoss/wetty-\u003cplatform\u003e` package once by hand, and add this repository as its npm trusted\npublisher. The release workflow can't publish a package that doesn't exist yet. See \"Releases\" in\n`docs/development.md`.\n\n## Testing\n\n- 106 Rust tests, including real-PTY terminal tests and integration tests over both a WebSocket and the event stream\n  (origin checks, login flow, invalid messages, session tokens, shutdown).\n- 104 TypeScript tests, including the transport's WebSocket, SSE, batching and fallback paths, and packing and\n  installing the npm tarball.\n- The built CLI smoke-tested with curl: page, WebSocket upgrade, event stream through a full session, origin refusal.\n- clippy (pedantic) clean; MSRV 1.88 checked; `cargo audit` reports no vulnerabilities.\n- Docker images for linux/amd64, arm/v7 and arm/v6 built and smoke-tested (page plus terminal handshake, before the transport change).\n- Every release addon target cross-built locally, including glibc 2.17 via zig.\n- A simulated release (wetty plus a platform package installed from tarballs) serves the page.\n"
+    },
+    {
       "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5495 },
       "title": "feat: migrate WeTTY server to Rust (axum + tower + socketioxide) with napi-rs Node.js bridge",
       "url": "https://github.com/butlerx/wetty/pull/636",
-      "state": "OPEN",
+      "state": "CLOSED",
       "bodyHTML": "Replaces the Express/Socket.IO server with a Rust crate while keeping the TypeScript browser client and CLI entry point untouched. A napi-rs native addon maintains a backward-compatible `start()` / `decorateServerWithSsh()` API. `mise` manages the mixed Rust + Node.js toolchain.\n\n## Rust crate (`crates/wetty-server/`)\n\n- **`app.rs`** — axum `Router` with tower middleware: `SecurityLayer` (CSP/X-Frame-Options), `CompressionLayer`, `ServeDir`, `TraceLayer`, prometheus `/metrics` route\n- **`socket.rs`** — socketioxide connection handler wiring PTY lifecycle to Socket.IO events\n- **`pty.rs`** — portable-pty spawner bridged to tokio channels; uses `rt.enter()` so `tokio::spawn` works correctly from OS threads\n- **`flowcontrol.rs`** — port of `TinyBuffer` (2 ms / 512 KiB flush) + `FlowControlServer` low/high watermark\n- **`command.rs`** — SSH command builder mirroring `src/server/command/`\n- **`ssl.rs`** — rustls TLS config (ring backend); supports cert/key path and Unix socket binding\n- **`lib.rs`** — napi bindings behind optional `node-binding` feature so `cargo test` links without Node.js\n\n## TypeScript shim\n\n`src/server.ts` becomes a thin wrapper — same exported signatures, delegates to the `.node` addon:\n\n```ts\nimport addon from '../build/wetty_server.node';\nexport const start: typeof addon.start = addon.start;\nexport const decorateServerWithSsh: typeof addon.decorateServerWithSsh = addon.decorateServerWithSsh;\n```\n\n**Breaking:** return type changes from `Promise\u003cSocketIO.Server\u003e` to `Promise\u003cServerHandle\u003e`. Callers that interact with the returned server instance will need to adapt.\n\n## Toolchain \u0026 build\n\n- **`.mise.toml`** — pins Node 22, Rust 1.96.0, pnpm 9.4.0; defines `build`, `test`, `lint`, `check:rust` tasks\n- **`scripts/copy-addon.sh`** — single source of truth for copying `.so`/`.dylib`/`.dll` → `build/wetty_server.node`; referenced by mise, `build.js`, and the `build:rust` npm script\n- **CI** — replaced `actions/setup-node` + `pnpm/action-setup` with `jdx/mise-action@v2`; added `cargo test` step\n\n## Tests\n\n- 48 Rust unit tests across all modules\n- 10 HTTP integration tests (`tests/app_test.rs`) — routes, security headers, redirect behaviour\n- 3 TLS integration tests (`tests/ssl_test.rs`)\n- `src/server.spec.ts` — TypeScript smoke tests for the shim"
     },
     {
@@ -347,18 +361,6 @@
       "url": "https://github.com/butlerx/travel-mapper/pull/61",
       "state": "MERGED",
       "bodyHTML": "## Summary\n- Correct the taiki-e/install-action version comment to match the pinned v2.90.5 commit.\n\n## Validation\n- Pre-commit hooks pass, including zizmor."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/tower-telemetry",
-        "name": "tower-telemetry",
-        "owner": "butlerx",
-        "stars": 0
-      },
-      "title": "feat!: OpenTelemetry metric names, busy time in seconds, one runtime sampler per process",
-      "url": "https://github.com/butlerx/tower-telemetry/pull/20",
-      "state": "MERGED",
-      "bodyHTML": "## What\n\nAll metrics follow OpenTelemetry naming: dotted names, no unit or `_total` in the name, semantic convention names where they exist. Prometheus with recommended naming adds the suffixes back (`process.cpu.time` → `process_cpu_time_seconds_total`).\n\n- **Process metrics** use the semantic conventions: `process.cpu.time{cpu.mode=user|system}` (split with `getrusage` on Unix), `process.memory.usage`, `process.memory.virtual`, `process.unix.file_descriptor.count` (`process.windows.handle.count` on Windows), `process.thread.count`, `process.uptime`. Two limits not in the conventions, named in their style: `process.memory.virtual.limit`, `process.unix.file_descriptor.limit`.\n- **Runtime metrics** are named `tokio.runtime.*` in the same style.\n- **Units**: seconds, bytes, 0–1 ratios and counts, everywhere. Integer counters (`process.cpu.time`, `tokio.runtime.worker.busy.time`) keep an exact total and record whole seconds; the error is at most 1 s per `rate()` window.\n- **One runtime sampler per process**: `export_runtime_metrics()` returns `None` while one is running, since a second would double-count or overwrite the counters and the metrics have no runtime label. A new one can start once the first stops.\n- Tests fail if a process or runtime metric has no description or isn't named in its OpenTelemetry namespace.\n\n## Breaking (against 0.2.2)\n\nProcess metrics, released in 0.2.2:\n\n| Before | After |\n| --- | --- |\n| `process_cpu_seconds_total` | `process.cpu.time{cpu.mode}` |\n| `process_resident_memory_bytes` | `process.memory.usage` |\n| `process_virtual_memory_bytes` | `process.memory.virtual` |\n| `process_virtual_memory_max_bytes` | `process.memory.virtual.limit` |\n| `process_open_fds` | `process.unix.file_descriptor.count` / `process.windows.handle.count` |\n| `process_max_fds` | `process.unix.file_descriptor.limit` |\n| `process_threads` | `process.thread.count` |\n| `process_start_time_seconds` | `process.uptime` (seconds since start) |\n\nRuntime metrics:\n\n| Before | After |\n| --- | --- |\n| `tokio_runtime_workers` | `tokio.runtime.worker.count` |\n| `tokio_runtime_live_tasks` | `tokio.runtime.task.count` |\n| `tokio_runtime_global_queue_depth` | `tokio.runtime.global_queue.depth` |\n| `tokio_runtime_worker_busy_ratio` (`_max`, `_min`) | `tokio.runtime.worker.utilization` (`.max`, `.min`) |\n| `tokio_runtime_worker_busy_microseconds_total` (µs) | `tokio.runtime.worker.busy.time` (**seconds**) |\n| `tokio_runtime_worker_parks_total` | `tokio.runtime.worker.parks` |\n| `tokio_runtime_poll_duration_mean_seconds` (`_max_`) | `tokio.runtime.poll.duration.mean` (`.max`) |\n| `tokio_runtime_polls_total`, `_steals_total` | `tokio.runtime.worker.polls`, `.steals` |\n| `tokio_runtime_local_queue_depth` (`_max`) | `tokio.runtime.local_queue.depth` (`.max`) |\n| `tokio_runtime_blocking_threads` (`_idle`) | `tokio.runtime.blocking.thread.count` (`.idle.count`) |\n| `tokio_runtime_blocking_queue_depth` | `tokio.runtime.blocking.queue.depth` |\n\n`export_runtime_metrics()` returns `Option\u003cJoinHandle\u003c()\u003e\u003e` instead of `JoinHandle\u003c()\u003e`.\n\nDashboards and alerts on the old names need updating.\n\n## Testing\n\n- `cargo test --locked --all-features`, with and without `RUSTFLAGS=\"--cfg tokio_unstable\"`\n- `cargo clippy --all-features --all-targets`: clean\n- `prek run --all-files`: passes"
     }
   ]
 }
