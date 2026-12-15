@@ -4,7 +4,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5495,
+      "stars": 5496,
       "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -28,7 +28,7 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10165,
+      "stars": 10164,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -36,15 +36,15 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4388,
-      "forks": 925,
+      "stars": 4389,
+      "forks": 926,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5838,
+      "stars": 5839,
       "forks": 192,
       "language": { "name": "Rust", "color": "#dea584" }
     }
@@ -54,16 +54,16 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96327,
-      "forks": 10698,
+      "stars": 96343,
+      "forks": 10700,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37497,
-      "forks": 3170,
+      "stars": 37505,
+      "forks": 3176,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -78,15 +78,15 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12840,
-      "forks": 607,
+      "stars": 12845,
+      "forks": 608,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10165,
+      "stars": 10164,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -94,7 +94,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5495,
+      "stars": 5496,
       "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -109,15 +109,15 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4388,
-      "forks": 925,
+      "stars": 4389,
+      "forks": 926,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "chromebrew",
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
-      "stars": 2537,
+      "stars": 2536,
       "forks": 424,
       "language": { "name": "Ruby", "color": "#701516" }
     },
@@ -126,7 +126,7 @@
       "user": "grafana",
       "description": "",
       "stars": 2016,
-      "forks": 2497,
+      "forks": 2498,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -220,186 +220,102 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/wetty",
+      "sha": "5476acc0ec390a9e70ac24d2008fa61f75e069f1",
+      "message": "ci: drop the CodeQL workflow for default setup",
+      "url": "https://github.com/butlerx/wetty/commit/5476acc0ec390a9e70ac24d2008fa61f75e069f1",
+      "date": "2026-12-13T20:10:31Z"
+    },
+    {
+      "repo": "butlerx/SynologyCloudflareDDNS",
+      "sha": "abffcf8505608c6464d267110797e66afc043290",
+      "message": "ci: let release-please bump uv.lock instead of a follow-up push (#26)",
+      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/abffcf8505608c6464d267110797e66afc043290",
+      "date": "2026-12-13T20:06:31Z"
+    },
+    {
       "repo": "butlerx/hyper-tree-router",
-      "sha": "35d1f974711242b4a8e3c5c9f6aa0d96ad0ea27d",
-      "message": "deps(deps): bump http from 1.5.0 to 1.6.0 (#37)",
-      "url": "https://github.com/butlerx/hyper-tree-router/commit/35d1f974711242b4a8e3c5c9f6aa0d96ad0ea27d",
-      "date": "2026-12-13T21:42:28Z"
-    },
-    {
-      "repo": "butlerx/git-emoji",
-      "sha": "a8a3976e54416b9e16c2d81528bb3e1a5e787ee2",
-      "message": "ci(deps): bump jdx/mise-action from 5.4.0 to 5.5.0 (#9)",
-      "url": "https://github.com/butlerx/git-emoji/commit/a8a3976e54416b9e16c2d81528bb3e1a5e787ee2",
-      "date": "2026-12-13T20:52:39Z"
-    },
-    {
-      "repo": "butlerx/fastify-bookshelfjs",
-      "sha": "ddf2d8e1777290afe97fb46380da6e965b55149b",
-      "message": "chore(main): release 3.0.0",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/commit/ddf2d8e1777290afe97fb46380da6e965b55149b",
-      "date": "2026-12-13T20:16:20Z"
-    },
-    {
-      "repo": "butlerx/recipes",
-      "sha": "5d237596bb4213fb85f2802607ced1f975c21b20",
-      "message": "fix: pin the Hugo version Cloudflare Pages builds with (#12)",
-      "url": "https://github.com/butlerx/recipes/commit/5d237596bb4213fb85f2802607ced1f975c21b20",
-      "date": "2026-12-13T19:45:32Z"
-    },
-    {
-      "repo": "butlerx/presentation",
-      "sha": "165e160987d55f0af9c680dab7f000e821dec4ae",
-      "message": "Bump prettier from 3.10.1 to 3.10.2 (#57)",
-      "url": "https://github.com/butlerx/presentation/commit/165e160987d55f0af9c680dab7f000e821dec4ae",
-      "date": "2026-12-13T19:21:02Z"
-    },
-    {
-      "repo": "butlerx/jetlag",
-      "sha": "702a121f043f791bc7a7cd43ab238227b66b04b1",
-      "message": "ci: auto-merge minor and patch Dependabot updates",
-      "url": "https://github.com/butlerx/jetlag/commit/702a121f043f791bc7a7cd43ab238227b66b04b1",
-      "date": "2026-12-13T19:16:03Z"
+      "sha": "16d176bc97bce5b0615edfce5c232aac67356e48",
+      "message": "build(deps): bump dtolnay/rust-toolchain from 683b588c487a69d01f6c6ddf40f036ff682cc2c8 to d915a31d3cb64096b97269d1c7dd6373c82e7d31 (#36)",
+      "url": "https://github.com/butlerx/hyper-tree-router/commit/16d176bc97bce5b0615edfce5c232aac67356e48",
+      "date": "2026-12-14T04:10:45Z"
     },
     {
       "repo": "butlerx/flighty-wall",
-      "sha": "e3fe5e10dcf3f16dead3cfdb8592a02bfe4de97b",
-      "message": "ci: open release-please PRs with a PAT so CI runs on them",
-      "url": "https://github.com/butlerx/flighty-wall/commit/e3fe5e10dcf3f16dead3cfdb8592a02bfe4de97b",
-      "date": "2026-12-13T19:15:52Z"
+      "sha": "fb2e715ddc573efcf3257394b35ad86274778753",
+      "message": "chore(deps): bump actions/upload-artifact from 4.6.2 to 7.0.2 (#29)",
+      "url": "https://github.com/butlerx/flighty-wall/commit/fb2e715ddc573efcf3257394b35ad86274778753",
+      "date": "2026-12-13T19:37:42Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "1a16ee3ea0b7e1a5458489ca46be9d7b5d1694b6",
+      "message": "ci: check the Dependabot update type in the shell step",
+      "url": "https://github.com/butlerx/wetty/commit/1a16ee3ea0b7e1a5458489ca46be9d7b5d1694b6",
+      "date": "2026-12-13T19:19:30Z"
+    },
+    {
+      "repo": "butlerx/flighty-wall",
+      "sha": "73f2ffa86b49bce13b900de8141e69ced0fc1b1c",
+      "message": "ci: check the Dependabot update type in the shell step",
+      "url": "https://github.com/butlerx/flighty-wall/commit/73f2ffa86b49bce13b900de8141e69ced0fc1b1c",
+      "date": "2026-12-13T19:19:10Z"
     },
     {
       "repo": "butlerx/recipes",
-      "sha": "19f759a8030906a36f830e354544c365be634535",
-      "message": "Bump jdx/mise-action from 5.4.0 to 5.5.0 (#11)",
-      "url": "https://github.com/butlerx/recipes/commit/19f759a8030906a36f830e354544c365be634535",
-      "date": "2026-12-13T19:44:17Z"
+      "sha": "98e61d189b84885e4d10423b4681327de2f8017c",
+      "message": "ci: auto-merge minor and patch Dependabot updates",
+      "url": "https://github.com/butlerx/recipes/commit/98e61d189b84885e4d10423b4681327de2f8017c",
+      "date": "2026-12-13T19:16:12Z"
     },
     {
-      "repo": "butlerx/glypher",
-      "sha": "57ebb54b52e89417b55f8042df6077cb559f859e",
-      "message": "chore(deps): bump j178/prek-action from 3.1.0 to 3.1.2 (#29)",
-      "url": "https://github.com/butlerx/glypher/commit/57ebb54b52e89417b55f8042df6077cb559f859e",
-      "date": "2026-12-13T19:12:52Z"
+      "repo": "butlerx/pets-configurator",
+      "sha": "cac3014c1441a45eb75a55e83d6516b8ff7deda6",
+      "message": "ci: auto-merge minor and patch Dependabot updates",
+      "url": "https://github.com/butlerx/pets-configurator/commit/cac3014c1441a45eb75a55e83d6516b8ff7deda6",
+      "date": "2026-12-13T19:16:07Z"
+    },
+    {
+      "repo": "butlerx/metrics_ipc_collector",
+      "sha": "9f304f18df543b4a9f6e042325c432e2d3b70a72",
+      "message": "ci: auto-merge minor and patch Dependabot updates",
+      "url": "https://github.com/butlerx/metrics_ipc_collector/commit/9f304f18df543b4a9f6e042325c432e2d3b70a72",
+      "date": "2026-12-13T19:16:04Z"
+    },
+    {
+      "repo": "butlerx/jellyfin-utils",
+      "sha": "4bd42faecfc410935c1afe747ae3d7dece695c00",
+      "message": "ci: open release-please PRs with a PAT so CI runs on them",
+      "url": "https://github.com/butlerx/jellyfin-utils/commit/4bd42faecfc410935c1afe747ae3d7dece695c00",
+      "date": "2026-12-13T19:16:02Z"
+    },
+    {
+      "repo": "butlerx/fastify-bookshelfjs",
+      "sha": "2e9ddd114763a1db2826f253ce9d70cd1879696c",
+      "message": "build: bump fastify-plugin from 5.1.0 to 6.0.1 (#46)",
+      "url": "https://github.com/butlerx/fastify-bookshelfjs/commit/2e9ddd114763a1db2826f253ce9d70cd1879696c",
+      "date": "2026-12-13T20:21:10Z"
     },
     {
       "repo": "butlerx/wrk-graphs",
-      "sha": "f3abe614fe9568f3172a3bd91167d36d00b4931c",
-      "message": "build(deps): bump j178/prek-action from 3.1.1 to 3.1.2 (#27)",
-      "url": "https://github.com/butlerx/wrk-graphs/commit/f3abe614fe9568f3172a3bd91167d36d00b4931c",
-      "date": "2026-12-13T19:37:48Z"
+      "sha": "5bb1a11a30fa65f06a349fd986ed171c44468ca4",
+      "message": "ci: split the Pages workflow into build and deploy jobs (#29)",
+      "url": "https://github.com/butlerx/wrk-graphs/commit/5bb1a11a30fa65f06a349fd986ed171c44468ca4",
+      "date": "2026-12-13T20:18:59Z"
     }
   ],
   "contributions": [
-    {
-      "repo": { "url": "https://github.com/butlerx/syphon-go", "name": "syphon-go", "owner": "butlerx", "stars": 0 },
-      "title": "ci: drop the CodeQL workflow for default setup",
-      "url": "https://github.com/butlerx/syphon-go/pull/8",
-      "state": "OPEN",
-      "bodyHTML": "CodeQL default setup is now turned on for this repo in Settings → Code security. GitHub picks the languages and keeps the analysis up to date, with no workflow file. Once default setup is on, GitHub rejects uploads from an advanced CodeQL workflow, so this one is removed."
-    },
     {
       "repo": {
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5838
+        "stars": 5839
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
       "state": "OPEN",
       "bodyHTML": "## Summary\n\nFixes several inaccuracies in the Prometheus metrics and adds a metrics test suite.\n\n- **Respawn overlap:** during a graceful respawn (lifetime/RSS) the old and new worker both report to the same slot, so `worker=\"N\"` series flip between old and new values and Prometheus sees repeated counter resets. Reports now carry the worker's birth timestamp and the aggregator ignores reports from an older worker.\n- **Stale data after crash:** a crashed worker's last snapshot stayed exported until its replacement's first report. The slot is now cleared (`MetricsAggregator.clear`) before respawn.\n- **`workers_respawns_for_err`:** was incremented by 1 per crash cycle regardless of how many workers crashed; now counts each worker.\n- **`blocking_busy_cumulative`:** in GIL builds it included GIL re-acquire wait (already reported in `py_wait_cumulative`); now matches the free-threaded build semantics.\n- **`blocking_queue`:** was incremented after `send`, so a consumer could decrement first and scrapes could observe `-1`.\n- **Exposition format:** output now ends with a newline and uses `text/plain; version=0.0.4; charset=utf-8`.\n\nNote: `ipc::Message::Metrics` now carries the birth timestamp; parent and workers always run the same binary, so there's no compatibility concern.\n\n## Tests\n\nNew `tests/test_metrics.py` (10 tests, ~35s) running real servers with metrics enabled:\n\n- exposition format + all metrics present per worker (asgi/rsgi/wsgi)\n- request/connection counting (asgi/rsgi/wsgi)\n- `blocking_queue` never negative under concurrent WSGI load\n- respawn overlap never re-exposes the old worker's values (RSS-forced respawn)\n- crashed worker series is cleared then restored\n- simultaneous crashes counted per worker (in-process `_serve_loop` test)\n\nVerified the format, respawn, crash and respawn-count tests fail against the pre-fix code. Windows is skipped (metrics unavailable); respawn/crash tests are skipped on free-threaded builds.\n\n`make lint` clean; full suite: 185 passed, 4 skipped locally (macOS, CPython 3.12).\n"
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/fastify-bookshelfjs",
-        "name": "fastify-bookshelfjs",
-        "owner": "butlerx",
-        "stars": 8
-      },
-      "title": "chore(main): release 3.0.0",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/pull/45",
-      "state": "MERGED",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [3.0.0](https://github.com/butlerx/fastify-bookshelfjs/compare/v2.0.0...v3.0.0) (2026-12-13)\n\n\n### ⚠ BREAKING CHANGES\n\n* drop fastify 4 support ([#49](https://github.com/butlerx/fastify-bookshelfjs/issues/49))\n* fastify 3 is no longer supported; use fastify 4 or 5. knex 0.x is replaced by knex 3, and Node.js 22 or later is required.\n\n### Features\n\n* drop fastify 4 support ([#49](https://github.com/butlerx/fastify-bookshelfjs/issues/49)) ([b692fd7](https://github.com/butlerx/fastify-bookshelfjs/commit/b692fd76f55f249b1d5a2f291437e39a8e4fa0f1))\n* support fastify 4 and 5 and modernise tooling ([#44](https://github.com/butlerx/fastify-bookshelfjs/issues/44)) ([5e2e474](https://github.com/butlerx/fastify-bookshelfjs/commit/5e2e474c64d40e15d58b93c0cf654810f5072556))\n\n\n### Bug Fixes\n\n* **deps:** override tar, glob and minimatch to patched versions ([#48](https://github.com/butlerx/fastify-bookshelfjs/issues/48)) ([7a736bc](https://github.com/butlerx/fastify-bookshelfjs/commit/7a736bc75fc19d238a4094ed694d9db01c918e5b))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/fastify-bookshelfjs",
-        "name": "fastify-bookshelfjs",
-        "owner": "butlerx",
-        "stars": 8
-      },
-      "title": "feat!: drop fastify 4 support",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/pull/49",
-      "state": "MERGED",
-      "bodyHTML": "fastify 4 reached end of life on 30 June 2025. Its last release was 4.29.1, and the open advisories against it (fixed in 5.12.2) will never be backported.\n\n- Peer range is now `^5.0.0`, and fastify-plugin checks `5.x`\n- Removes the `fastify-v4` test alias and the fastify dimension of the CI matrix\n- README: requirements and upgrade notes\n\nThis clears the last 15 Dependabot alerts. `pnpm audit` reports no known vulnerabilities. Tests pass locally (8/8)."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/fastify-bookshelfjs",
-        "name": "fastify-bookshelfjs",
-        "owner": "butlerx",
-        "stars": 8
-      },
-      "title": "fix(deps): override tar, glob and minimatch to patched versions",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/pull/48",
-      "state": "MERGED",
-      "bodyHTML": "Fixes the tar, glob and minimatch Dependabot alerts (24 of 39). All are transitive dev deps:\n\n- tar 7.5.24 → 8.1.8 (sqlite3 → node-gyp, tap → pacote)\n- glob 13.0.7 → 14.0.9 (tap → c8 → test-exclude, cacache)\n- minimatch 10.2.6 → 11.0.12\n\n`pnpm audit` now reports only the `fastify-v4` test alias (4.29.1). Every fastify 4.x is in the advisory ranges, so it can't be patched while the v4 test matrix exists. It is dev-only and never ships to users.\n\nTests pass locally on FASTIFY_MAJOR=4 and 5, and prek is clean."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/flighty-wall",
-        "name": "flighty-wall",
-        "owner": "butlerx",
-        "stars": 2
-      },
-      "title": "chore(main): release 0.1.2",
-      "url": "https://github.com/butlerx/flighty-wall/pull/40",
-      "state": "MERGED",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [0.1.2](https://github.com/butlerx/flighty-wall/compare/v0.1.1...v0.1.2) (2026-12-13)\n\n\n### Bug Fixes\n\n* **ci:** tell gh which repo to upload release binaries to ([#26](https://github.com/butlerx/flighty-wall/issues/26)) ([3c316c6](https://github.com/butlerx/flighty-wall/commit/3c316c698d4bb9777c73e9e2001669ef42e5d11a))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/flighty-wall",
-        "name": "flighty-wall",
-        "owner": "butlerx",
-        "stars": 2
-      },
-      "title": "chore(main): release 0.1.2",
-      "url": "https://github.com/butlerx/flighty-wall/pull/27",
-      "state": "CLOSED",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [0.1.2](https://github.com/butlerx/flighty-wall/compare/v0.1.1...v0.1.2) (2026-12-13)\n\n\n### Bug Fixes\n\n* **ci:** tell gh which repo to upload release binaries to ([#26](https://github.com/butlerx/flighty-wall/issues/26)) ([3c316c6](https://github.com/butlerx/flighty-wall/commit/3c316c698d4bb9777c73e9e2001669ef42e5d11a))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
-    },
-    {
-      "repo": { "url": "https://github.com/butlerx/wrk-graphs", "name": "wrk-graphs", "owner": "butlerx", "stars": 0 },
-      "title": "ci: run yew-fmt serially in prek",
-      "url": "https://github.com/butlerx/wrk-graphs/pull/30",
-      "state": "MERGED",
-      "bodyHTML": "The pre-commit job on main failed (run 49158779991). yew-fmt's \"fix\" emptied `src/components/criterion/pdf_chart.rs`. The same yew-fmt 0.6.3 passed on the previous main commit and on the PR branch, and 6 local runs of `prek run --all-files` were clean, so it's flaky.\n\nLikely cause: prek splits files into batches and runs them in parallel unless a hook sets `require_serial`. Like rustfmt, yew-fmt also rewrites the modules a file declares, so two batches can write the same file at once and truncate it. `require_serial = true` makes it a single invocation, which matches how the `format` mise task already runs it (`find … -exec yew-fmt {} +`).\n\nI couldn't reproduce the race locally, so this is the most likely fix, not a confirmed one."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/fastify-bookshelfjs",
-        "name": "fastify-bookshelfjs",
-        "owner": "butlerx",
-        "stars": 8
-      },
-      "title": "Bump js-yaml from 3.14.1 to 3.15.0",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/pull/43",
-      "state": "CLOSED",
-      "bodyHTML": "Bumps [js-yaml](https://github.com/nodeca/js-yaml) from 3.14.1 to 3.15.0.\n\u003cdetails\u003e\n\u003csummary\u003eChangelog\u003c/summary\u003e\n\u003cp\u003e\u003cem\u003eSourced from \u003ca href=\"https://github.com/nodeca/js-yaml/blob/master/CHANGELOG.md\"\u003ejs-yaml's changelog\u003c/a\u003e.\u003c/em\u003e\u003c/p\u003e\n\u003cblockquote\u003e\n\u003ch2\u003e4.3.0, 3.15.0 - 2026-06-27\u003c/h2\u003e\n\u003ch3\u003eSecurity\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eBackported \u003ccode\u003emaxTotalMergeKeys\u003c/code\u003e option.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2\u003e[5.2.0] - 2026-06-26\u003c/h2\u003e\n\u003ch3\u003eAdded\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eAdded \u003ccode\u003emaxTotalMergeKeys\u003c/code\u003e (10000) loader option to limit the total number of\nkeys processed by YAML merge (\u003ccode\u003e\u0026lt;\u0026lt;\u003c/code\u003e) across one \u003ccode\u003eload()\u003c/code\u003e / \u003ccode\u003eloadAll()\u003c/code\u003e call.\u003c/li\u003e\n\u003cli\u003eAdded \u003ccode\u003emaxAliases\u003c/code\u003e (-1) loader option to limit the number of YAML aliases per\ndocument.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eRemoved\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ccode\u003emaxMergeSeqLength\u003c/code\u003e replaced with \u003ccode\u003emaxTotalMergeKeys\u003c/code\u003e for limiting YAML merge\nprocessing.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eFixed\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eRound-trip of integers with exponential form (\u0026gt;= \u003ccode\u003e1e21\u003c/code\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2\u003e[5.1.0] - 2026-06-23\u003c/h2\u003e\n\u003ch3\u003eAdded\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eCollection tags can finalize an incrementally populated carrier into a\ndifferent result value.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eChanged\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[breaking] \u003ccode\u003equoteStyle\u003c/code\u003e now selects the preferred quote style; use the\nrestored \u003ccode\u003eforceQuotes\u003c/code\u003e option to force quoting non-key strings.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2\u003e[5.0.0] - 2026-06-20\u003c/h2\u003e\n\u003ch3\u003eAdded\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eAdded named exports for schemas, tags, parser events and AST utilities.\u003c/li\u003e\n\u003cli\u003eReworked \u003ccode\u003eJSON_SCHEMA\u003c/code\u003e and \u003ccode\u003eCORE_SCHEMA\u003c/code\u003e with spec-compliant scalar resolution\nrules, and added \u003ccode\u003eYAML11_SCHEMA\u003c/code\u003e.\u003c/li\u003e\n\u003cli\u003eAdded \u003ccode\u003erealMapTag\u003c/code\u003e for lossless mappings with non-string and complex keys.\nObject-based mappings now reject complex keys instead of stringifying them.\u003c/li\u003e\n\u003cli\u003eAdded \u003ccode\u003edump()\u003c/code\u003e \u003ccode\u003etransform\u003c/code\u003e option for changing the generated AST before\nrendering.\u003c/li\u003e\n\u003cli\u003eAdded \u003ccode\u003edump()\u003c/code\u003e options \u003ccode\u003eseqInlineFirst\u003c/code\u003e, \u003ccode\u003eflowBracketPadding\u003c/code\u003e,\n\u003ccode\u003eflowSkipCommaSpace\u003c/code\u003e, \u003ccode\u003eflowSkipColonSpace\u003c/code\u003e, \u003ccode\u003equoteFlowKeys\u003c/code\u003e, \u003ccode\u003equoteStyle\u003c/code\u003e and\n\u003ccode\u003etagBeforeAnchor\u003c/code\u003e.\u003c/li\u003e\n\u003cli\u003eAdded formal data layers (events and AST) for modular data pipelines.\n\u003cul\u003e\n\u003cli\u003eAdded low-level parser (to events), presenter and visitor APIs.\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003eAdded the \u003ca href=\"https://github.com/yaml/yaml-test-suite\"\u003eYAML Test Suite\u003c/a\u003e to the\ntest set.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eChanged\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eSee the \u003ca href=\"https://github.com/nodeca/js-yaml/blob/master/docs/migrate_v4_to_v5.md\"\u003emigration guide\u003c/a\u003e for upgrade notes.\u003c/li\u003e\n\u003cli\u003eRewritten in TypeScript and reorganized the public API around flat named\nexports.\u003c/li\u003e\n\u003c/ul\u003e\n\u003c!-- raw HTML omitted --\u003e\n\u003c/blockquote\u003e\n\u003cp\u003e... (truncated)\u003c/p\u003e\n\u003c/details\u003e\n\u003cdetails\u003e\n\u003csummary\u003eCommits\u003c/summary\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/nodeca/js-yaml/commit/c34b6c40027a769eb0d67958ae615268a1d55f54\"\u003e\u003ccode\u003ec34b6c4\u003c/code\u003e\u003c/a\u003e 3.15.0 released\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/nodeca/js-yaml/commit/21e13d363f33501c7ee6ca988b88c29084999f72\"\u003e\u003ccode\u003e21e13d3\u003c/code\u003e\u003c/a\u003e dist rebuild\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/nodeca/js-yaml/commit/4165c62630d64fe4f25fb0d03139c7e137b24b1c\"\u003e\u003ccode\u003e4165c62\u003c/code\u003e\u003c/a\u003e Add v3-legacy tag for publish\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/nodeca/js-yaml/commit/d8ff750b0130e4e4b4062fb0dbd32027e41d4c51\"\u003e\u003ccode\u003ed8ff750\u003c/code\u003e\u003c/a\u003e Add package lock\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/nodeca/js-yaml/commit/24f13e79ee1343a7e30bd6f6c9d9cdbf0ac9b2b7\"\u003e\u003ccode\u003e24f13e7\u003c/code\u003e\u003c/a\u003e Added \u003ccode\u003emaxTotalMergeKeys\u003c/code\u003e (10000) loader option (v5 backport)\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/nodeca/js-yaml/commit/9963d366dfbde0c69722452bcd40b41e7e4160a0\"\u003e\u003ccode\u003e9963d36\u003c/code\u003e\u003c/a\u003e 3.14.2 released\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/nodeca/js-yaml/commit/10d3c8e70a6888543f5cdb656bb39f73e0ea77c1\"\u003e\u003ccode\u003e10d3c8e\u003c/code\u003e\u003c/a\u003e dist rebuild\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/nodeca/js-yaml/commit/5278870a17454fe8621dbd8c445c412529525266\"\u003e\u003ccode\u003e5278870\u003c/code\u003e\u003c/a\u003e fix prototype pollution in merge (\u0026lt;\u0026lt;) (\u003ca href=\"https://redirect.github.com/nodeca/js-yaml/issues/731\"\u003e#731\u003c/a\u003e)\u003c/li\u003e\n\u003cli\u003eSee full diff in \u003ca href=\"https://github.com/nodeca/js-yaml/compare/3.14.1...3.15.0\"\u003ecompare view\u003c/a\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/details\u003e\n\u003cbr /\u003e\n\n\n[![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=js-yaml\u0026package-manager=npm_and_yarn\u0026previous-version=3.14.1\u0026new-version=3.15.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nDependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n\u003cdetails\u003e\n\u003csummary\u003eDependabot commands and options\u003c/summary\u003e\n\u003cbr /\u003e\n\nYou can trigger Dependabot actions by commenting on this PR:\n- `@dependabot rebase` will rebase this PR\n- `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it\n- `@dependabot show \u003cdependency name\u003e ignore conditions` will show all of the ignore conditions of the specified dependency\n- `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n- `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n- `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)\nYou can disable automated security fix PRs for this repo from the [Security Alerts page](https://github.com/butlerx/fastify-bookshelfjs/network/alerts).\n\n\u003c/details\u003e"
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/fastify-bookshelfjs",
-        "name": "fastify-bookshelfjs",
-        "owner": "butlerx",
-        "stars": 8
-      },
-      "title": "Bump @babel/core from 7.16.0 to 7.29.7",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/pull/42",
-      "state": "CLOSED",
-      "bodyHTML": "Bumps [@babel/core](https://github.com/babel/babel/tree/HEAD/packages/babel-core) from 7.16.0 to 7.29.7.\n\u003cdetails\u003e\n\u003csummary\u003eRelease notes\u003c/summary\u003e\n\u003cp\u003e\u003cem\u003eSourced from \u003ca href=\"https://github.com/babel/babel/releases\"\u003e@​babel/core's releases\u003c/a\u003e.\u003c/em\u003e\u003c/p\u003e\n\u003cblockquote\u003e\n\u003ch2\u003ev7.29.7 (2026-05-25)\u003c/h2\u003e\n\u003cp\u003eRe-release all packages with npm provenance attestations\u003c/p\u003e\n\u003ch2\u003ev7.29.6 (2026-05-25)\u003c/h2\u003e\n\u003ch4\u003e:bug: Bug Fix\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ccode\u003ebabel-generator\u003c/code\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://redirect.github.com/babel/babel/pull/18014\"\u003e#18014\u003c/a\u003e Catchup source map position in preserveFormat (\u003ca href=\"https://github.com/nicolo-ribaudo\"\u003e\u003ccode\u003e@​nicolo-ribaudo\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\u003ccode\u003ebabel-core\u003c/code\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://redirect.github.com/babel/babel/pull/18001\"\u003e#18001\u003c/a\u003e [7.x packport]Improve input source map handling (\u003ca href=\"https://github.com/JLHwung\"\u003e\u003ccode\u003e@​JLHwung\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\u003ccode\u003ebabel-core\u003c/code\u003e, \u003ccode\u003ebabel-generator\u003c/code\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://redirect.github.com/babel/babel/pull/17998\"\u003e#17998\u003c/a\u003e Preserve original identifier names from input sourcemaps (\u003ca href=\"https://github.com/babel/babel/tree/HEAD/packages/babel-core/issues/17992\"\u003e#17992\u003c/a\u003e) (\u003ca href=\"https://github.com/Andarist\"\u003e\u003ccode\u003e@​Andarist\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4\u003eCommitters: 3\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eHuáng Jùnliàng (\u003ca href=\"https://github.com/JLHwung\"\u003e\u003ccode\u003e@​JLHwung\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003cli\u003eMateusz Burzyński (\u003ca href=\"https://github.com/Andarist\"\u003e\u003ccode\u003e@​Andarist\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003cli\u003eNicolò Ribaudo (\u003ca href=\"https://github.com/nicolo-ribaudo\"\u003e\u003ccode\u003e@​nicolo-ribaudo\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2\u003ev7.29.5 (2026-05-05)\u003c/h2\u003e\n\u003ch4\u003e:house:  Internal\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ccode\u003ebabel-preset-env\u003c/code\u003e\n\u003cul\u003e\n\u003cli\u003eUpdate \u003ccode\u003e@babel/*\u003c/code\u003e dependencies\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2\u003ev7.29.4 (2026-05-05)\u003c/h2\u003e\n\u003ch4\u003e:bug: Bug Fix\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ccode\u003ebabel-plugin-transform-modules-systemjs\u003c/code\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://redirect.github.com/babel/babel/pull/17974\"\u003e#17974\u003c/a\u003e [7.x backport]fix(systemjs): improve module string name support (\u003ca href=\"https://github.com/JLHwung\"\u003e\u003ccode\u003e@​JLHwung\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4\u003eCommitters: 1\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eHuáng Jùnliàng (\u003ca href=\"https://github.com/JLHwung\"\u003e\u003ccode\u003e@​JLHwung\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2\u003ev7.29.3 (2026-04-30)\u003c/h2\u003e\n\u003ch4\u003e:eyeglasses: Spec Compliance\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ccode\u003ebabel-parser\u003c/code\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://redirect.github.com/babel/babel/pull/17923\"\u003e#17923\u003c/a\u003e Support flow extends bound (\u003ca href=\"https://github.com/JLHwung\"\u003e\u003ccode\u003e@​JLHwung\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4\u003e:bug: Bug Fix\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ccode\u003ebabel-helper-create-class-features-plugin\u003c/code\u003e, \u003ccode\u003ebabel-plugin-proposal-decorators\u003c/code\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://redirect.github.com/babel/babel/pull/17931\"\u003e#17931\u003c/a\u003e fix(decorators): replace super within all removed static elements (\u003ca href=\"https://github.com/JLHwung\"\u003e\u003ccode\u003e@​JLHwung\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\u003ccode\u003ebabel-register\u003c/code\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://redirect.github.com/babel/babel/pull/17915\"\u003e#17915\u003c/a\u003e Fix thread synchronization issues in \u003ccode\u003e@babel/register\u003c/code\u003e (\u003ca href=\"https://github.com/liuxingbaoyu\"\u003e\u003ccode\u003e@​liuxingbaoyu\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\u003ccode\u003ebabel-compat-data\u003c/code\u003e, \u003ccode\u003ebabel-plugin-bugfix-safari-rest-destructuring-rhs-array\u003c/code\u003e, \u003ccode\u003ebabel-preset-env\u003c/code\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://redirect.github.com/babel/babel/pull/17788\"\u003e#17788\u003c/a\u003e Add bugfix plugin for Safari array rest destructuring bug (\u003ca href=\"https://github.com/JLHwung\"\u003e\u003ccode\u003e@​JLHwung\u003c/code\u003e\u003c/a\u003e)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4\u003e:nail_care: Polish\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ccode\u003ebabel-parser\u003c/code\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003c!-- raw HTML omitted --\u003e\n\u003c/blockquote\u003e\n\u003cp\u003e... (truncated)\u003c/p\u003e\n\u003c/details\u003e\n\u003cdetails\u003e\n\u003csummary\u003eCommits\u003c/summary\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/4fba7541180bf5f58256d8e358b544e3831ad090\"\u003e\u003ccode\u003e4fba754\u003c/code\u003e\u003c/a\u003e v7.29.7\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/04ea6b27fdac8f40c3481aec2080ac9678779509\"\u003e\u003ccode\u003e04ea6b2\u003c/code\u003e\u003c/a\u003e v7.29.6\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/99f498a9b9fa0b900d603fbe8f6601bb3b9e42bb\"\u003e\u003ccode\u003e99f498a\u003c/code\u003e\u003c/a\u003e [7.x packport]Improve input source map handling (\u003ca href=\"https://github.com/babel/babel/tree/HEAD/packages/babel-core/issues/18001\"\u003e#18001\u003c/a\u003e)\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/feba0a3654c596bd369d1ef1231f5d56666d56dc\"\u003e\u003ccode\u003efeba0a3\u003c/code\u003e\u003c/a\u003e Preserve original identifier names from input sourcemaps (\u003ca href=\"https://github.com/babel/babel/tree/HEAD/packages/babel-core/issues/17992\"\u003e#17992\u003c/a\u003e) (\u003ca href=\"https://github.com/babel/babel/tree/HEAD/packages/babel-core/issues/17998\"\u003e#17998\u003c/a\u003e)\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/aa8394e454337d118ac3d40bfa3ee1a3cb3f3ed2\"\u003e\u003ccode\u003eaa8394e\u003c/code\u003e\u003c/a\u003e v7.29.0\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/ad0d03f0c92404a60ec6b1c12f15febd38e2397a\"\u003e\u003ccode\u003ead0d03f\u003c/code\u003e\u003c/a\u003e [7.x backport] feat: Allow specifying startLine in code frame (\u003ca href=\"https://github.com/babel/babel/tree/HEAD/packages/babel-core/issues/17739\"\u003e#17739\u003c/a\u003e)\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/d7f400889567ae18ef9ac41b024b5120f6060e17\"\u003e\u003ccode\u003ed7f4008\u003c/code\u003e\u003c/a\u003e v7.28.6\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/e130225028e93e106135586f344cfa44c4aac847\"\u003e\u003ccode\u003ee130225\u003c/code\u003e\u003c/a\u003e Polish(standalone): improve message on invalid preset/plugin (\u003ca href=\"https://github.com/babel/babel/tree/HEAD/packages/babel-core/issues/17606\"\u003e#17606\u003c/a\u003e)\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/99dcba5e71de3bd81ce14077cfa5b6df58e9b177\"\u003e\u003ccode\u003e99dcba5\u003c/code\u003e\u003c/a\u003e chore: enable some ts-eslint rules (\u003ca href=\"https://github.com/babel/babel/tree/HEAD/packages/babel-core/issues/17592\"\u003e#17592\u003c/a\u003e)\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/babel/babel/commit/c92c4919771105140015167f25f7bacac77c90d9\"\u003e\u003ccode\u003ec92c491\u003c/code\u003e\u003c/a\u003e Improve Unicode handling in code-frame tokenizer (\u003ca href=\"https://github.com/babel/babel/tree/HEAD/packages/babel-core/issues/17589\"\u003e#17589\u003c/a\u003e)\u003c/li\u003e\n\u003cli\u003eAdditional commits viewable in \u003ca href=\"https://github.com/babel/babel/commits/v7.29.7/packages/babel-core\"\u003ecompare view\u003c/a\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/details\u003e\n\u003cdetails\u003e\n\u003csummary\u003eMaintainer changes\u003c/summary\u003e\n\u003cp\u003eThis version was pushed to npm by \u003ca href=\"https://www.npmjs.com/~GitHub%20Actions\"\u003eGitHub Actions\u003c/a\u003e, a new releaser for \u003ccode\u003e@​babel/core\u003c/code\u003e since your current version.\u003c/p\u003e\n\u003c/details\u003e\n\u003cbr /\u003e\n\n\n[![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=@babel/core\u0026package-manager=npm_and_yarn\u0026previous-version=7.16.0\u0026new-version=7.29.7)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nDependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n\u003cdetails\u003e\n\u003csummary\u003eDependabot commands and options\u003c/summary\u003e\n\u003cbr /\u003e\n\nYou can trigger Dependabot actions by commenting on this PR:\n- `@dependabot rebase` will rebase this PR\n- `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it\n- `@dependabot show \u003cdependency name\u003e ignore conditions` will show all of the ignore conditions of the specified dependency\n- `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n- `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n- `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)\nYou can disable automated security fix PRs for this repo from the [Security Alerts page](https://github.com/butlerx/fastify-bookshelfjs/network/alerts).\n\n\u003c/details\u003e"
     }
   ]
 }
