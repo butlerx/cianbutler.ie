@@ -4,7 +4,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5496,
+      "stars": 5498,
       "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -20,7 +20,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14030,
+      "stars": 14031,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -28,7 +28,7 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10165,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -36,16 +36,16 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4389,
-      "forks": 926,
+      "stars": 4394,
+      "forks": 927,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5839,
-      "forks": 192,
+      "stars": 5841,
+      "forks": 193,
       "language": { "name": "Rust", "color": "#dea584" }
     }
   ],
@@ -54,7 +54,7 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96343,
+      "stars": 96361,
       "forks": 10700,
       "language": { "name": "Shell", "color": "#89e051" }
     },
@@ -62,15 +62,15 @@
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37505,
-      "forks": 3176,
+      "stars": 37523,
+      "forks": 3150,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14030,
+      "stars": 14031,
       "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -78,15 +78,15 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12845,
-      "forks": 608,
+      "stars": 12850,
+      "forks": 611,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10165,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -94,7 +94,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5496,
+      "stars": 5498,
       "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -109,8 +109,8 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4389,
-      "forks": 926,
+      "stars": 4394,
+      "forks": 927,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -133,7 +133,7 @@
       "repo": "grafanalib",
       "user": "weaveworks",
       "description": "Python library for building Grafana dashboards",
-      "stars": 1979,
+      "stars": 1978,
       "forks": 321,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -220,88 +220,88 @@
   ],
   "commits": [
     {
-      "repo": "butlerx/wetty",
-      "sha": "5476acc0ec390a9e70ac24d2008fa61f75e069f1",
-      "message": "ci: drop the CodeQL workflow for default setup",
-      "url": "https://github.com/butlerx/wetty/commit/5476acc0ec390a9e70ac24d2008fa61f75e069f1",
-      "date": "2026-12-13T20:10:31Z"
+      "repo": "butlerx/syphon",
+      "sha": "3f68d70d7801cf0f05da2e90de3bc5d1e469db34",
+      "message": "deps(deps): bump the grpc group with 2 updates (#8)",
+      "url": "https://github.com/butlerx/syphon/commit/3f68d70d7801cf0f05da2e90de3bc5d1e469db34",
+      "date": "2026-12-14T17:48:13Z"
     },
     {
-      "repo": "butlerx/SynologyCloudflareDDNS",
-      "sha": "abffcf8505608c6464d267110797e66afc043290",
-      "message": "ci: let release-please bump uv.lock instead of a follow-up push (#26)",
-      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/abffcf8505608c6464d267110797e66afc043290",
-      "date": "2026-12-13T20:06:31Z"
+      "repo": "butlerx/travel-mapper",
+      "sha": "1bcba669811072a56ccd009c73a46dd9a64c76f3",
+      "message": "deps(deps): bump lettre from 0.11.24 to 0.11.25 (#86)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/1bcba669811072a56ccd009c73a46dd9a64c76f3",
+      "date": "2026-12-15T23:47:29Z"
     },
     {
-      "repo": "butlerx/hyper-tree-router",
-      "sha": "16d176bc97bce5b0615edfce5c232aac67356e48",
-      "message": "build(deps): bump dtolnay/rust-toolchain from 683b588c487a69d01f6c6ddf40f036ff682cc2c8 to d915a31d3cb64096b97269d1c7dd6373c82e7d31 (#36)",
-      "url": "https://github.com/butlerx/hyper-tree-router/commit/16d176bc97bce5b0615edfce5c232aac67356e48",
-      "date": "2026-12-14T04:10:45Z"
-    },
-    {
-      "repo": "butlerx/flighty-wall",
-      "sha": "fb2e715ddc573efcf3257394b35ad86274778753",
-      "message": "chore(deps): bump actions/upload-artifact from 4.6.2 to 7.0.2 (#29)",
-      "url": "https://github.com/butlerx/flighty-wall/commit/fb2e715ddc573efcf3257394b35ad86274778753",
-      "date": "2026-12-13T19:37:42Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "1a16ee3ea0b7e1a5458489ca46be9d7b5d1694b6",
-      "message": "ci: check the Dependabot update type in the shell step",
-      "url": "https://github.com/butlerx/wetty/commit/1a16ee3ea0b7e1a5458489ca46be9d7b5d1694b6",
-      "date": "2026-12-13T19:19:30Z"
-    },
-    {
-      "repo": "butlerx/flighty-wall",
-      "sha": "73f2ffa86b49bce13b900de8141e69ced0fc1b1c",
-      "message": "ci: check the Dependabot update type in the shell step",
-      "url": "https://github.com/butlerx/flighty-wall/commit/73f2ffa86b49bce13b900de8141e69ced0fc1b1c",
-      "date": "2026-12-13T19:19:10Z"
-    },
-    {
-      "repo": "butlerx/recipes",
-      "sha": "98e61d189b84885e4d10423b4681327de2f8017c",
-      "message": "ci: auto-merge minor and patch Dependabot updates",
-      "url": "https://github.com/butlerx/recipes/commit/98e61d189b84885e4d10423b4681327de2f8017c",
-      "date": "2026-12-13T19:16:12Z"
+      "repo": "butlerx/syphon",
+      "sha": "ea9bac80c3fd3c89befa285cf8a0ffdccad33475",
+      "message": "deps(deps): bump jiff from 0.2.46 to 1.1.0 (#9)",
+      "url": "https://github.com/butlerx/syphon/commit/ea9bac80c3fd3c89befa285cf8a0ffdccad33475",
+      "date": "2026-12-14T17:46:27Z"
     },
     {
       "repo": "butlerx/pets-configurator",
-      "sha": "cac3014c1441a45eb75a55e83d6516b8ff7deda6",
-      "message": "ci: auto-merge minor and patch Dependabot updates",
-      "url": "https://github.com/butlerx/pets-configurator/commit/cac3014c1441a45eb75a55e83d6516b8ff7deda6",
-      "date": "2026-12-13T19:16:07Z"
-    },
-    {
-      "repo": "butlerx/metrics_ipc_collector",
-      "sha": "9f304f18df543b4a9f6e042325c432e2d3b70a72",
-      "message": "ci: auto-merge minor and patch Dependabot updates",
-      "url": "https://github.com/butlerx/metrics_ipc_collector/commit/9f304f18df543b4a9f6e042325c432e2d3b70a72",
-      "date": "2026-12-13T19:16:04Z"
-    },
-    {
-      "repo": "butlerx/jellyfin-utils",
-      "sha": "4bd42faecfc410935c1afe747ae3d7dece695c00",
-      "message": "ci: open release-please PRs with a PAT so CI runs on them",
-      "url": "https://github.com/butlerx/jellyfin-utils/commit/4bd42faecfc410935c1afe747ae3d7dece695c00",
-      "date": "2026-12-13T19:16:02Z"
-    },
-    {
-      "repo": "butlerx/fastify-bookshelfjs",
-      "sha": "2e9ddd114763a1db2826f253ce9d70cd1879696c",
-      "message": "build: bump fastify-plugin from 5.1.0 to 6.0.1 (#46)",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/commit/2e9ddd114763a1db2826f253ce9d70cd1879696c",
-      "date": "2026-12-13T20:21:10Z"
+      "sha": "b3210d979609160137105b1d935559a8a10672c6",
+      "message": "build(deps): bump dtolnay/rust-toolchain from 683b588c487a69d01f6c6ddf40f036ff682cc2c8 to d915a31d3cb64096b97269d1c7dd6373c82e7d31 (#73)",
+      "url": "https://github.com/butlerx/pets-configurator/commit/b3210d979609160137105b1d935559a8a10672c6",
+      "date": "2026-12-14T09:19:05Z"
     },
     {
       "repo": "butlerx/wrk-graphs",
-      "sha": "5bb1a11a30fa65f06a349fd986ed171c44468ca4",
-      "message": "ci: split the Pages workflow into build and deploy jobs (#29)",
-      "url": "https://github.com/butlerx/wrk-graphs/commit/5bb1a11a30fa65f06a349fd986ed171c44468ca4",
-      "date": "2026-12-13T20:18:59Z"
+      "sha": "30a61f99a38518caee886cc241fd3062b9e9f040",
+      "message": "build(deps): bump jdx/mise-action from 5.4.0 to 5.5.0 (#31)",
+      "url": "https://github.com/butlerx/wrk-graphs/commit/30a61f99a38518caee886cc241fd3062b9e9f040",
+      "date": "2026-12-14T20:47:09Z"
+    },
+    {
+      "repo": "butlerx/syphon",
+      "sha": "e921f7b4141d0293cd512354b878681ea286ed33",
+      "message": "chore(master): release 0.2.0",
+      "url": "https://github.com/butlerx/syphon/commit/e921f7b4141d0293cd512354b878681ea286ed33",
+      "date": "2026-12-14T09:05:32Z"
+    },
+    {
+      "repo": "butlerx/advent-of-code",
+      "sha": "656dae1e767448df86ece06ae9c2b32dbf9b2f84",
+      "message": "deps(deps): bump serde_json from 1.0.154 to 1.0.157 (#14)",
+      "url": "https://github.com/butlerx/advent-of-code/commit/656dae1e767448df86ece06ae9c2b32dbf9b2f84",
+      "date": "2026-12-14T07:48:48Z"
+    },
+    {
+      "repo": "butlerx/syphon",
+      "sha": "d1406b5c2a63cf6c68856ac7f625a4bae81840e5",
+      "message": "refactor!: follow the Rust and axum style guides",
+      "url": "https://github.com/butlerx/syphon/commit/d1406b5c2a63cf6c68856ac7f625a4bae81840e5",
+      "date": "2026-12-14T09:20:57Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "c9ef284e752f2dce58682723a0a75fd9dc1a2e8c",
+      "message": "feat: ship prebuilt servers for FreeBSD and NetBSD x64",
+      "url": "https://github.com/butlerx/wetty/commit/c9ef284e752f2dce58682723a0a75fd9dc1a2e8c",
+      "date": "2026-12-14T09:14:09Z"
+    },
+    {
+      "repo": "butlerx/syphon",
+      "sha": "ba525305eb9b79ac9cf87846d71a7f098a7dc23e",
+      "message": "docs: spell out the internal metrics changes in the 0.2.0 changelog",
+      "url": "https://github.com/butlerx/syphon/commit/ba525305eb9b79ac9cf87846d71a7f098a7dc23e",
+      "date": "2026-12-14T11:05:59Z"
+    },
+    {
+      "repo": "butlerx/syphon",
+      "sha": "b5e70b26f645ec3568c72fb5c5c765d2d0cab884",
+      "message": "chore(master): release 0.2.0 (#7)",
+      "url": "https://github.com/butlerx/syphon/commit/b5e70b26f645ec3568c72fb5c5c765d2d0cab884",
+      "date": "2026-12-14T11:11:40Z"
+    },
+    {
+      "repo": "butlerx/syphon",
+      "sha": "98660d489cbc5cd436a4eafcf7bc1826cd8bde77",
+      "message": "chore(master): release 0.2.0",
+      "url": "https://github.com/butlerx/syphon/commit/98660d489cbc5cd436a4eafcf7bc1826cd8bde77",
+      "date": "2026-12-14T09:22:59Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5839
+        "stars": 5841
       },
       "title": "Fix metrics collection inaccuracies and add metrics tests",
       "url": "https://github.com/emmett-framework/granian/pull/929",
