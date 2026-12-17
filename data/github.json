@@ -28,8 +28,8 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
-      "forks": 1120,
+      "stars": 10165,
+      "forks": 1119,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -46,7 +46,7 @@
       "description": "A Rust HTTP server for Python applications",
       "stars": 5843,
       "forks": 195,
-      "language": { "name": "Rust", "color": "#dea584" }
+      "language": { "name": "Python", "color": "#3572A5" }
     }
   ],
   "repos": [
@@ -54,16 +54,16 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96378,
-      "forks": 10695,
+      "stars": 96394,
+      "forks": 10696,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37522,
-      "forks": 3145,
+      "stars": 37524,
+      "forks": 3147,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -78,16 +78,16 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12858,
-      "forks": 613,
+      "stars": 12863,
+      "forks": 612,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
-      "forks": 1120,
+      "stars": 10165,
+      "forks": 1119,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -96,7 +96,7 @@
       "description": "A Rust HTTP server for Python applications",
       "stars": 5843,
       "forks": 195,
-      "language": { "name": "Rust", "color": "#dea584" }
+      "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "wetty",
@@ -126,7 +126,7 @@
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
       "stars": 2536,
-      "forks": 424,
+      "forks": 425,
       "language": { "name": "Ruby", "color": "#701516" }
     },
     {
@@ -134,7 +134,7 @@
       "user": "grafana",
       "description": "",
       "stars": 2016,
-      "forks": 2498,
+      "forks": 2497,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -220,6 +220,13 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "e8176dcddc4a6b5b8d60ce9a98f38292a7c80a7d",
+      "message": ":curly_loop: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/e8176dcddc4a6b5b8d60ce9a98f38292a7c80a7d",
+      "date": "2026-12-17T04:02:58Z"
+    },
+    {
       "repo": "butlerx/jetlag",
       "sha": "d6810634333113d01c5f2bac5a7022dc84e8528c",
       "message": "ci: bump jdx/mise-action from 5.5.0 to 5.6.0 (#17)",
@@ -295,13 +302,6 @@
       "message": "deps(deps): bump serde_json from 1.0.154 to 1.0.157 (#14)",
       "url": "https://github.com/butlerx/advent-of-code/commit/656dae1e767448df86ece06ae9c2b32dbf9b2f84",
       "date": "2026-12-14T07:48:48Z"
-    },
-    {
-      "repo": "butlerx/syphon",
-      "sha": "d1406b5c2a63cf6c68856ac7f625a4bae81840e5",
-      "message": "refactor!: follow the Rust and axum style guides",
-      "url": "https://github.com/butlerx/syphon/commit/d1406b5c2a63cf6c68856ac7f625a4bae81840e5",
-      "date": "2026-12-14T09:20:57Z"
     }
   ],
   "contributions": [
