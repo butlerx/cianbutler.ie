@@ -5,7 +5,7 @@
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
       "stars": 5499,
-      "forks": 772,
+      "forks": 773,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -36,7 +36,7 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4394,
+      "stars": 4395,
       "forks": 928,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -44,7 +44,7 @@
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5844,
+      "stars": 5847,
       "forks": 195,
       "language": { "name": "Python", "color": "#3572A5" }
     }
@@ -54,16 +54,16 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96420,
-      "forks": 10697,
+      "stars": 96453,
+      "forks": 10699,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37525,
-      "forks": 3148,
+      "stars": 37523,
+      "forks": 3153,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -78,8 +78,8 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12864,
-      "forks": 614,
+      "stars": 12869,
+      "forks": 616,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -94,7 +94,7 @@
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5844,
+      "stars": 5847,
       "forks": 195,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -103,7 +103,7 @@
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
       "stars": 5499,
-      "forks": 772,
+      "forks": 773,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -117,7 +117,7 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4394,
+      "stars": 4395,
       "forks": 928,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -134,7 +134,7 @@
       "user": "grafana",
       "description": "",
       "stars": 2016,
-      "forks": 2496,
+      "forks": 2497,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -150,7 +150,7 @@
       "user": "jenkoian",
       "description": "🎃 Check how you're doing in hacktoberfest",
       "stars": 755,
-      "forks": 358,
+      "forks": 357,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -220,6 +220,55 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/wetty",
+      "sha": "103355f273f8fcd3fb2fdab39c8ddbcdb2e570aa",
+      "message": "chore(deps): bump the napi group with 2 updates (#780)",
+      "url": "https://github.com/butlerx/wetty/commit/103355f273f8fcd3fb2fdab39c8ddbcdb2e570aa",
+      "date": "2026-12-18T02:00:36Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "c5cecf5adeaba389d1732e64b942132b56d82e04",
+      "message": "chore(deps): bump the eslint group with 2 updates (#775)",
+      "url": "https://github.com/butlerx/wetty/commit/c5cecf5adeaba389d1732e64b942132b56d82e04",
+      "date": "2026-12-18T01:55:06Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "b1fab42ca2cf1a303e0b0e73ab4b9f4143d22834",
+      "message": "chore(deps): bump the typescript group across 1 directory with 2 updates (#776)",
+      "url": "https://github.com/butlerx/wetty/commit/b1fab42ca2cf1a303e0b0e73ab4b9f4143d22834",
+      "date": "2026-12-18T02:03:43Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "8d4846adcc0e5a1d2eb60c559ae879a464a69386",
+      "message": "ci(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.2 (#773)",
+      "url": "https://github.com/butlerx/wetty/commit/8d4846adcc0e5a1d2eb60c559ae879a464a69386",
+      "date": "2026-12-18T01:54:21Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "c2ea34940f28f20ce540b5ecefd7b6eb37d2c30f",
+      "message": "chore(deps): bump jsdom from 31.0.1 to 31.2.0 (#778)",
+      "url": "https://github.com/butlerx/wetty/commit/c2ea34940f28f20ce540b5ecefd7b6eb37d2c30f",
+      "date": "2026-12-18T01:55:58Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "e492ab1e6d3dac9a7dfadd9edb963e340b69a6f1",
+      "message": "chore(deps): bump @types/node from 26.6.11 to 26.6.12 in the types group (#774)",
+      "url": "https://github.com/butlerx/wetty/commit/e492ab1e6d3dac9a7dfadd9edb963e340b69a6f1",
+      "date": "2026-12-18T01:55:09Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "b42c50700577510277a4e9216c0e53fb8648b4b4",
+      "message": ":zzz: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/b42c50700577510277a4e9216c0e53fb8648b4b4",
+      "date": "2026-12-18T04:02:53Z"
+    },
+    {
       "repo": "butlerx/flighty-wall",
       "sha": "b48308cc8a5c8f2df2cd3fc5e8a1d155f286f6e5",
       "message": "chore(deps): bump regex from 1.13.1 to 1.13.2 (#45)",
@@ -253,55 +302,6 @@
       "message": ":curly_loop: Rebuild data/github.json",
       "url": "https://github.com/butlerx/cianbutler.ie/commit/e8176dcddc4a6b5b8d60ce9a98f38292a7c80a7d",
       "date": "2026-12-17T04:02:58Z"
-    },
-    {
-      "repo": "butlerx/jetlag",
-      "sha": "d6810634333113d01c5f2bac5a7022dc84e8528c",
-      "message": "ci: bump jdx/mise-action from 5.5.0 to 5.6.0 (#17)",
-      "url": "https://github.com/butlerx/jetlag/commit/d6810634333113d01c5f2bac5a7022dc84e8528c",
-      "date": "2026-12-16T21:35:29Z"
-    },
-    {
-      "repo": "butlerx/flighty-wall",
-      "sha": "240dc02bc980e8af2ee222d7cc6b6fddc909349d",
-      "message": "chore(deps): bump env_logger from 0.11.11 to 0.11.13 (#43)",
-      "url": "https://github.com/butlerx/flighty-wall/commit/240dc02bc980e8af2ee222d7cc6b6fddc909349d",
-      "date": "2026-12-16T12:26:07Z"
-    },
-    {
-      "repo": "butlerx/flighty-wall",
-      "sha": "ff7a130ce28d09f1e4a667431f23a715777821a2",
-      "message": "chore(deps): bump serde_json from 1.0.154 to 1.0.157 (#46)",
-      "url": "https://github.com/butlerx/flighty-wall/commit/ff7a130ce28d09f1e4a667431f23a715777821a2",
-      "date": "2026-12-16T12:26:41Z"
-    },
-    {
-      "repo": "butlerx/SynologyCloudflareDDNS",
-      "sha": "6818ce43e9a472b003b6758602390fd72123cde4",
-      "message": "ci: bump astral-sh/setup-uv from 10.4.0 to 10.4.2 (#27)",
-      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/6818ce43e9a472b003b6758602390fd72123cde4",
-      "date": "2026-12-14T22:26:14Z"
-    },
-    {
-      "repo": "butlerx/syphon",
-      "sha": "3f68d70d7801cf0f05da2e90de3bc5d1e469db34",
-      "message": "deps(deps): bump the grpc group with 2 updates (#8)",
-      "url": "https://github.com/butlerx/syphon/commit/3f68d70d7801cf0f05da2e90de3bc5d1e469db34",
-      "date": "2026-12-14T17:48:13Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "1bcba669811072a56ccd009c73a46dd9a64c76f3",
-      "message": "deps(deps): bump lettre from 0.11.24 to 0.11.25 (#86)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/1bcba669811072a56ccd009c73a46dd9a64c76f3",
-      "date": "2026-12-15T23:47:29Z"
-    },
-    {
-      "repo": "butlerx/syphon",
-      "sha": "ea9bac80c3fd3c89befa285cf8a0ffdccad33475",
-      "message": "deps(deps): bump jiff from 0.2.46 to 1.1.0 (#9)",
-      "url": "https://github.com/butlerx/syphon/commit/ea9bac80c3fd3c89befa285cf8a0ffdccad33475",
-      "date": "2026-12-14T17:46:27Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5844
+        "stars": 5847
       },
       "title": "Fix metrics collection inaccuracies and overlaps",
       "url": "https://github.com/emmett-framework/granian/pull/929",
