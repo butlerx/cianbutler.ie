@@ -20,15 +20,15 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14029,
-      "forks": 1490,
+      "stars": 14027,
+      "forks": 1491,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10162,
       "forks": 1121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -36,8 +36,8 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4395,
-      "forks": 928,
+      "stars": 4393,
+      "forks": 926,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -54,39 +54,39 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96491,
-      "forks": 10699,
+      "stars": 96515,
+      "forks": 10698,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37529,
-      "forks": 3162,
+      "stars": 37538,
+      "forks": 3109,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14029,
-      "forks": 1490,
+      "stars": 14027,
+      "forks": 1491,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12873,
-      "forks": 620,
+      "stars": 12878,
+      "forks": 624,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10162,
       "forks": 1121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -111,21 +111,21 @@
       "user": "vegasbrianc",
       "description": "A docker-compose stack for Prometheus monitoring",
       "stars": 4553,
-      "forks": 1512
+      "forks": 1511
     },
     {
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4395,
-      "forks": 928,
+      "stars": 4393,
+      "forks": 926,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "chromebrew",
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
-      "stars": 2536,
+      "stars": 2537,
       "forks": 425,
       "language": { "name": "Ruby", "color": "#701516" }
     },
@@ -142,7 +142,7 @@
       "user": "weaveworks",
       "description": "Python library for building Grafana dashboards",
       "stars": 1978,
-      "forks": 321,
+      "forks": 320,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -220,6 +220,76 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/tower-telemetry",
+      "sha": "90610dc0c99d707436af00693e304188cba0d521",
+      "message": "chore(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.2 (#33)",
+      "url": "https://github.com/butlerx/tower-telemetry/commit/90610dc0c99d707436af00693e304188cba0d521",
+      "date": "2026-12-21T17:10:38Z"
+    },
+    {
+      "repo": "butlerx/hyper-tree-router",
+      "sha": "a878311d959a09899cff9047737f85bf07b879c2",
+      "message": "deps(deps): bump hyper-util from 0.1.21 to 0.1.22 (#40)",
+      "url": "https://github.com/butlerx/hyper-tree-router/commit/a878311d959a09899cff9047737f85bf07b879c2",
+      "date": "2026-12-20T21:43:20Z"
+    },
+    {
+      "repo": "butlerx/recipes",
+      "sha": "11c0ea8514261a589122511a543be03491a007be",
+      "message": "Bump jdx/mise-action from 5.5.0 to 5.6.0 (#13)",
+      "url": "https://github.com/butlerx/recipes/commit/11c0ea8514261a589122511a543be03491a007be",
+      "date": "2026-12-20T17:33:29Z"
+    },
+    {
+      "repo": "butlerx/hyper-tree-router",
+      "sha": "aa69af602cfbeeac1b53128377540e032a05b9d3",
+      "message": "deps(deps): bump tokio from 1.54.1 to 1.54.2 (#43)",
+      "url": "https://github.com/butlerx/hyper-tree-router/commit/aa69af602cfbeeac1b53128377540e032a05b9d3",
+      "date": "2026-12-20T21:42:55Z"
+    },
+    {
+      "repo": "butlerx/dotfiles",
+      "sha": "09decffb871272be66906d452415f5b008aad2af",
+      "message": "wip",
+      "url": "https://github.com/butlerx/dotfiles/commit/09decffb871272be66906d452415f5b008aad2af",
+      "date": "2026-12-21T11:29:36Z"
+    },
+    {
+      "repo": "butlerx/jellyfin-utils",
+      "sha": "6b76d5fdfb677e5b1887d14a6fea2f2e483c2a44",
+      "message": "chore: bump ruff from 0.17.6 to 0.17.7 (#58)",
+      "url": "https://github.com/butlerx/jellyfin-utils/commit/6b76d5fdfb677e5b1887d14a6fea2f2e483c2a44",
+      "date": "2026-12-21T11:08:40Z"
+    },
+    {
+      "repo": "butlerx/dotfiles",
+      "sha": "a3b26d3a7249948fa9bd3a80345ae9a0f00802fe",
+      "message": "Whee, good night.",
+      "url": "https://github.com/butlerx/dotfiles/commit/a3b26d3a7249948fa9bd3a80345ae9a0f00802fe",
+      "date": "2026-12-21T09:53:54Z"
+    },
+    {
+      "repo": "butlerx/pets-configurator",
+      "sha": "db8db920e40cdfc4e106dbc95c62f68cf024d080",
+      "message": "build(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.2 (#75)",
+      "url": "https://github.com/butlerx/pets-configurator/commit/db8db920e40cdfc4e106dbc95c62f68cf024d080",
+      "date": "2026-12-21T08:53:48Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "5f077efbe90b2dc5b483440bfcb3ca47c4c08879",
+      "message": ":sob: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/5f077efbe90b2dc5b483440bfcb3ca47c4c08879",
+      "date": "2026-12-20T04:02:48Z"
+    },
+    {
+      "repo": "butlerx/asciify",
+      "sha": "b95ad16682e46a5d0240051b7ed4898c4aba079a",
+      "message": "ci(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.2 (#20)",
+      "url": "https://github.com/butlerx/asciify/commit/b95ad16682e46a5d0240051b7ed4898c4aba079a",
+      "date": "2026-12-20T02:33:45Z"
+    },
+    {
       "repo": "butlerx/invbeertory",
       "sha": "1e87c84fc73383bd807e4409e6e7582b76b18cba",
       "message": "deps(deps): bump chrono from 0.4.45 to 0.4.46 (#86)",
@@ -232,76 +302,6 @@
       "message": "deps(deps): bump ureq from 3.5.2 to 3.6.0 (#83)",
       "url": "https://github.com/butlerx/invbeertory/commit/0279ec894402201c254097c1b94e7720991d6578",
       "date": "2026-12-19T08:25:01Z"
-    },
-    {
-      "repo": "butlerx/invbeertory",
-      "sha": "829f76fd2d259a27bc935c292867e0d768f3df82",
-      "message": "deps(deps): bump tokio from 1.54.1 to 1.54.2 (#85)",
-      "url": "https://github.com/butlerx/invbeertory/commit/829f76fd2d259a27bc935c292867e0d768f3df82",
-      "date": "2026-12-19T08:24:03Z"
-    },
-    {
-      "repo": "butlerx/invbeertory",
-      "sha": "27d51709cb34c4f57a608af90e6d42c7530caa96",
-      "message": "deps(deps): bump serde_json from 1.0.154 to 1.0.157 (#84)",
-      "url": "https://github.com/butlerx/invbeertory/commit/27d51709cb34c4f57a608af90e6d42c7530caa96",
-      "date": "2026-12-19T08:24:15Z"
-    },
-    {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "8099ec9f9ff4479e56fc2784ba1721a9e2405608",
-      "message": ":end: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/8099ec9f9ff4479e56fc2784ba1721a9e2405608",
-      "date": "2026-12-19T04:02:58Z"
-    },
-    {
-      "repo": "butlerx/invbeertory",
-      "sha": "48dbb615c155ca8689141af342af1ddedaadaa06",
-      "message": "chore(deps): bump jdx/mise-action from 5.5.0 to 5.6.0 (#82)",
-      "url": "https://github.com/butlerx/invbeertory/commit/48dbb615c155ca8689141af342af1ddedaadaa06",
-      "date": "2026-12-19T08:24:27Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "8d3ffdc8e8826408d69c8ae21b770d80a5a69861",
-      "message": "chore(deps): bump yargs from 18.2.0 to 18.2.1 (#777)",
-      "url": "https://github.com/butlerx/wetty/commit/8d3ffdc8e8826408d69c8ae21b770d80a5a69861",
-      "date": "2026-12-18T01:55:50Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "525a9a694d02a126d7c4c425bd84fa6d6c556f6b",
-      "message": "chore(deps): bump getrandom from 0.4.3 to 0.4.4 (#781)",
-      "url": "https://github.com/butlerx/wetty/commit/525a9a694d02a126d7c4c425bd84fa6d6c556f6b",
-      "date": "2026-12-18T02:00:05Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "ed069f9bf9465e28a2cb258c837446a462397ff5",
-      "message": "chore(deps): bump sass from 1.108.2 to 1.109.0 (#779)",
-      "url": "https://github.com/butlerx/wetty/commit/ed069f9bf9465e28a2cb258c837446a462397ff5",
-      "date": "2026-12-18T01:56:52Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "7dfdcb14d2ba6f312355bb18dc8d7aeea74a5bf8",
-      "message": "ci(deps): bump Swatinem/rust-cache from eedcf2fb1c22f010a0eb66b92f378c110977f266 to df37377b3192c40600c03a34012e0a8131f55926 (#772)",
-      "url": "https://github.com/butlerx/wetty/commit/7dfdcb14d2ba6f312355bb18dc8d7aeea74a5bf8",
-      "date": "2026-12-18T08:40:51Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "103355f273f8fcd3fb2fdab39c8ddbcdb2e570aa",
-      "message": "chore(deps): bump the napi group with 2 updates (#780)",
-      "url": "https://github.com/butlerx/wetty/commit/103355f273f8fcd3fb2fdab39c8ddbcdb2e570aa",
-      "date": "2026-12-18T02:00:36Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "c5cecf5adeaba389d1732e64b942132b56d82e04",
-      "message": "chore(deps): bump the eslint group with 2 updates (#775)",
-      "url": "https://github.com/butlerx/wetty/commit/c5cecf5adeaba389d1732e64b942132b56d82e04",
-      "date": "2026-12-18T01:55:06Z"
     }
   ],
   "contributions": [
@@ -351,25 +351,6 @@
       "url": "https://github.com/butlerx/syphon-go/pull/7",
       "state": "CLOSED",
       "bodyHTML": "Bumps [golang.org/x/text](https://github.com/golang/text) from 0.3.2 to 0.3.8.\n\u003cdetails\u003e\n\u003csummary\u003eCommits\u003c/summary\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/434eadcdbc3b0256971992e8c70027278364c72c\"\u003e\u003ccode\u003e434eadc\u003c/code\u003e\u003c/a\u003e language: reject excessively large Accept-Language strings\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/23407e72ed5b895a2dfd230aec777f4fbe026d6a\"\u003e\u003ccode\u003e23407e7\u003c/code\u003e\u003c/a\u003e go.mod: ignore cyclic dependency for tagging\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/b18d3dd8a4b426ebedcf279b593e85ac4985b9d3\"\u003e\u003ccode\u003eb18d3dd\u003c/code\u003e\u003c/a\u003e secure/precis: replace bytes.Compare with bytes.Equal\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/795e854ff348c9cac4fd0033ce04c417705dd0bb\"\u003e\u003ccode\u003e795e854\u003c/code\u003e\u003c/a\u003e all: replace io/ioutil with io and os package\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/b0ca10ff35f1325c7d0ac7830fe3f036bd72d8f9\"\u003e\u003ccode\u003eb0ca10f\u003c/code\u003e\u003c/a\u003e internal/language: bump script types to uint16 and update registry\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/ba9b0e1d4b03523c708709935fbc961124b6967b\"\u003e\u003ccode\u003eba9b0e1\u003c/code\u003e\u003c/a\u003e go.mod: update x/tools to HEAD\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/d03b41800055b01e3895b1e047af09733c93bf63\"\u003e\u003ccode\u003ed03b418\u003c/code\u003e\u003c/a\u003e A+C: delete AUTHORS and CONTRIBUTORS\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/b4bca84b03619dba00657375259024a7f8ae6712\"\u003e\u003ccode\u003eb4bca84\u003c/code\u003e\u003c/a\u003e language/display: fix Tag method comment\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/ea49e3e2d5b3f1518081d8bc53ffefc8bc60ecec\"\u003e\u003ccode\u003eea49e3e\u003c/code\u003e\u003c/a\u003e go.mod: update x/tools to HEAD\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://github.com/golang/text/commit/78819d01d041a94e055bbaa2d95e5e4d49e8f8a0\"\u003e\u003ccode\u003e78819d0\u003c/code\u003e\u003c/a\u003e go.mod: update to golang.org/x/text v0.1.10\u003c/li\u003e\n\u003cli\u003eAdditional commits viewable in \u003ca href=\"https://github.com/golang/text/compare/v0.3.2...v0.3.8\"\u003ecompare view\u003c/a\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/details\u003e\n\u003cbr /\u003e\n\n\n[![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=golang.org/x/text\u0026package-manager=go_modules\u0026previous-version=0.3.2\u0026new-version=0.3.8)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nDependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n\u003cdetails\u003e\n\u003csummary\u003eDependabot commands and options\u003c/summary\u003e\n\u003cbr /\u003e\n\nYou can trigger Dependabot actions by commenting on this PR:\n- `@dependabot rebase` will rebase this PR\n- `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it\n- `@dependabot merge` will merge this PR after your CI passes on it\n- `@dependabot squash and merge` will squash and merge this PR after your CI passes on it\n- `@dependabot cancel merge` will cancel a previously requested merge and block automerging\n- `@dependabot reopen` will reopen this PR if it is closed\n- `@dependabot close` will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n- `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n- `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n- `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)\n- `@dependabot use these labels` will set the current labels as the default for future PRs for this repo and language\n- `@dependabot use these reviewers` will set the current reviewers as the default for future PRs for this repo and language\n- `@dependabot use these assignees` will set the current assignees as the default for future PRs for this repo and language\n- `@dependabot use this milestone` will set the current milestone as the default for future PRs for this repo and language\n\nYou can disable automated security fix PRs for this repo from the [Security Alerts page](https://github.com/butlerx/syphon-go/network/alerts).\n\n\u003c/details\u003e"
-    },
-    {
-      "repo": { "url": "https://github.com/butlerx/syphon-go", "name": "syphon-go", "owner": "butlerx", "stars": 0 },
-      "title": "ci: drop the CodeQL workflow for default setup",
-      "url": "https://github.com/butlerx/syphon-go/pull/8",
-      "state": "CLOSED",
-      "bodyHTML": "CodeQL default setup is now turned on for this repo in Settings → Code security. GitHub picks the languages and keeps the analysis up to date, with no workflow file. Once default setup is on, GitHub rejects uploads from an advanced CodeQL workflow, so this one is removed."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/fastify-bookshelfjs",
-        "name": "fastify-bookshelfjs",
-        "owner": "butlerx",
-        "stars": 8
-      },
-      "title": "chore(main): release 3.0.0",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/pull/45",
-      "state": "MERGED",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [3.0.0](https://github.com/butlerx/fastify-bookshelfjs/compare/v2.0.0...v3.0.0) (2026-12-13)\n\n\n### ⚠ BREAKING CHANGES\n\n* drop fastify 4 support ([#49](https://github.com/butlerx/fastify-bookshelfjs/issues/49))\n* fastify 3 is no longer supported; use fastify 4 or 5. knex 0.x is replaced by knex 3, and Node.js 22 or later is required.\n\n### Features\n\n* drop fastify 4 support ([#49](https://github.com/butlerx/fastify-bookshelfjs/issues/49)) ([b692fd7](https://github.com/butlerx/fastify-bookshelfjs/commit/b692fd76f55f249b1d5a2f291437e39a8e4fa0f1))\n* support fastify 4 and 5 and modernise tooling ([#44](https://github.com/butlerx/fastify-bookshelfjs/issues/44)) ([5e2e474](https://github.com/butlerx/fastify-bookshelfjs/commit/5e2e474c64d40e15d58b93c0cf654810f5072556))\n\n\n### Bug Fixes\n\n* **deps:** override tar, glob and minimatch to patched versions ([#48](https://github.com/butlerx/fastify-bookshelfjs/issues/48)) ([7a736bc](https://github.com/butlerx/fastify-bookshelfjs/commit/7a736bc75fc19d238a4094ed694d9db01c918e5b))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
     }
   ]
 }
