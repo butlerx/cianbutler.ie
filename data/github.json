@@ -20,8 +20,8 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14028,
-      "forks": 1490,
+      "stars": 14027,
+      "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
@@ -37,15 +37,15 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4393,
-      "forks": 926,
+      "forks": 929,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5851,
-      "forks": 195,
+      "stars": 5856,
+      "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     }
   ],
@@ -54,32 +54,32 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96536,
-      "forks": 10719,
+      "stars": 96592,
+      "forks": 10717,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37559,
-      "forks": 3125,
+      "stars": 37557,
+      "forks": 3121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14028,
-      "forks": 1490,
+      "stars": 14027,
+      "forks": 1489,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12887,
-      "forks": 627,
+      "stars": 12891,
+      "forks": 636,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -94,8 +94,8 @@
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5851,
-      "forks": 195,
+      "stars": 5856,
+      "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -118,14 +118,14 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4393,
-      "forks": 926,
+      "forks": 929,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "chromebrew",
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
-      "stars": 2537,
+      "stars": 2536,
       "forks": 425,
       "language": { "name": "Ruby", "color": "#701516" }
     },
@@ -173,8 +173,8 @@
       "repo": "scripts",
       "user": "weechat",
       "description": "Official scripts for WeeChat.",
-      "stars": 244,
-      "forks": 246,
+      "stars": 245,
+      "forks": 247,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -220,6 +220,55 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/travel-mapper",
+      "sha": "75773ef987ea29ff94e3bfba2005b3d1353dc3dc",
+      "message": "deps(deps): bump tracing from 0.1.44 to 0.1.45 (#96)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/75773ef987ea29ff94e3bfba2005b3d1353dc3dc",
+      "date": "2026-12-22T23:50:23Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "0ec769c22ae76fcecca5dc648fc41a0f11119a98",
+      "message": "deps(deps): bump rand from 0.10.4 to 0.10.5 (#92)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/0ec769c22ae76fcecca5dc648fc41a0f11119a98",
+      "date": "2026-12-22T23:50:32Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "0cfb90b7827c46faa792a07fcfe05580978b2aa8",
+      "message": "chore(deps): bump googleapis/release-please-action from 5.0.1 to 5.0.3 (#87)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/0cfb90b7827c46faa792a07fcfe05580978b2aa8",
+      "date": "2026-12-22T23:46:22Z"
+    },
+    {
+      "repo": "butlerx/jetlag",
+      "sha": "0f6d076a55639d7b28394cae1ebe512f5a6cfebd",
+      "message": "docs: link Near in community tools",
+      "url": "https://github.com/butlerx/jetlag/commit/0f6d076a55639d7b28394cae1ebe512f5a6cfebd",
+      "date": "2026-12-22T10:44:37Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "ec65ec9bd865fda130b05b9e8f52ab9394b2c9c8",
+      "message": ":clock330: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/ec65ec9bd865fda130b05b9e8f52ab9394b2c9c8",
+      "date": "2026-12-23T04:02:57Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "74b0697f7646c722dcf6e4eaa4a2795c323ca652",
+      "message": "deps(deps): bump lettre from 0.11.25 to 0.11.26 (#94)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/74b0697f7646c722dcf6e4eaa4a2795c323ca652",
+      "date": "2026-12-22T23:51:41Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "61eecba54fe62b155d3d904db389557570a8434c",
+      "message": "chore(deps): bump jdx/mise-action from 5.6.0 to 5.6.1 (#88)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/61eecba54fe62b155d3d904db389557570a8434c",
+      "date": "2026-12-22T23:46:16Z"
+    },
+    {
       "repo": "butlerx/cianbutler.ie",
       "sha": "2d52b2b0ceaee1948ea51844536a5e17f266de24",
       "message": ":rice_scene: Rebuild data/github.json",
@@ -253,55 +302,6 @@
       "message": "chore(deps): bump jdx/mise-action from 5.5.0 to 5.6.1 (#12)",
       "url": "https://github.com/butlerx/syphon/commit/76e9913fbcb26ccf8f756679eca57ee0a42f353f",
       "date": "2026-12-22T12:01:33Z"
-    },
-    {
-      "repo": "butlerx/jellyfin-utils",
-      "sha": "8c7fcbf45037cab9655cad0f2ca1a7f2a0158d32",
-      "message": "chore: bump ty from 1.2.0 to 1.4.0 (#59)",
-      "url": "https://github.com/butlerx/jellyfin-utils/commit/8c7fcbf45037cab9655cad0f2ca1a7f2a0158d32",
-      "date": "2026-12-21T11:08:52Z"
-    },
-    {
-      "repo": "butlerx/jellyfin-utils",
-      "sha": "87b8934c453bbf7b496f032717b1f5459d2e550f",
-      "message": "ci: bump googleapis/release-please-action from 5.0.0 to 5.0.2 (#57)",
-      "url": "https://github.com/butlerx/jellyfin-utils/commit/87b8934c453bbf7b496f032717b1f5459d2e550f",
-      "date": "2026-12-21T11:08:30Z"
-    },
-    {
-      "repo": "butlerx/syphon",
-      "sha": "195cc20655cf67193b416b3068af6cdfe278b46c",
-      "message": "chore(deps): bump taiki-e/install-action from 2.90.16 to 2.91.1 (#14)",
-      "url": "https://github.com/butlerx/syphon/commit/195cc20655cf67193b416b3068af6cdfe278b46c",
-      "date": "2026-12-22T09:11:46Z"
-    },
-    {
-      "repo": "butlerx/fastify-bookshelfjs",
-      "sha": "8a23221213be89e4c45fefae498490676d05f145",
-      "message": "ci: bump googleapis/release-please-action from 5.0.0 to 5.0.2 (#51)",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/commit/8a23221213be89e4c45fefae498490676d05f145",
-      "date": "2026-12-21T06:08:16Z"
-    },
-    {
-      "repo": "butlerx/hyper-tree-router",
-      "sha": "3f092b4783710e7992a5fea62270f54b8414744f",
-      "message": "deps(deps): bump serde from 1.0.229 to 1.0.230 (#41)",
-      "url": "https://github.com/butlerx/hyper-tree-router/commit/3f092b4783710e7992a5fea62270f54b8414744f",
-      "date": "2026-12-20T21:43:57Z"
-    },
-    {
-      "repo": "butlerx/hyper-tree-router",
-      "sha": "ffe8c57e6c41c0e70389c57db70b49dc2b755bb8",
-      "message": "build(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.2 (#38)",
-      "url": "https://github.com/butlerx/hyper-tree-router/commit/ffe8c57e6c41c0e70389c57db70b49dc2b755bb8",
-      "date": "2026-12-20T21:42:28Z"
-    },
-    {
-      "repo": "butlerx/git-emoji",
-      "sha": "65ff216937038ca76dd174c276067b073583273a",
-      "message": "ci(deps): bump jdx/mise-action from 5.5.0 to 5.6.0 (#10)",
-      "url": "https://github.com/butlerx/git-emoji/commit/65ff216937038ca76dd174c276067b073583273a",
-      "date": "2026-12-20T20:54:58Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5851
+        "stars": 5856
       },
       "title": "Fix metrics collection inaccuracies and overlaps",
       "url": "https://github.com/emmett-framework/granian/pull/929",
@@ -323,13 +323,6 @@
       "url": "https://github.com/butlerx/syphon/pull/7",
       "state": "MERGED",
       "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [0.2.0](https://github.com/butlerx/syphon/compare/v0.1.0...v0.2.0) (2026-12-14)\n\n\n### ⚠ BREAKING CHANGES\n\n* a slow but working destination now slows receivers instead of dropping metrics.\n* OpenMetrics and Prometheus names of metrics with units gain a unit suffix: syphon_uploader_send_duration is now syphon_uploader_send_duration_seconds.\n* graphite output no longer percent-encodes characters such as `/`, `:` or `+`: route=%2Fa is now route=/a.\n* counters served as OpenMetrics or Prometheus text now end in _total, e.g. an OTLP sum http.requests becomes http_requests_total, and families gain # TYPE lines.\n* [metric] endpoint and prefix are removed; use [[metric.uploader.tcp]] or [[metric.uploader.udp]] for a carbon endpoint. Internal metric names, tags and counter semantics change as above.\n* Error::ParseConfig's source is now a config::ConfigError, not a toml::de::Error.\n* config keys are kebab-case. In [otlp], grpc_listen and http_listen are now grpc-listen and http-listen.\n* invalid config keys are now rejected, uploader ports must be 0-65535, and the file receiver reads its file once instead of spinning at EOF.\n\n### Features\n\n* carry metric types and descriptions through to typed outputs ([33d30f3](https://github.com/butlerx/syphon/commit/33d30f3baf0bcd6163497030e5a84cc147f4a5c9))\n* carry units from OpenMetrics, OTLP and internal metrics ([a9b6994](https://github.com/butlerx/syphon/commit/a9b6994cc9805fa01667a7bdb839edb2ca74036e))\n* harden HTTP receivers with tower-http layers ([2ebd2c3](https://github.com/butlerx/syphon/commit/2ebd2c37cfc3be46debc05bdb96738feaed8d8a2))\n* OpenTelemetry, OpenMetrics and StatsD receivers and uploaders ([0ca726c](https://github.com/butlerx/syphon/commit/0ca726c606f2fc6c79a7e9460b560f3323df0bb4))\n* override config values with SYPHON_ environment variables ([c66ae74](https://github.com/butlerx/syphon/commit/c66ae743db3a97079951d58ed587524c3e800fc6))\n* promiscuous TCP listening ([cee2ede](https://github.com/butlerx/syphon/commit/cee2ede970d5fa57d10952768a8a89cc4ac311f9)), closes [#5](https://github.com/butlerx/syphon/issues/5)\n* report internal metrics through the metrics crate, to any uploader ([4b80be3](https://github.com/butlerx/syphon/commit/4b80be3dc8bafd24fda8c73b91f351b81efdaec8))\n* retry and time out uploads with tower layers ([053008e](https://github.com/butlerx/syphon/commit/053008eb4edb5c06011600b80adae45ce3610828))\n* rewrite on tokio 1 with prometheus, promiscuous UDP and internal metrics ([aedd61c](https://github.com/butlerx/syphon/commit/aedd61cdca1f684f392dc23ed813cf5053f71209))\n\n\n### Bug Fixes\n\n* end the promiscuous receiver's warn arm with a semicolon ([ea47fdf](https://github.com/butlerx/syphon/commit/ea47fdf7b54a3539425addee6c17c447209f8fe6))\n* keep reading metrics while an upload retries ([ad95602](https://github.com/butlerx/syphon/commit/ad95602cce91fe9af368d5f5a49dab7f43beffd4))\n* keep tags raw; escape only graphite output, only what it forbids ([8c4da20](https://github.com/butlerx/syphon/commit/8c4da208d179473322b5caa730ff6746b8bc09ae))\n* pace receivers to healthy uploaders; bound memory and CPU hot paths ([0c0ae52](https://github.com/butlerx/syphon/commit/0c0ae528458e7d30edc6855a38bb032b12695f90))\n\n\n### Code Improvements\n\n* call graphite::line directly, not Metric's Display ([2a07f18](https://github.com/butlerx/syphon/commit/2a07f18dc7f47dec584e6fdc2f1d94dc5659339f))\n* derive config defaults with educe; one module per section ([14ff37b](https://github.com/butlerx/syphon/commit/14ff37b64d225c8a3b91e7b02416973f716b2f0e))\n* follow the Rust and axum style guides ([d1406b5](https://github.com/butlerx/syphon/commit/d1406b5c2a63cf6c68856ac7f625a4bae81840e5))\n* give Metric its own Display, graphite free functions ([866727d](https://github.com/butlerx/syphon/commit/866727dcbb26df6b039d7047bae80e1dbd09dc21))\n* move every format's syntax into format/ ([f07af6d](https://github.com/butlerx/syphon/commit/f07af6dd5d899ba17a53f984b31314b20c53b56b))\n* move wire formats into a format module ([b24bb00](https://github.com/butlerx/syphon/commit/b24bb0022148fb7d532086942da73ed91d9017d1))\n* parse config durations with jiff ([43b9f2b](https://github.com/butlerx/syphon/commit/43b9f2b886897b4b5bf9d91571a83c6374c188c8))\n* split config into submodules ([80fa5f7](https://github.com/butlerx/syphon/commit/80fa5f73e9ab464d90aa54beca65e4083a6e5603))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
-    },
-    {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5502 },
-      "title": "chore(main): release 5.1.0",
-      "url": "https://github.com/butlerx/wetty/pull/771",
-      "state": "MERGED",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.1.0](https://github.com/butlerx/wetty/compare/v5.0.0...v5.1.0) (2026-12-14)\n\n\n### Features\n\n* ship prebuilt servers for FreeBSD and NetBSD x64 ([c9ef284](https://github.com/butlerx/wetty/commit/c9ef284e752f2dce58682723a0a75fd9dc1a2e8c))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
     }
   ]
 }
