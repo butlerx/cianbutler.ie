@@ -21,7 +21,7 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14027,
-      "forks": 1489,
+      "forks": 1490,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
@@ -37,14 +37,14 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4393,
-      "forks": 929,
+      "forks": 932,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5856,
+      "stars": 5858,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     }
@@ -54,15 +54,15 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96592,
-      "forks": 10717,
+      "stars": 96616,
+      "forks": 10705,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37557,
+      "stars": 37561,
       "forks": 3121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -71,15 +71,15 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14027,
-      "forks": 1489,
+      "forks": 1490,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12891,
-      "forks": 636,
+      "stars": 12893,
+      "forks": 637,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -94,7 +94,7 @@
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5856,
+      "stars": 5858,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -118,14 +118,14 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4393,
-      "forks": 929,
+      "forks": 932,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "chromebrew",
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
-      "stars": 2536,
+      "stars": 2537,
       "forks": 425,
       "language": { "name": "Ruby", "color": "#701516" }
     },
@@ -133,8 +133,8 @@
       "repo": "helm-charts",
       "user": "grafana",
       "description": "",
-      "stars": 2016,
-      "forks": 2497,
+      "stars": 2017,
+      "forks": 2498,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -220,6 +220,13 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "9f84391e8063d64be5909a95649702eb00bfaec7",
+      "message": ":flushed: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/9f84391e8063d64be5909a95649702eb00bfaec7",
+      "date": "2026-12-24T04:03:14Z"
+    },
+    {
       "repo": "butlerx/travel-mapper",
       "sha": "75773ef987ea29ff94e3bfba2005b3d1353dc3dc",
       "message": "deps(deps): bump tracing from 0.1.44 to 0.1.45 (#96)",
@@ -295,13 +302,6 @@
       "message": "deps(deps): bump indexmap from 2.14.2 to 2.15.0 (#95)",
       "url": "https://github.com/butlerx/travel-mapper/commit/0a19baeec700c8c1b1f9fdd4a89cfcae24168439",
       "date": "2026-12-22T23:49:45Z"
-    },
-    {
-      "repo": "butlerx/syphon",
-      "sha": "76e9913fbcb26ccf8f756679eca57ee0a42f353f",
-      "message": "chore(deps): bump jdx/mise-action from 5.5.0 to 5.6.1 (#12)",
-      "url": "https://github.com/butlerx/syphon/commit/76e9913fbcb26ccf8f756679eca57ee0a42f353f",
-      "date": "2026-12-22T12:01:33Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
         "url": "https://github.com/emmett-framework/granian",
         "name": "granian",
         "owner": "emmett-framework",
-        "stars": 5856
+        "stars": 5858
       },
       "title": "Fix metrics collection inaccuracies and overlaps",
       "url": "https://github.com/emmett-framework/granian/pull/929",
