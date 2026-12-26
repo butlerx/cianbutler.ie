@@ -4,7 +4,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5502,
+      "stars": 5503,
       "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -21,7 +21,7 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14027,
-      "forks": 1492,
+      "forks": 1493,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
@@ -37,14 +37,14 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4393,
-      "forks": 936,
+      "forks": 937,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5858,
+      "stars": 5863,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     }
@@ -54,16 +54,16 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96651,
-      "forks": 10705,
+      "stars": 96695,
+      "forks": 10708,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37563,
-      "forks": 3121,
+      "stars": 37571,
+      "forks": 3120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -71,15 +71,15 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14027,
-      "forks": 1492,
+      "forks": 1493,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12897,
-      "forks": 638,
+      "stars": 12903,
+      "forks": 643,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
@@ -94,7 +94,7 @@
       "repo": "granian",
       "user": "emmett-framework",
       "description": "A Rust HTTP server for Python applications",
-      "stars": 5858,
+      "stars": 5863,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -102,7 +102,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5502,
+      "stars": 5503,
       "forks": 772,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -118,7 +118,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4393,
-      "forks": 936,
+      "forks": 937,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -126,7 +126,7 @@
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
       "stars": 2538,
-      "forks": 425,
+      "forks": 426,
       "language": { "name": "Ruby", "color": "#701516" }
     },
     {
@@ -220,91 +220,105 @@
   ],
   "commits": [
     {
-      "repo": "butlerx/recipes",
-      "sha": "e391cd7e114397fdc2adc43081b3f64e4e064bde",
-      "message": "feat: add tempura, gratin and turnip tart recipes",
-      "url": "https://github.com/butlerx/recipes/commit/e391cd7e114397fdc2adc43081b3f64e4e064bde",
-      "date": "2026-12-24T18:30:04Z"
+      "repo": "butlerx/wetty",
+      "sha": "15a41ed88e7fb153b6b146ab0e4c051035ecd854",
+      "message": "fix(ci): build release artifacts from the tagged commit",
+      "url": "https://github.com/butlerx/wetty/commit/15a41ed88e7fb153b6b146ab0e4c051035ecd854",
+      "date": "2026-12-25T08:07:11Z"
     },
     {
-      "repo": "butlerx/recipes",
-      "sha": "ddbc635e2611e3c3934079d1c1e792a1203af37b",
-      "message": "feat: enable recipe search with the latest theme",
-      "url": "https://github.com/butlerx/recipes/commit/ddbc635e2611e3c3934079d1c1e792a1203af37b",
-      "date": "2026-12-24T18:30:03Z"
+      "repo": "butlerx/dotfiles",
+      "sha": "6d0318fc03dd50d1d4b902094d25c7dcee3745bc",
+      "message": "this is Spartaaaaaaaa",
+      "url": "https://github.com/butlerx/dotfiles/commit/6d0318fc03dd50d1d4b902094d25c7dcee3745bc",
+      "date": "2026-12-25T14:31:11Z"
     },
     {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "9f84391e8063d64be5909a95649702eb00bfaec7",
-      "message": ":flushed: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/9f84391e8063d64be5909a95649702eb00bfaec7",
-      "date": "2026-12-24T04:03:14Z"
+      "repo": "butlerx/dotfiles",
+      "sha": "a150c4413990651285b33f3f629a15bd715a07ef",
+      "message": "yolo push",
+      "url": "https://github.com/butlerx/dotfiles/commit/a150c4413990651285b33f3f629a15bd715a07ef",
+      "date": "2026-12-25T09:22:41Z"
     },
     {
-      "repo": "butlerx/travel-mapper",
-      "sha": "75773ef987ea29ff94e3bfba2005b3d1353dc3dc",
-      "message": "deps(deps): bump tracing from 0.1.44 to 0.1.45 (#96)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/75773ef987ea29ff94e3bfba2005b3d1353dc3dc",
-      "date": "2026-12-22T23:50:23Z"
+      "repo": "butlerx/wetty",
+      "sha": "76c98f8b4fa1b083b9b03fe5d1d14617b6c83b32",
+      "message": "ci(deps): bump Swatinem/rust-cache from df37377b3192c40600c03a34012e0a8131f55926 to 770a4141d216c808f6a0edd5ce7e70f2a7731e2f (#785)",
+      "url": "https://github.com/butlerx/wetty/commit/76c98f8b4fa1b083b9b03fe5d1d14617b6c83b32",
+      "date": "2026-12-25T05:09:35Z"
     },
     {
-      "repo": "butlerx/travel-mapper",
-      "sha": "0ec769c22ae76fcecca5dc648fc41a0f11119a98",
-      "message": "deps(deps): bump rand from 0.10.4 to 0.10.5 (#92)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/0ec769c22ae76fcecca5dc648fc41a0f11119a98",
-      "date": "2026-12-22T23:50:32Z"
+      "repo": "butlerx/wetty",
+      "sha": "c8e215edceee8492a0b2fc6df04a7ca9e1f03057",
+      "message": "chore(main): release 5.1.2",
+      "url": "https://github.com/butlerx/wetty/commit/c8e215edceee8492a0b2fc6df04a7ca9e1f03057",
+      "date": "2026-12-25T08:09:12Z"
     },
     {
-      "repo": "butlerx/travel-mapper",
-      "sha": "0cfb90b7827c46faa792a07fcfe05580978b2aa8",
-      "message": "chore(deps): bump googleapis/release-please-action from 5.0.1 to 5.0.3 (#87)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/0cfb90b7827c46faa792a07fcfe05580978b2aa8",
-      "date": "2026-12-22T23:46:22Z"
+      "repo": "butlerx/wetty",
+      "sha": "4a1285167ccb5e95e52e320d17699acd82d5cfbb",
+      "message": "chore(deps): bump tsx from 4.23.15 to 4.23.16 (#788)",
+      "url": "https://github.com/butlerx/wetty/commit/4a1285167ccb5e95e52e320d17699acd82d5cfbb",
+      "date": "2026-12-25T01:57:45Z"
     },
     {
-      "repo": "butlerx/jetlag",
-      "sha": "0f6d076a55639d7b28394cae1ebe512f5a6cfebd",
-      "message": "docs: link Near in community tools",
-      "url": "https://github.com/butlerx/jetlag/commit/0f6d076a55639d7b28394cae1ebe512f5a6cfebd",
-      "date": "2026-12-22T10:44:37Z"
+      "repo": "butlerx/wetty",
+      "sha": "e2b5225625a4f7611474244b719df550484a4d5c",
+      "message": "ci(deps): bump googleapis/release-please-action from 5.0.2 to 5.0.3 (#783)",
+      "url": "https://github.com/butlerx/wetty/commit/e2b5225625a4f7611474244b719df550484a4d5c",
+      "date": "2026-12-25T01:56:46Z"
     },
     {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "ec65ec9bd865fda130b05b9e8f52ab9394b2c9c8",
-      "message": ":clock330: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/ec65ec9bd865fda130b05b9e8f52ab9394b2c9c8",
-      "date": "2026-12-23T04:02:57Z"
+      "repo": "butlerx/dotfiles",
+      "sha": "7594f0b2b2edd8bc97c02322921499b16cdd1b5b",
+      "message": "Now added delete for real",
+      "url": "https://github.com/butlerx/dotfiles/commit/7594f0b2b2edd8bc97c02322921499b16cdd1b5b",
+      "date": "2026-12-25T08:21:57Z"
     },
     {
-      "repo": "butlerx/travel-mapper",
-      "sha": "74b0697f7646c722dcf6e4eaa4a2795c323ca652",
-      "message": "deps(deps): bump lettre from 0.11.25 to 0.11.26 (#94)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/74b0697f7646c722dcf6e4eaa4a2795c323ca652",
-      "date": "2026-12-22T23:51:41Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "61eecba54fe62b155d3d904db389557570a8434c",
-      "message": "chore(deps): bump jdx/mise-action from 5.6.0 to 5.6.1 (#88)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/61eecba54fe62b155d3d904db389557570a8434c",
-      "date": "2026-12-22T23:46:16Z"
+      "repo": "butlerx/dotfiles",
+      "sha": "adc23191269a138329dbf9e04b2f1ebaa614c45c",
+      "message": "I don't know what these changes are supposed to accomplish but somebody told me to make them.",
+      "url": "https://github.com/butlerx/dotfiles/commit/adc23191269a138329dbf9e04b2f1ebaa614c45c",
+      "date": "2026-12-25T07:46:03Z"
     },
     {
       "repo": "butlerx/cianbutler.ie",
-      "sha": "2d52b2b0ceaee1948ea51844536a5e17f266de24",
-      "message": ":rice_scene: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/2d52b2b0ceaee1948ea51844536a5e17f266de24",
-      "date": "2026-12-22T04:02:56Z"
+      "sha": "9bc74f4e170436db1895773809886bc58b62cbb0",
+      "message": ":heavy_check_mark: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/9bc74f4e170436db1895773809886bc58b62cbb0",
+      "date": "2026-12-25T04:03:00Z"
     },
     {
-      "repo": "butlerx/travel-mapper",
-      "sha": "2fde6ee21f52f7cf0d3f147a5f79d28fedca54ed",
-      "message": "deps(deps): bump chrono from 0.4.45 to 0.4.46 (#97)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/2fde6ee21f52f7cf0d3f147a5f79d28fedca54ed",
-      "date": "2026-12-22T23:51:47Z"
+      "repo": "butlerx/wetty",
+      "sha": "65e8d60d2cdc070e0bd96ce296874b95208ef5b0",
+      "message": "chore(deps): bump the eslint group across 1 directory with 2 updates (#786)",
+      "url": "https://github.com/butlerx/wetty/commit/65e8d60d2cdc070e0bd96ce296874b95208ef5b0",
+      "date": "2026-12-25T02:08:22Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "02f0c4fd63986f99e671fa66c0bc3003912fc2a0",
+      "message": "chore(deps): bump file-type from 22.3.0 to 22.4.0 (#794)",
+      "url": "https://github.com/butlerx/wetty/commit/02f0c4fd63986f99e671fa66c0bc3003912fc2a0",
+      "date": "2026-12-25T01:59:56Z"
     }
   ],
   "contributions": [
+    {
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5503 },
+      "title": "chore(main): release 5.1.2",
+      "url": "https://github.com/butlerx/wetty/pull/796",
+      "state": "OPEN",
+      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.1.2](https://github.com/butlerx/wetty/compare/v5.1.1...v5.1.2) (2026-12-25)\n\n\n### Bug Fixes\n\n* **ci:** build release artifacts from the tagged commit ([15a41ed](https://github.com/butlerx/wetty/commit/15a41ed88e7fb153b6b146ab0e4c051035ecd854))\n* **ci:** resolve Docker metadata for pinned release checkouts ([32722c8](https://github.com/butlerx/wetty/commit/32722c818a0260d57d75ff3d408561f9e643b758))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
+    },
+    {
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5503 },
+      "title": "chore(main): release 5.1.1",
+      "url": "https://github.com/butlerx/wetty/pull/795",
+      "state": "MERGED",
+      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.1.1](https://github.com/butlerx/wetty/compare/v5.1.0...v5.1.1) (2026-12-25)\n\n\n### Bug Fixes\n\n* **server:** accept same-origin requests with explicit default ports ([826d4c4](https://github.com/butlerx/wetty/commit/826d4c408bdd13b19034f3f90ead9fdf49e71ca7)), refs [#782](https://github.com/butlerx/wetty/issues/782)\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
+    },
     {
       "repo": {
         "url": "https://github.com/butlerx/pets-configurator",
