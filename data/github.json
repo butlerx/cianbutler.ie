@@ -28,7 +28,7 @@
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10162,
+      "stars": 10163,
       "forks": 1121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -37,13 +37,13 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4393,
-      "forks": 937,
+      "forks": 938,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "granian",
       "user": "emmett-framework",
-      "description": "A Rust HTTP server for Python applications",
+      "description": "The Rust HTTP server for Python applications",
       "stars": 5863,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
@@ -54,16 +54,16 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96695,
-      "forks": 10708,
+      "stars": 96765,
+      "forks": 10713,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37571,
-      "forks": 3120,
+      "stars": 37574,
+      "forks": 3125,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
@@ -78,22 +78,22 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12903,
-      "forks": 643,
+      "stars": 12915,
+      "forks": 648,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10162,
+      "stars": 10163,
       "forks": 1121,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "granian",
       "user": "emmett-framework",
-      "description": "A Rust HTTP server for Python applications",
+      "description": "The Rust HTTP server for Python applications",
       "stars": 5863,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
@@ -118,14 +118,14 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4393,
-      "forks": 937,
+      "forks": 938,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "chromebrew",
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
-      "stars": 2538,
+      "stars": 2540,
       "forks": 426,
       "language": { "name": "Ruby", "color": "#701516" }
     },
@@ -134,7 +134,7 @@
       "user": "grafana",
       "description": "",
       "stars": 2017,
-      "forks": 2498,
+      "forks": 2496,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -142,7 +142,7 @@
       "user": "weaveworks",
       "description": "Python library for building Grafana dashboards",
       "stars": 1977,
-      "forks": 320,
+      "forks": 321,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -220,6 +220,41 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/invbeertory",
+      "sha": "e39fe28162a537a66d90e138dd8372aceb368ed7",
+      "message": "chore(deps): bump jdx/mise-action from 5.6.0 to 5.6.2 (#88)",
+      "url": "https://github.com/butlerx/invbeertory/commit/e39fe28162a537a66d90e138dd8372aceb368ed7",
+      "date": "2026-12-26T08:25:15Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "7ea3380055237c74163ee45c30631a422a8f45ef",
+      "message": "chore(main): release 5.1.1 (#795)",
+      "url": "https://github.com/butlerx/wetty/commit/7ea3380055237c74163ee45c30631a422a8f45ef",
+      "date": "2026-12-25T05:11:03Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "cb11e7e372603a17b1001583ac9a68352862c402",
+      "message": ":slot_machine: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/cb11e7e372603a17b1001583ac9a68352862c402",
+      "date": "2026-12-26T04:02:48Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "29035a75cbe83175ba43259a463a2543cb263fb5",
+      "message": "chore(deps): bump tracing-subscriber from 0.3.23 to 0.3.24 (#790)",
+      "url": "https://github.com/butlerx/wetty/commit/29035a75cbe83175ba43259a463a2543cb263fb5",
+      "date": "2026-12-25T02:02:56Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "54180ec7561308068f83aca51dadfe6bf1ecf059",
+      "message": "chore(deps): bump jsdom from 31.2.0 to 31.3.0 (#791)",
+      "url": "https://github.com/butlerx/wetty/commit/54180ec7561308068f83aca51dadfe6bf1ecf059",
+      "date": "2026-12-25T01:59:31Z"
+    },
+    {
       "repo": "butlerx/wetty",
       "sha": "15a41ed88e7fb153b6b146ab0e4c051035ecd854",
       "message": "fix(ci): build release artifacts from the tagged commit",
@@ -267,41 +302,6 @@
       "message": "ci(deps): bump googleapis/release-please-action from 5.0.2 to 5.0.3 (#783)",
       "url": "https://github.com/butlerx/wetty/commit/e2b5225625a4f7611474244b719df550484a4d5c",
       "date": "2026-12-25T01:56:46Z"
-    },
-    {
-      "repo": "butlerx/dotfiles",
-      "sha": "7594f0b2b2edd8bc97c02322921499b16cdd1b5b",
-      "message": "Now added delete for real",
-      "url": "https://github.com/butlerx/dotfiles/commit/7594f0b2b2edd8bc97c02322921499b16cdd1b5b",
-      "date": "2026-12-25T08:21:57Z"
-    },
-    {
-      "repo": "butlerx/dotfiles",
-      "sha": "adc23191269a138329dbf9e04b2f1ebaa614c45c",
-      "message": "I don't know what these changes are supposed to accomplish but somebody told me to make them.",
-      "url": "https://github.com/butlerx/dotfiles/commit/adc23191269a138329dbf9e04b2f1ebaa614c45c",
-      "date": "2026-12-25T07:46:03Z"
-    },
-    {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "9bc74f4e170436db1895773809886bc58b62cbb0",
-      "message": ":heavy_check_mark: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/9bc74f4e170436db1895773809886bc58b62cbb0",
-      "date": "2026-12-25T04:03:00Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "65e8d60d2cdc070e0bd96ce296874b95208ef5b0",
-      "message": "chore(deps): bump the eslint group across 1 directory with 2 updates (#786)",
-      "url": "https://github.com/butlerx/wetty/commit/65e8d60d2cdc070e0bd96ce296874b95208ef5b0",
-      "date": "2026-12-25T02:08:22Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "02f0c4fd63986f99e671fa66c0bc3003912fc2a0",
-      "message": "chore(deps): bump file-type from 22.3.0 to 22.4.0 (#794)",
-      "url": "https://github.com/butlerx/wetty/commit/02f0c4fd63986f99e671fa66c0bc3003912fc2a0",
-      "date": "2026-12-25T01:59:56Z"
     }
   ],
   "contributions": [
@@ -310,7 +310,7 @@
       "title": "chore(main): release 5.1.2",
       "url": "https://github.com/butlerx/wetty/pull/796",
       "state": "OPEN",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.1.2](https://github.com/butlerx/wetty/compare/v5.1.1...v5.1.2) (2026-12-25)\n\n\n### Bug Fixes\n\n* **ci:** build release artifacts from the tagged commit ([15a41ed](https://github.com/butlerx/wetty/commit/15a41ed88e7fb153b6b146ab0e4c051035ecd854))\n* **ci:** resolve Docker metadata for pinned release checkouts ([32722c8](https://github.com/butlerx/wetty/commit/32722c818a0260d57d75ff3d408561f9e643b758))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
+      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.1.2](https://github.com/butlerx/wetty/compare/v5.1.1...v5.1.2) (2026-12-26)\n\n\n### Bug Fixes\n\n* **ci:** build release artifacts from the tagged commit ([15a41ed](https://github.com/butlerx/wetty/commit/15a41ed88e7fb153b6b146ab0e4c051035ecd854))\n* **ci:** resolve Docker metadata for pinned release checkouts ([32722c8](https://github.com/butlerx/wetty/commit/32722c818a0260d57d75ff3d408561f9e643b758))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
     },
     {
       "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5503 },
