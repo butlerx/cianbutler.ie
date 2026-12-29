@@ -21,14 +21,14 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14026,
-      "forks": 1495,
+      "forks": 1497,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10163,
+      "stars": 10164,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -37,7 +37,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4392,
-      "forks": 941,
+      "forks": 945,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -54,15 +54,15 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96800,
-      "forks": 10716,
+      "stars": 96827,
+      "forks": 10720,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37578,
+      "stars": 37580,
       "forks": 3132,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -71,22 +71,22 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14026,
-      "forks": 1495,
+      "forks": 1497,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12916,
-      "forks": 649,
+      "stars": 12924,
+      "forks": 651,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10163,
+      "stars": 10164,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -118,7 +118,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4392,
-      "forks": 941,
+      "forks": 945,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -133,8 +133,8 @@
       "repo": "helm-charts",
       "user": "grafana",
       "description": "",
-      "stars": 2016,
-      "forks": 2496,
+      "stars": 2017,
+      "forks": 2495,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -198,7 +198,7 @@
       "user": "qaisjp",
       "description": "The Discord and IRC bridge with puppets! An IRC user is created for each Discord user, messages from IRC seamlessly appear on Discord, and Discord mentions are automagically converted to and from IRC.",
       "stars": 125,
-      "forks": 38,
+      "forks": 39,
       "language": { "name": "Go", "color": "#00ADD8" }
     },
     {
@@ -219,6 +219,55 @@
     }
   ],
   "commits": [
+    {
+      "repo": "butlerx/glypher",
+      "sha": "942aa4d1d3a9b117ba41a71b32751eb31b357926",
+      "message": "chore(deps): bump googleapis/release-please-action from 5.0.2 to 5.0.4 (#35)",
+      "url": "https://github.com/butlerx/glypher/commit/942aa4d1d3a9b117ba41a71b32751eb31b357926",
+      "date": "2026-12-27T18:36:15Z"
+    },
+    {
+      "repo": "butlerx/recipes",
+      "sha": "8bc983cd6b80448047a8ad224dee04175b5937fe",
+      "message": "Bump jdx/mise-action from 5.6.0 to 5.6.2 (#14)",
+      "url": "https://github.com/butlerx/recipes/commit/8bc983cd6b80448047a8ad224dee04175b5937fe",
+      "date": "2026-12-27T17:33:22Z"
+    },
+    {
+      "repo": "butlerx/fastify-bookshelfjs",
+      "sha": "87a3821ae4563d46d3799c16922855727939ef12",
+      "message": "chore: bump tap from 21.8.1 to 21.8.2 (#54)",
+      "url": "https://github.com/butlerx/fastify-bookshelfjs/commit/87a3821ae4563d46d3799c16922855727939ef12",
+      "date": "2026-12-28T06:06:19Z"
+    },
+    {
+      "repo": "butlerx/tower-telemetry",
+      "sha": "de70a33552b695db38599b0b26c62503ba02c691",
+      "message": "deps(deps): bump the tracing group with 2 updates (#39)",
+      "url": "https://github.com/butlerx/tower-telemetry/commit/de70a33552b695db38599b0b26c62503ba02c691",
+      "date": "2026-12-28T17:11:22Z"
+    },
+    {
+      "repo": "butlerx/pets-configurator",
+      "sha": "24134d7617df04ddd1a4963fe2fb242281b25bfa",
+      "message": "feat: support Synology DSM and publish cross-platform binaries (#81)",
+      "url": "https://github.com/butlerx/pets-configurator/commit/24134d7617df04ddd1a4963fe2fb242281b25bfa",
+      "date": "2026-12-27T11:08:32Z"
+    },
+    {
+      "repo": "butlerx/pets-configurator",
+      "sha": "61e1c89f49c60a2ddfc3c9bd55525aee1a7fc552",
+      "message": "fix(build): enable the macOS SDKROOT workaround in zigbuild",
+      "url": "https://github.com/butlerx/pets-configurator/commit/61e1c89f49c60a2ddfc3c9bd55525aee1a7fc552",
+      "date": "2026-12-27T13:03:11Z"
+    },
+    {
+      "repo": "butlerx/pets-configurator",
+      "sha": "1da5de819a370afe314282a97ef9315381869902",
+      "message": "docs: integrate DSM into standard platform documentation",
+      "url": "https://github.com/butlerx/pets-configurator/commit/1da5de819a370afe314282a97ef9315381869902",
+      "date": "2026-12-27T09:11:10Z"
+    },
     {
       "repo": "butlerx/pets-configurator",
       "sha": "9cdf65ab7931ddaf0777e9c0fec25f812933fbdf",
@@ -253,69 +302,15 @@
       "message": "fix(ci): install the configured cargo-binstall dependency",
       "url": "https://github.com/butlerx/pets-configurator/commit/304bdff746bdef85e3ccc0cd83ecc8f059676976",
       "date": "2026-12-27T12:17:08Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "47550ac625c21b74f8856ea7d52cb2a7761f7330",
-      "message": "chore(main): release 5.1.2",
-      "url": "https://github.com/butlerx/wetty/commit/47550ac625c21b74f8856ea7d52cb2a7761f7330",
-      "date": "2026-12-26T10:38:10Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "b1c711bd6b0f9b0ae80dcc8a2aa33831251114d6",
-      "message": "chore(deps): bump sass from 1.109.0 to 2.1.0 (#789)",
-      "url": "https://github.com/butlerx/wetty/commit/b1c711bd6b0f9b0ae80dcc8a2aa33831251114d6",
-      "date": "2026-12-25T09:18:45Z"
-    },
-    {
-      "repo": "butlerx/asciify",
-      "sha": "03d005829d3e11b6231552ebf1440a654a7971d9",
-      "message": "ci(deps): bump googleapis/release-please-action from 5.0.2 to 5.0.4 (#21)",
-      "url": "https://github.com/butlerx/asciify/commit/03d005829d3e11b6231552ebf1440a654a7971d9",
-      "date": "2026-12-27T02:33:37Z"
-    },
-    {
-      "repo": "butlerx/invbeertory",
-      "sha": "e39fe28162a537a66d90e138dd8372aceb368ed7",
-      "message": "chore(deps): bump jdx/mise-action from 5.6.0 to 5.6.2 (#88)",
-      "url": "https://github.com/butlerx/invbeertory/commit/e39fe28162a537a66d90e138dd8372aceb368ed7",
-      "date": "2026-12-26T08:25:15Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "7ea3380055237c74163ee45c30631a422a8f45ef",
-      "message": "chore(main): release 5.1.1 (#795)",
-      "url": "https://github.com/butlerx/wetty/commit/7ea3380055237c74163ee45c30631a422a8f45ef",
-      "date": "2026-12-25T05:11:03Z"
-    },
-    {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "cb11e7e372603a17b1001583ac9a68352862c402",
-      "message": ":slot_machine: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/cb11e7e372603a17b1001583ac9a68352862c402",
-      "date": "2026-12-26T04:02:48Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "29035a75cbe83175ba43259a463a2543cb263fb5",
-      "message": "chore(deps): bump tracing-subscriber from 0.3.23 to 0.3.24 (#790)",
-      "url": "https://github.com/butlerx/wetty/commit/29035a75cbe83175ba43259a463a2543cb263fb5",
-      "date": "2026-12-25T02:02:56Z"
     }
   ],
   "contributions": [
     {
-      "repo": {
-        "url": "https://github.com/butlerx/pets-configurator",
-        "name": "pets-configurator",
-        "owner": "butlerx",
-        "stars": 1
-      },
-      "title": "ci: build every release target from a shared matrix",
-      "url": "https://github.com/butlerx/pets-configurator/pull/83",
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
+      "title": "chore(main): release 5.1.2",
+      "url": "https://github.com/butlerx/wetty/pull/796",
       "state": "OPEN",
-      "bodyHTML": "## Summary\n\nBuild every release target in pull-request CI, including ARM64 Linux and both macOS architectures, instead of validating only x86_64 Linux. CI and releases now derive their matrix from the same definition and invoke the same `release:build` zigbuild task.\n\n- Keep the six existing target/runner combinations in `.github/build-matrix.json`. A reusable mise task validates the entries and emits GitHub Actions matrix output.\n- Install the configured `cargo-binstall` dependency alongside the build tools, so `cargo-zigbuild` setup also works on fresh runners.\n- Pin Zig 0.15.2 to enable cargo-zigbuild's macOS SDKROOT workaround and avoid SDK-prefixed absolute library search paths.\n- Retain the GNU/musl x86_64 test runs. Cross-compiled targets are built and receive the existing compatible-host smoke tests, without attempting to run incompatible test binaries.\n- Preserve the stable required `build` check, which passes only after the complete target matrix succeeds. Repository rulesets and release upload behavior are unchanged.\n\nThis is a focused follow-up to the merged https://github.com/butlerx/pets-configurator/pull/81.\n\n## Validation\n\n- Verified all six target/runner combinations match the previous release matrix and both workflows consume the same producer and build task.\n- Tested local mise execution, GitHub-output append behavior, and eight malformed/duplicate matrix rejection cases.\n- Ran the exact CI test command for GNU and musl x86_64: **189 tests passed on each**.\n- Verified the configured Cargo installer dependency with clean, isolated mise install directories.\n- Reproduced the old `--sysroot` library-search failure and verified SDKROOT-based linking for both macOS architectures with minimal fixtures. Fresh builds of all four Linux targets preserve GLIBC 2.17 or static musl linkage.\n- Workflow hooks (including actionlint and zizmor), JSON checks, changed-file diagnostics, and `git diff --check` pass.\n\nHosted CI now performs the full six-target build validation, including linked macOS binaries.\n\n---\n\n[![Compound Engineering](https://img.shields.io/badge/Built_with-Compound_Engineering-6366f1)](https://github.com/EveryInc/compound-engineering-plugin)\n![Pi](https://img.shields.io/badge/GPT--6.1_Sol-6366f1)\n"
+      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.1.2](https://github.com/butlerx/wetty/compare/v5.1.1...v5.1.2) (2026-12-26)\n\n\n### Bug Fixes\n\n* **ci:** build release artifacts from the tagged commit ([15a41ed](https://github.com/butlerx/wetty/commit/15a41ed88e7fb153b6b146ab0e4c051035ecd854))\n* **ci:** resolve Docker metadata for pinned release checkouts ([32722c8](https://github.com/butlerx/wetty/commit/32722c818a0260d57d75ff3d408561f9e643b758))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
     },
     {
       "repo": {
@@ -326,15 +321,20 @@
       },
       "title": "chore(main): release 0.7.4",
       "url": "https://github.com/butlerx/pets-configurator/pull/82",
-      "state": "OPEN",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [0.7.4](https://github.com/butlerx/pets-configurator/compare/v0.7.3...v0.7.4) (2026-12-27)\n\n\n### Features\n\n* support Synology DSM and publish cross-platform binaries ([#81](https://github.com/butlerx/pets-configurator/issues/81)) ([24134d7](https://github.com/butlerx/pets-configurator/commit/24134d7617df04ddd1a4963fe2fb242281b25bfa))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
+      "state": "MERGED",
+      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [0.7.4](https://github.com/butlerx/pets-configurator/compare/v0.7.3...v0.7.4) (2026-12-28)\n\n\n### Features\n\n* support Synology DSM and publish cross-platform binaries ([#81](https://github.com/butlerx/pets-configurator/issues/81)) ([24134d7](https://github.com/butlerx/pets-configurator/commit/24134d7617df04ddd1a4963fe2fb242281b25bfa))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
     },
     {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
-      "title": "chore(main): release 5.1.2",
-      "url": "https://github.com/butlerx/wetty/pull/796",
-      "state": "OPEN",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.1.2](https://github.com/butlerx/wetty/compare/v5.1.1...v5.1.2) (2026-12-26)\n\n\n### Bug Fixes\n\n* **ci:** build release artifacts from the tagged commit ([15a41ed](https://github.com/butlerx/wetty/commit/15a41ed88e7fb153b6b146ab0e4c051035ecd854))\n* **ci:** resolve Docker metadata for pinned release checkouts ([32722c8](https://github.com/butlerx/wetty/commit/32722c818a0260d57d75ff3d408561f9e643b758))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
+      "repo": {
+        "url": "https://github.com/butlerx/pets-configurator",
+        "name": "pets-configurator",
+        "owner": "butlerx",
+        "stars": 1
+      },
+      "title": "ci: build every release target from a shared matrix",
+      "url": "https://github.com/butlerx/pets-configurator/pull/83",
+      "state": "MERGED",
+      "bodyHTML": "## Summary\n\nBuild every release target in pull-request CI, including ARM64 Linux and both macOS architectures, instead of validating only x86_64 Linux. CI and releases now derive their matrix from the same definition and invoke the same `release:build` zigbuild task.\n\n- Keep the six existing target/runner combinations in `.github/build-matrix.json`. A reusable mise task validates the entries and emits GitHub Actions matrix output.\n- Install the configured `cargo-binstall` dependency alongside the build tools, so `cargo-zigbuild` setup also works on fresh runners.\n- Pin Zig 0.15.2 to enable cargo-zigbuild's macOS SDKROOT workaround and avoid SDK-prefixed absolute library search paths.\n- Retain the GNU/musl x86_64 test runs. Cross-compiled targets are built and receive the existing compatible-host smoke tests, without attempting to run incompatible test binaries.\n- Preserve the stable required `build` check, which passes only after the complete target matrix succeeds. Repository rulesets and release upload behavior are unchanged.\n\nThis is a focused follow-up to the merged https://github.com/butlerx/pets-configurator/pull/81.\n\n## Validation\n\n- Verified all six target/runner combinations match the previous release matrix and both workflows consume the same producer and build task.\n- Tested local mise execution, GitHub-output append behavior, and eight malformed/duplicate matrix rejection cases.\n- Ran the exact CI test command for GNU and musl x86_64: **189 tests passed on each**.\n- Verified the configured Cargo installer dependency with clean, isolated mise install directories.\n- Reproduced the old `--sysroot` library-search failure and verified SDKROOT-based linking for both macOS architectures with minimal fixtures. Fresh builds of all four Linux targets preserve GLIBC 2.17 or static musl linkage.\n- Workflow hooks (including actionlint and zizmor), JSON checks, changed-file diagnostics, and `git diff --check` pass.\n\nHosted CI now performs the full six-target build validation, including linked macOS binaries.\n\n---\n\n[![Compound Engineering](https://img.shields.io/badge/Built_with-Compound_Engineering-6366f1)](https://github.com/EveryInc/compound-engineering-plugin)\n![Pi](https://img.shields.io/badge/GPT--6.1_Sol-6366f1)\n"
     },
     {
       "repo": {
