@@ -21,14 +21,14 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14026,
-      "forks": 1497,
+      "forks": 1498,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10166,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -36,15 +36,15 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4392,
-      "forks": 945,
+      "stars": 4391,
+      "forks": 948,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "granian",
       "user": "emmett-framework",
       "description": "The Rust HTTP server for Python applications",
-      "stars": 5864,
+      "stars": 5869,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     }
@@ -54,15 +54,15 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96827,
-      "forks": 10720,
+      "stars": 96821,
+      "forks": 10718,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37580,
+      "stars": 37578,
       "forks": 3132,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -71,22 +71,22 @@
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "stars": 14026,
-      "forks": 1497,
+      "forks": 1498,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12924,
-      "forks": 651,
+      "stars": 12928,
+      "forks": 657,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10164,
+      "stars": 10166,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -94,7 +94,7 @@
       "repo": "granian",
       "user": "emmett-framework",
       "description": "The Rust HTTP server for Python applications",
-      "stars": 5864,
+      "stars": 5869,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -110,23 +110,23 @@
       "repo": "prometheus",
       "user": "vegasbrianc",
       "description": "A docker-compose stack for Prometheus monitoring",
-      "stars": 4553,
+      "stars": 4552,
       "forks": 1510
     },
     {
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4392,
-      "forks": 945,
+      "stars": 4391,
+      "forks": 948,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "chromebrew",
       "user": "chromebrew",
       "description": "Package manager for Chrome OS",
-      "stars": 2540,
-      "forks": 426,
+      "stars": 2539,
+      "forks": 427,
       "language": { "name": "Ruby", "color": "#701516" }
     },
     {
@@ -134,7 +134,7 @@
       "user": "grafana",
       "description": "",
       "stars": 2017,
-      "forks": 2495,
+      "forks": 2498,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -220,6 +220,76 @@
   ],
   "commits": [
     {
+      "repo": "butlerx/metrics_ipc_collector",
+      "sha": "6415669f16ad6e4ff08947e2f1f9e007bc08fa18",
+      "message": "build(deps): bump googleapis/release-please-action from 5.0.3 to 5.0.4 (#31)",
+      "url": "https://github.com/butlerx/metrics_ipc_collector/commit/6415669f16ad6e4ff08947e2f1f9e007bc08fa18",
+      "date": "2026-12-29T08:08:23Z"
+    },
+    {
+      "repo": "butlerx/travel-mapper",
+      "sha": "9ad27f011c11fde66329e05ba1ed02f968d9c625",
+      "message": "deps(deps): bump icalendar from 0.17.17 to 0.17.18 (#104)",
+      "url": "https://github.com/butlerx/travel-mapper/commit/9ad27f011c11fde66329e05ba1ed02f968d9c625",
+      "date": "2026-12-29T23:55:57Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "0b1af83756d5c49229fc7687f723a35dd9609feb",
+      "message": ":runner: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/0b1af83756d5c49229fc7687f723a35dd9609feb",
+      "date": "2026-12-29T04:09:06Z"
+    },
+    {
+      "repo": "butlerx/pets-configurator",
+      "sha": "a7bb098717266a99d87d6b2dadb5ac9daff9db6d",
+      "message": "ci: build every release target from a shared matrix (#83)",
+      "url": "https://github.com/butlerx/pets-configurator/commit/a7bb098717266a99d87d6b2dadb5ac9daff9db6d",
+      "date": "2026-12-28T07:03:49Z"
+    },
+    {
+      "repo": "butlerx/dotfiles",
+      "sha": "040903a13b86cd213c824bead52d999f82ebbb45",
+      "message": "A long time ago, in a galaxy far far away...",
+      "url": "https://github.com/butlerx/dotfiles/commit/040903a13b86cd213c824bead52d999f82ebbb45",
+      "date": "2026-12-28T07:34:57Z"
+    },
+    {
+      "repo": "butlerx/dotfiles",
+      "sha": "a2d092755071594f823662f91ed613e47115347b",
+      "message": "Yep, tomekwojcik was right on this one.",
+      "url": "https://github.com/butlerx/dotfiles/commit/a2d092755071594f823662f91ed613e47115347b",
+      "date": "2026-12-28T07:15:23Z"
+    },
+    {
+      "repo": "butlerx/fastify-bookshelfjs",
+      "sha": "ba330a87f8c8312a2bf1b9a486e3072bfd5a23bc",
+      "message": "ci: bump j178/prek-action from 3.1.2 to 3.1.3 (#56)",
+      "url": "https://github.com/butlerx/fastify-bookshelfjs/commit/ba330a87f8c8312a2bf1b9a486e3072bfd5a23bc",
+      "date": "2026-12-28T06:09:52Z"
+    },
+    {
+      "repo": "butlerx/fosdem-video-downloader",
+      "sha": "2d9664289349461bf9acc758e34f7a644967321a",
+      "message": "build(deps): bump googleapis/release-please-action from 5.0.3 to 5.0.4 (#25)",
+      "url": "https://github.com/butlerx/fosdem-video-downloader/commit/2d9664289349461bf9acc758e34f7a644967321a",
+      "date": "2026-12-29T02:25:37Z"
+    },
+    {
+      "repo": "butlerx/fastify-bookshelfjs",
+      "sha": "a00619efaf29fbd444d4bb57aea6577d3d592128",
+      "message": "chore: bump eslint-plugin-import-x from 4.20.1 to 4.20.4 (#52)",
+      "url": "https://github.com/butlerx/fastify-bookshelfjs/commit/a00619efaf29fbd444d4bb57aea6577d3d592128",
+      "date": "2026-12-28T06:06:06Z"
+    },
+    {
+      "repo": "butlerx/SynologyCloudflareDDNS",
+      "sha": "f68f6bf4be4fef462574504206609c01e9d59713",
+      "message": "ci: bump googleapis/release-please-action from 5.0.3 to 5.0.4 (#33)",
+      "url": "https://github.com/butlerx/SynologyCloudflareDDNS/commit/f68f6bf4be4fef462574504206609c01e9d59713",
+      "date": "2026-12-28T22:26:12Z"
+    },
+    {
       "repo": "butlerx/glypher",
       "sha": "942aa4d1d3a9b117ba41a71b32751eb31b357926",
       "message": "chore(deps): bump googleapis/release-please-action from 5.0.2 to 5.0.4 (#35)",
@@ -232,79 +302,16 @@
       "message": "Bump jdx/mise-action from 5.6.0 to 5.6.2 (#14)",
       "url": "https://github.com/butlerx/recipes/commit/8bc983cd6b80448047a8ad224dee04175b5937fe",
       "date": "2026-12-27T17:33:22Z"
-    },
-    {
-      "repo": "butlerx/fastify-bookshelfjs",
-      "sha": "87a3821ae4563d46d3799c16922855727939ef12",
-      "message": "chore: bump tap from 21.8.1 to 21.8.2 (#54)",
-      "url": "https://github.com/butlerx/fastify-bookshelfjs/commit/87a3821ae4563d46d3799c16922855727939ef12",
-      "date": "2026-12-28T06:06:19Z"
-    },
-    {
-      "repo": "butlerx/tower-telemetry",
-      "sha": "de70a33552b695db38599b0b26c62503ba02c691",
-      "message": "deps(deps): bump the tracing group with 2 updates (#39)",
-      "url": "https://github.com/butlerx/tower-telemetry/commit/de70a33552b695db38599b0b26c62503ba02c691",
-      "date": "2026-12-28T17:11:22Z"
-    },
-    {
-      "repo": "butlerx/pets-configurator",
-      "sha": "24134d7617df04ddd1a4963fe2fb242281b25bfa",
-      "message": "feat: support Synology DSM and publish cross-platform binaries (#81)",
-      "url": "https://github.com/butlerx/pets-configurator/commit/24134d7617df04ddd1a4963fe2fb242281b25bfa",
-      "date": "2026-12-27T11:08:32Z"
-    },
-    {
-      "repo": "butlerx/pets-configurator",
-      "sha": "61e1c89f49c60a2ddfc3c9bd55525aee1a7fc552",
-      "message": "fix(build): enable the macOS SDKROOT workaround in zigbuild",
-      "url": "https://github.com/butlerx/pets-configurator/commit/61e1c89f49c60a2ddfc3c9bd55525aee1a7fc552",
-      "date": "2026-12-27T13:03:11Z"
-    },
-    {
-      "repo": "butlerx/pets-configurator",
-      "sha": "1da5de819a370afe314282a97ef9315381869902",
-      "message": "docs: integrate DSM into standard platform documentation",
-      "url": "https://github.com/butlerx/pets-configurator/commit/1da5de819a370afe314282a97ef9315381869902",
-      "date": "2026-12-27T09:11:10Z"
-    },
-    {
-      "repo": "butlerx/pets-configurator",
-      "sha": "9cdf65ab7931ddaf0777e9c0fec25f812933fbdf",
-      "message": "fix: address PR 81 package safety and release feedback",
-      "url": "https://github.com/butlerx/pets-configurator/commit/9cdf65ab7931ddaf0777e9c0fec25f812933fbdf",
-      "date": "2026-12-27T09:43:25Z"
-    },
-    {
-      "repo": "butlerx/pets-configurator",
-      "sha": "ffd1906626693690b009c25bc0d39d5eb99aed56",
-      "message": "chore(main): release 0.7.4",
-      "url": "https://github.com/butlerx/pets-configurator/commit/ffd1906626693690b009c25bc0d39d5eb99aed56",
-      "date": "2026-12-27T11:08:54Z"
-    },
-    {
-      "repo": "butlerx/cianbutler.ie",
-      "sha": "7ee910f07e728b97d2d486fdfcda3f6bd58c896d",
-      "message": ":no_pedestrians: Rebuild data/github.json",
-      "url": "https://github.com/butlerx/cianbutler.ie/commit/7ee910f07e728b97d2d486fdfcda3f6bd58c896d",
-      "date": "2026-12-27T04:02:53Z"
-    },
-    {
-      "repo": "butlerx/wetty",
-      "sha": "8a5e64980a4438cf36ac3981aebd6fddb5d39fc3",
-      "message": "chore: strengthen stylesheet and commit checks",
-      "url": "https://github.com/butlerx/wetty/commit/8a5e64980a4438cf36ac3981aebd6fddb5d39fc3",
-      "date": "2026-12-26T10:06:59Z"
-    },
-    {
-      "repo": "butlerx/pets-configurator",
-      "sha": "304bdff746bdef85e3ccc0cd83ecc8f059676976",
-      "message": "fix(ci): install the configured cargo-binstall dependency",
-      "url": "https://github.com/butlerx/pets-configurator/commit/304bdff746bdef85e3ccc0cd83ecc8f059676976",
-      "date": "2026-12-27T12:17:08Z"
     }
   ],
   "contributions": [
+    {
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
+      "title": "feat(backends): draft authenticated terminals and isolated Rex workspaces",
+      "url": "https://github.com/butlerx/wetty/pull/797",
+      "state": "OPEN",
+      "bodyHTML": "## Summary\n\nWeTTY can select a local PTY, an in-process SSH connection, or a local Rex workspace with sessions, tabs, and split panes. This draft requires fresh browser authentication before backend access and keeps untrusted Rex users on separate OS-account servers rather than sharing a service-account shell.\n\nThe backend and authentication changes belong together: adding a browser interface to Rex's local socket without an identity and execution boundary would expose the server account's authority.\n\n```mermaid\nflowchart TB\n    Browser[Browser visit] --\u003e Auth[PAM authentication and revocable visit lease]\n    Auth --\u003e Session[Terminal session layer over WebSocket or SSE]\n    Session --\u003e PTY[portable-pty: local program]\n    Session --\u003e SSH[russh: remote PTY channel]\n    Session --\u003e Rex[Rex workspace and ownership checks]\n    Rex --\u003e Alice[Alice's configured local Rex socket]\n    Rex --\u003e Bob[Bob's configured local Rex socket]\n    Rex --\u003e Store[Service-private per-account ownership stores]\n```\n\n## Design boundaries\n\n- **3 explicit backends:** retain `portable-pty`, replace SSH CLI spawning with `russh`, and use `rex-rs` for local control and terminal streams. Backend selection is independent of browser transport.\n- **Fresh-visit authentication:** PAM is the default. Credentials stay out of URLs and browser storage; bounded in-memory tokens support pane connections and reconnects. Logout and expiry revoke live transports and backend sessions. PTY/SSH can explicitly use trusted-proxy or anonymous modes.\n- **Untrusted-user Rex isolation:** require operator-configured `server.rexUserSockets`, distinct non-root execution accounts, socket/ancestor permission checks, verified server account and host identity, and private durable ownership. Reject shared-account fallback, first-visitor adoption, and IP-only proxy identity for Rex. Existing unassigned sessions stay hidden until explicitly assigned by an operator.\n- **Rex workspace behavior:** reconcile native layouts, provide session/tab/pane controls, and distinguish detach from destructive close. Detect Ghostty binary snapshots and use bounded, coalesced authoritative VT redraws for xterm.js. Unsupported blocks/layers remain visible as placeholders.\n\n## Compatibility and deployment changes\n\nThis is not ready for production rollout. Authentication now defaults to PAM, and Linux builds need PAM development headers and libclang. Rust's minimum version increases to 1.89.\n\nSSH requires pinned known-hosts entries and rejects unknown, changed, or revoked keys. The draft does not support OpenSSH `-F` configuration, keyboard-interactive authentication, host certificates, or interactive private-key unlocking.\n\nPrivate user-owned Rex sockets currently require a privileged WeTTY service to cross OS-account boundaries. The draft does not claim support for a non-root ACL gateway or secure identity delegation through Rex's shared login-server entry point. Normal filesystem permissions, groups, and sudo rights remain deployment responsibilities.\n\nSetup and limitations: [docs/backends.md](docs/backends.md). Agreed requirements: [terminal backends requirements](docs/brainstorms/2026-12-29-terminal-backends-requirements.md).\n\n## Validation\n\n- 173 Rust unit tests, 26 integration tests, and 145 browser tests passed.\n- TypeScript compilation, native addon/client builds, strict clippy, formatting, and commit hooks passed.\n- Coverage includes forged cross-user IDs, separate account/socket routing, unsafe socket/store configurations, authentication expiry/logout, incomplete request bodies, host-key revocation, UTF-8/backpressure, snapshot redraws, and pane reconnect/disposal.\n- Live OpenSSH testing verified key authentication, strict host pinning, remote PTY execution, output, and exit handling. Live Rex 1.0.1 testing verified I/O, snapshot reattachment, tabs, and splits before the stricter per-account topology was added; that earlier shared-account topology is now rejected.\n\nRemaining validation: successful PAM login with real credentials, end-to-end account-separated Rex deployment, visual browser testing, native-graphics/redraw performance, and cross-platform/container packaging. No screenshots or demo are attached.\n\n---\n\n[![Compound Engineering](https://img.shields.io/badge/Built_with-Compound_Engineering-6366f1)](https://github.com/EveryInc/compound-engineering-plugin)\n![Pi](https://img.shields.io/badge/GPT--6.1_Sol-555555)\n"
+    },
     {
       "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
       "title": "chore(main): release 5.1.2",
@@ -347,25 +354,6 @@
       "url": "https://github.com/butlerx/pets-configurator/pull/81",
       "state": "MERGED",
       "bodyHTML": "## Summary\n\nRun Pets directly on Synology DSM and install Entware utilities or native DSM packages alongside managed configuration files. New GitHub releases publish ready-to-copy binaries for Linux and macOS, so deployment no longer requires building Rust on each machine.\n\nDSM support and release packaging ship together to provide a usable NAS installation path, including a static x86_64 binary that avoids DSM's older glibc.\n\n## DSM behavior\n\n- Add `opkg:` and `synopkg:` package directives, retaining the standard `/opt/bin/opkg` and `/usr/syno/bin/synopkg` paths. PATH-discovered executables are resolved absolutely for sudo. Canonical names come from `as_str()`, with executable aliases preserved by a shared resolver.\n- Install native package IDs individually through `synopkg install_from_server`, using feeds already configured in Package Center. Native remote availability is resolved by the installer rather than guessed during preview.\n- Count stopped DSM packages as installed using exact membership in `synopkg list --name`. Opkg checks require an exact package record and fully installed status.\n- Validate DSM packages once and propagate query failures before installing packages or deploying any files. Detection and planning stay in iterator pipelines; a failing synopkg query cannot silently select Cargo instead.\n- Add `when=os:synology` and the `os:dsm` alias without excluding DSM from `os:linux` conditions.\n\nEntware bootstrap, local `.spk` installation, package upgrades/removals, and automatic service-state management remain outside this change. The README documents root permissions, feed setup, and DSM-generated configuration risks.\n\n## Release binaries\n\n| Platform | Architectures | Runtime |\n| --- | --- | --- |\n| Linux GNU | x86_64, ARM64 | glibc 2.17+ |\n| Linux musl | x86_64, ARM64 | Static binaries |\n| macOS | Intel, Apple Silicon | macOS 11+ |\n\nRelease jobs check out the newly created tag, build with pinned Zig and cargo-zigbuild versions, and upload `pets-\u003ctarget\u003e.tar.gz` plus its SHA-256 checksum. macOS jobs use macOS runners for the Apple SDK.\n\nBuild, packaging, and upload commands live in executable `.mise/tasks/release/` files. YAML only selects targets and invokes tasks, and target-specific asset names allow independent jobs and retries. Existing crates.io publication stays separate.\n\n## Validation\n\n- `cargo test --locked` and the x86_64 musl test target: **189 tests passed on each**. Coverage includes manager-name round trips, mixed-manager installation, idempotence, previews, stopped packages, missing managers, unsafe IDs, query failures, single-pass validation, sudo PATH replacement, and fixture rejection of host executables.\n- All 4 Linux release targets built successfully with `cargo zigbuild`. GNU binaries require at most GLIBC 2.17; both musl binaries are static and have the expected architectures.\n- Verified tarball contents/checksums, corrupted-checksum rejection, upload arguments with a local `gh` stub, and the macOS `shasum` fallback. SDK selection and native/cross smoke-test logic were checked with stub tools.\n- Cross-target `cargo-zigbuild check --locked --all-targets` passed for both macOS architectures (source checks, not linked release builds).\n- Clippy, ShellCheck, repository hooks (including actionlint and zizmor), and active changed-file diagnostics pass.\n\n**Not yet verified:** execution on a physical Synology NAS or real macOS builds. The macOS release jobs provide that build validation; no live release was created during local testing.\n\n---\n\n[![Compound Engineering](https://img.shields.io/badge/Built_with-Compound_Engineering-6366f1)](https://github.com/EveryInc/compound-engineering-plugin)\n![Pi](https://img.shields.io/badge/GPT--6.1_Sol-6366f1)\n\n"
-    },
-    {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
-      "title": "chore(main): release 5.1.1",
-      "url": "https://github.com/butlerx/wetty/pull/795",
-      "state": "MERGED",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.1.1](https://github.com/butlerx/wetty/compare/v5.1.0...v5.1.1) (2026-12-25)\n\n\n### Bug Fixes\n\n* **server:** accept same-origin requests with explicit default ports ([826d4c4](https://github.com/butlerx/wetty/commit/826d4c408bdd13b19034f3f90ead9fdf49e71ca7)), refs [#782](https://github.com/butlerx/wetty/issues/782)\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
-    },
-    {
-      "repo": {
-        "url": "https://github.com/butlerx/pets-configurator",
-        "name": "pets-configurator",
-        "owner": "butlerx",
-        "stars": 1
-      },
-      "title": "chore(main): release 0.7.3",
-      "url": "https://github.com/butlerx/pets-configurator/pull/80",
-      "state": "MERGED",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [0.7.3](https://github.com/butlerx/pets-configurator/compare/v0.7.2...v0.7.3) (2026-12-24)\n\n\n### Features\n\n* support Go and uv package provisioning ([d4ea508](https://github.com/butlerx/pets-configurator/commit/d4ea508c30c49bc5c064c27a3cb311d8b9871828))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
     }
   ]
 }
