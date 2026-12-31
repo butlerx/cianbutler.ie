@@ -20,7 +20,7 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14025,
+      "stars": 14023,
       "forks": 1498,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -37,7 +37,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4392,
-      "forks": 951,
+      "forks": 954,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -54,23 +54,23 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96844,
-      "forks": 10722,
+      "stars": 96854,
+      "forks": 10724,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37570,
-      "forks": 3132,
+      "stars": 37572,
+      "forks": 3131,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14025,
+      "stars": 14023,
       "forks": 1498,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
@@ -78,7 +78,7 @@
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12931,
+      "stars": 12933,
       "forks": 661,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
@@ -118,7 +118,7 @@
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
       "stars": 4392,
-      "forks": 951,
+      "forks": 954,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -134,7 +134,7 @@
       "user": "grafana",
       "description": "",
       "stars": 2017,
-      "forks": 2498,
+      "forks": 2499,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -174,7 +174,7 @@
       "user": "weechat",
       "description": "Official scripts for WeeChat.",
       "stars": 246,
-      "forks": 248,
+      "forks": 247,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -220,97 +220,97 @@
   ],
   "commits": [
     {
-      "repo": "butlerx/travel-mapper",
-      "sha": "a2d3bf17748d79a3bbe5895f07d9395426f807f2",
-      "message": "chore(deps): bump jdx/mise-action from 5.6.1 to 5.6.2 (#101)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/a2d3bf17748d79a3bbe5895f07d9395426f807f2",
-      "date": "2026-12-29T23:52:51Z"
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "cefdcc7c0eb3b33b24a87fc7acf57ee33fa00864",
+      "message": ":earth_africa: Rebuild data/github.json",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/cefdcc7c0eb3b33b24a87fc7acf57ee33fa00864",
+      "date": "2026-12-30T04:03:04Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "5d61750b9db6844764f8fc7faf97911cec111e69",
+      "sha": "bc560dcaefb4bedcea05cd3f94093212c4e371fd",
+      "message": "build: ship only the dependencies the server needs",
+      "url": "https://github.com/butlerx/wetty/commit/bc560dcaefb4bedcea05cd3f94093212c4e371fd",
+      "date": "2026-12-30T18:11:20Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "deb3b14b49c1784742252640ea14c2a0eeed9021",
+      "message": "feat(server): say what is wrong and how to fix it in errors",
+      "url": "https://github.com/butlerx/wetty/commit/deb3b14b49c1784742252640ea14c2a0eeed9021",
+      "date": "2026-12-30T18:11:20Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "d3b70dc35bde6d6e2cab71d3c066c380143d9ffb",
+      "message": "fix(ssh): ask again for an empty username",
+      "url": "https://github.com/butlerx/wetty/commit/d3b70dc35bde6d6e2cab71d3c066c380143d9ffb",
+      "date": "2026-12-30T17:10:59Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "0c891f1bbf878ebb124a4fbac2775fe8b167cd59",
       "message": "fix(ssh): report host keys and pick page hosts as main does",
-      "url": "https://github.com/butlerx/wetty/commit/5d61750b9db6844764f8fc7faf97911cec111e69",
+      "url": "https://github.com/butlerx/wetty/commit/0c891f1bbf878ebb124a4fbac2775fe8b167cd59",
       "date": "2026-12-30T16:55:44Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "2a8fe61f890a01ad6ddcd49e50b0bd47fcf54691",
+      "sha": "f62281c9b26b9e041eb01e95edd26dcb38feaf2e",
       "message": "feat(ssh): match the system client and stop depending on it",
-      "url": "https://github.com/butlerx/wetty/commit/2a8fe61f890a01ad6ddcd49e50b0bd47fcf54691",
+      "url": "https://github.com/butlerx/wetty/commit/f62281c9b26b9e041eb01e95edd26dcb38feaf2e",
       "date": "2026-12-30T16:40:59Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "1d14a7cedc6bc1252fead5919eda16c6bc724ffd",
+      "sha": "3578f5588be039f24494691d319bdc500eaff3f3",
       "message": "feat(ssh): prompt and check host keys as OpenSSH does",
-      "url": "https://github.com/butlerx/wetty/commit/1d14a7cedc6bc1252fead5919eda16c6bc724ffd",
+      "url": "https://github.com/butlerx/wetty/commit/3578f5588be039f24494691d319bdc500eaff3f3",
       "date": "2026-12-30T16:20:11Z"
     },
     {
-      "repo": "butlerx/flighty-wall",
-      "sha": "07eac47e9e600f5cd6aced19cff01c8ef4ee461a",
-      "message": "chore(deps): bump googleapis/release-please-action from 5.0.1 to 5.0.4 (#57)",
-      "url": "https://github.com/butlerx/flighty-wall/commit/07eac47e9e600f5cd6aced19cff01c8ef4ee461a",
-      "date": "2026-12-30T12:26:11Z"
+      "repo": "butlerx/wetty",
+      "sha": "e30acaaf87726bb446ff78e5062abb56862bbfad",
+      "message": "fix(auth): leave sign-in to the terminal by default",
+      "url": "https://github.com/butlerx/wetty/commit/e30acaaf87726bb446ff78e5062abb56862bbfad",
+      "date": "2026-12-30T13:11:50Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "10b8e9574281f1da59053f801f5dad721a625b99",
-      "message": "fix(backends): make setup and connection failures actionable",
-      "url": "https://github.com/butlerx/wetty/commit/10b8e9574281f1da59053f801f5dad721a625b99",
-      "date": "2026-12-29T17:10:57Z"
+      "sha": "415fa7ce923d3dc4b7a2424e583848b27f2702e8",
+      "message": "fix(auth): load PAM at runtime",
+      "url": "https://github.com/butlerx/wetty/commit/415fa7ce923d3dc4b7a2424e583848b27f2702e8",
+      "date": "2026-12-30T12:53:11Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "7d8499a36021680c8adf67ed95b5adf94a843742",
-      "message": "refactor(server): nest options and preserve concrete errors",
-      "url": "https://github.com/butlerx/wetty/commit/7d8499a36021680c8adf67ed95b5adf94a843742",
-      "date": "2026-12-30T11:21:40Z"
+      "sha": "3d4fdaf124afebb15c8185ceddf687079aa36caf",
+      "message": "fix(auth): bind sessions to the signed-in user",
+      "url": "https://github.com/butlerx/wetty/commit/3d4fdaf124afebb15c8185ceddf687079aa36caf",
+      "date": "2026-12-30T12:38:14Z"
     },
     {
-      "repo": "butlerx/travel-mapper",
-      "sha": "c5823e229383d52cafaaa91bdfdac001b38dbde6",
-      "message": "chore(deps): bump actions-rust-lang/setup-rust-toolchain from 2.0.1 to 2.0.2 (#103)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/c5823e229383d52cafaaa91bdfdac001b38dbde6",
-      "date": "2026-12-29T23:59:02Z"
+      "repo": "butlerx/wetty",
+      "sha": "817374c36a573a58016ea66e09cd9ce61b5bf086",
+      "message": "feat(ssh): resolve OpenSSH configuration in the native backend",
+      "url": "https://github.com/butlerx/wetty/commit/817374c36a573a58016ea66e09cd9ce61b5bf086",
+      "date": "2026-12-30T12:50:46Z"
     },
     {
-      "repo": "butlerx/travel-mapper",
-      "sha": "20ddf4aef1187d633d289a0e4abe78c6fd14bbcb",
-      "message": "deps(deps): bump quick-xml from 0.42.0 to 0.43.0 (#105)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/20ddf4aef1187d633d289a0e4abe78c6fd14bbcb",
-      "date": "2026-12-29T23:56:39Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "d3bc2571974a5eb1f92d7915d147bf0a50a62aae",
-      "message": "chore(deps): bump taiki-e/install-action from 2.91.2 to 2.91.7 (#99)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/d3bc2571974a5eb1f92d7915d147bf0a50a62aae",
-      "date": "2026-12-29T23:55:52Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "503deecc9bde7c163e2ef6133cb38695f92ca22d",
-      "message": "chore(deps): bump j178/prek-action from 3.1.2 to 3.1.3 (#98)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/503deecc9bde7c163e2ef6133cb38695f92ca22d",
-      "date": "2026-12-29T23:57:25Z"
-    },
-    {
-      "repo": "butlerx/travel-mapper",
-      "sha": "f7d1245bf6f5604e094365c45a13c065b127a604",
-      "message": "chore(deps): bump googleapis/release-please-action from 5.0.3 to 5.0.4 (#100)",
-      "url": "https://github.com/butlerx/travel-mapper/commit/f7d1245bf6f5604e094365c45a13c065b127a604",
-      "date": "2026-12-29T23:56:34Z"
+      "repo": "butlerx/wetty",
+      "sha": "053770cc34a1cbdf5be17e31454f250446e698f8",
+      "message": "refactor(rex): remove the unshipped single-socket option",
+      "url": "https://github.com/butlerx/wetty/commit/053770cc34a1cbdf5be17e31454f250446e698f8",
+      "date": "2026-12-30T12:25:56Z"
     }
   ],
   "contributions": [
     {
       "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
-      "title": "feat(backends): draft authenticated terminals and isolated Rex workspaces",
+      "title": "feat(backends): add built-in SSH, Rex workspaces and proxy sign-in",
       "url": "https://github.com/butlerx/wetty/pull/797",
       "state": "OPEN",
-      "bodyHTML": "## Summary\n\nWeTTY can open a local PTY, an in-process SSH connection, or a Rex workspace with sessions, tabs and split panes. SSH now runs inside the server through `russh` instead of starting the system's `ssh`.\n\nThe login flow is meant to stay as it is on `main`: a page opens a terminal straight away, and the local `login` or the SSH server asks who the visitor is. WeTTY has no sign-in form of its own. Rex is opt-in.\n\n```mermaid\nflowchart TB\n    Browser[Browser visit] --\u003e Session[Terminal session over WebSocket or SSE]\n    Proxy[Optional authenticating proxy] --\u003e Session\n    Session --\u003e PTY[portable-pty: login or a local program]\n    Session --\u003e SSH[russh: remote terminal]\n    Session --\u003e Rex[Rex workspace, only behind the proxy on a Unix socket]\n    Rex --\u003e Alice[Alice's own Rex server]\n    Rex --\u003e Bob[Bob's own Rex server]\n```\n\n## What changes\n\n- **Backends:** choose one with `--backend auto|pty|ssh|rex`. The default, `auto`, picks PTY or SSH the way `main` does.\n- **SSH without the system client:** `ssh` and `sshpass` are no longer needed, and the Docker image no longer includes them. Prompts, errors and closing messages use the OpenSSH client's wording.\n- **Clearer errors:** startup and login errors name the setting, file or address at fault and say what to change, without repeating their causes. The log now says why a proxy sign-in or a Rex connection was refused; the browser still gets the generic message. A listen port that is not a whole number from 0 to 65535, such as `--port abc` or an empty `PORT`, now stops startup instead of opening a random port.\n- **Smaller Docker image and npm install:** packages that only the browser bundle uses are now dev dependencies, and the image installs `coreutils-env` instead of `coreutils` and `libgcc`. `node_modules` in the image drops from 42 MB to 4.7 MB. Shells run inside the container get BusyBox's versions of the other core utilities.\n- **OpenSSH configuration:** `~/.ssh/config` and `/etc/ssh/ssh_config` still apply, or the file named by `--ssh-config`. `Match` blocks, `ProxyJump`, `ProxyCommand`, certificates, agents and `SetEnv` work. WeTTY's own settings win over the files.\n- **SSH host keys:** a host's first key is saved to `~/.ssh/known_hosts`, and a different key later is refused. Naming a file with `ssh.knownHosts` accepts only the hosts in it. `/dev/null` turns checking off, with a warning at startup.\n- **Proxy sign-in (optional):** `server.auth.mode: proxy` accepts `Remote-User` from listed peers, or from a proxy connected over a Unix socket. Without proxy mode, `Remote-User` still fills in the SSH username, as on `main`. Visits expire, and logging out closes their terminals.\n- **Rex:** each user maps to their own OS account and local Rex socket. It requires proxy sign-in over a Unix socket. Remote Rex is left for a separate PR.\n\nSetup and limits: [docs/backends.md](https://github.com/butlerx/wetty/blob/feat/terminal-backends-auth/docs/backends.md). Proxy sign-in for nginx, Apache, Traefik and oauth2-proxy: [docs/proxy-auth.md](https://github.com/butlerx/wetty/blob/feat/terminal-backends-auth/docs/proxy-auth.md).\n\n## Differences from `main`\n\n- **Host keys:** `main` didn't check them by default. Now a server whose key changed is refused until its old entry is removed from `known_hosts`.\n- **Unsupported in the built-in client:** Kerberos (GSSAPI), PKCS#11, host-based authentication, and port, agent and X11 forwarding. FIDO keys work only through an agent. WeTTY logs a warning at startup for the ones it finds set for the configured host.\n- **Refused settings:** connections fail if the host sets `CanonicalizeHostname`, `KnownHostsCommand`, `RevokedHostKeys` or `ProxyUseFdpass`, because ignoring those could change which server is trusted.\n- **Empty username:** WeTTY asks for the username again. On `main`, pressing Enter at the prompt ended the login with the `ssh` program's usage text.\n- **Building from source** needs Rust 1.89, up from 1.88.\n\n## Validation\n\n- 243 Rust unit tests and 29 integration tests pass, and Clippy reports no errors. CI also runs the TypeScript tests and lints.\n- Scripted sessions ran through Docker images of `main` and this branch, against real OpenSSH servers and local `login`. 24 ran before the last SSH fixes, and 13 more covered those fixes and the core logins. Apart from invisible carriage returns and container names, the only difference left was the empty-username message, which has since changed as described above.\n- The Rex workspace ran against a real Rex 1.0.1 server for each of two accounts in one container. All 41 checks passed: sessions, tabs, panes, resizing, logout, reattaching after a WeTTY restart, and refusing one user access to the other's session. These checks used the HTTP and WebSocket API, not the browser interface.\n- The proxy examples ran against real nginx, Apache, Traefik and oauth2-proxy containers: sign-in, both transports, logout, and refusing a forged `Remote-User`. oauth2-proxy used its password form, not an OAuth provider. The mod_auth_openidc example wasn't run.\n"
+      "bodyHTML": "## Summary\n\nWeTTY can open a local PTY, an in-process SSH connection, or a Rex workspace with sessions, tabs and split panes. SSH now runs inside the server through `russh` instead of starting the system's `ssh`.\n\nThe login flow is meant to stay as it is on `main`: a page opens a terminal straight away, and the local `login` or the SSH server asks who the visitor is. WeTTY has no sign-in form of its own. Rex is opt-in.\n\n```mermaid\nflowchart TB\n    Browser[Browser visit] --\u003e Session[Terminal session over WebSocket or SSE]\n    Proxy[Optional authenticating proxy] --\u003e Session\n    Session --\u003e PTY[portable-pty: login or a local program]\n    Session --\u003e SSH[russh: remote terminal]\n    Session --\u003e Rex[Rex workspace, only behind the proxy on a Unix socket]\n    Rex --\u003e Alice[Alice's own Rex server]\n    Rex --\u003e Bob[Bob's own Rex server]\n```\n\n## What changes\n\n- **Backends:** choose one with `--backend auto|pty|ssh|rex`. The default, `auto`, picks PTY or SSH the way `main` does.\n- **SSH without the system client:** `ssh` and `sshpass` are no longer needed, and the Docker image no longer includes them. Prompts, connection errors and closing messages follow the OpenSSH client's wording; a changed host key is explained in WeTTY's own words.\n- **Clearer errors:** startup and login errors name the setting, file or address at fault and say what to change, without repeating their causes. The log now says why a proxy sign-in or a Rex connection was refused; the browser still gets the generic message. A listen port that is not a whole number from 0 to 65535, such as `--port abc` or an empty `PORT`, now stops startup instead of opening a random port.\n- **Smaller Docker image and npm install:** packages that only the browser bundle uses are now dev dependencies, and the image installs `coreutils-env` instead of `coreutils` and `libgcc`. `node_modules` in the image drops from 42 MB to 4.7 MB. Shells run inside the container get BusyBox's versions of the other core utilities.\n- **OpenSSH configuration:** `~/.ssh/config` and `/etc/ssh/ssh_config` still apply, or the file named by `--ssh-config`. `Match` blocks, `ProxyJump`, `ProxyCommand`, certificates, agents and `SetEnv` work. WeTTY's own settings win over the files. A connection is refused when a host or username with characters special to a shell would go into `Match exec`, `ProxyCommand` or `RemoteCommand`, or when a list such as `Ciphers` names nothing WeTTY supports.\n- **SSH credentials:** `ssh.pass` is never sent to a host or port chosen in the URL. When WeTTY holds the SSH key itself, a visitor signed in through a proxy can't pick another account, including when the key comes from a `Match` block.\n- **SSH host keys:** a host's first key is saved to `~/.ssh/known_hosts`, and a different key later is refused. Naming a file with `ssh.knownHosts` accepts only the hosts in it. `/dev/null` turns checking off, with a warning at startup.\n- **Proxy sign-in (optional):** `server.auth.mode: proxy` accepts `Remote-User` from listed peers, or from a proxy connected over a Unix socket. Without proxy mode, `Remote-User` still fills in the SSH username, as on `main`. Visits expire, and logging out closes their terminals. With sign-in on, only the Unix socket's owner and group can open it.\n- **Rex:** each user maps to their own OS account and local Rex socket. It requires proxy sign-in over a Unix socket. Remote Rex is left for a separate PR.\n- **Base path:** `--base` may now look like a user page. `/ssh/prod` no longer signs in as `prod`.\n\nSetup and limits: [docs/backends.md](https://github.com/butlerx/wetty/blob/feat/terminal-backends-auth/docs/backends.md). Proxy sign-in for nginx, Apache, Traefik and oauth2-proxy: [docs/proxy-auth.md](https://github.com/butlerx/wetty/blob/feat/terminal-backends-auth/docs/proxy-auth.md).\n\n## Differences from `main`\n\n- **Host keys:** `main` didn't check them by default. Now a server whose key changed is refused until its old entry is removed from `known_hosts`.\n- **Unsupported in the built-in client:** Kerberos (GSSAPI), PKCS#11, host-based authentication, and port, agent and X11 forwarding. FIDO keys work only through an agent. WeTTY logs a warning at startup for the ones it finds set for the configured host.\n- **Refused settings:** connections fail if the host sets `CanonicalizeHostname`, `KnownHostsCommand`, `RevokedHostKeys` or `ProxyUseFdpass`, because ignoring those could change which server is trusted.\n- **Empty username:** WeTTY asks for the username again. On `main`, pressing Enter at the prompt ended the login with the `ssh` program's usage text.\n- **Building from source** needs Rust 1.89, up from 1.88.\n\n## Validation\n\n- 239 Rust unit tests and 52 integration tests pass, and Clippy reports no errors. Four of the unit tests cover the Node addon's options and need `--features node`, so `mise run //crates/server:test` and CI don't run them. CI also runs the TypeScript tests and lints.\n- The container checks below ran on earlier commits of this branch. They haven't been repeated since the latest SSH, sign-in and Rex pane fixes, which are covered by the automated tests.\n- Scripted sessions ran through Docker images of `main` and this branch, against real OpenSSH servers and local `login`. 24 ran before the last SSH fixes, and 13 more covered those fixes and the core logins. Apart from invisible carriage returns and container names, the only difference left was the empty-username message, which has since changed as described above.\n- The Rex workspace ran against a real Rex 1.0.1 server for each of two accounts in one container. All 41 checks passed: sessions, tabs, panes, resizing, logout, reattaching after a WeTTY restart, and refusing one user access to the other's session. These checks used the HTTP and WebSocket API, not the browser interface.\n- The proxy examples ran against real nginx, Apache, Traefik and oauth2-proxy containers: sign-in, both transports, logout, and refusing a forged `Remote-User`. oauth2-proxy used its password form, not an OAuth provider. The mod_auth_openidc example wasn't run.\n\n"
     },
     {
       "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
