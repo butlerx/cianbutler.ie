@@ -4,7 +4,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5504,
+      "stars": 5505,
       "forks": 772,
       "language": { "name": "Rust", "color": "#dea584" }
     },
@@ -20,15 +20,15 @@
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14023,
-      "forks": 1498,
+      "stars": 14025,
+      "forks": 1499,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10166,
+      "stars": 10167,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -36,15 +36,15 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4392,
-      "forks": 955,
+      "stars": 4393,
+      "forks": 956,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
       "repo": "granian",
       "user": "emmett-framework",
       "description": "The Rust HTTP server for Python applications",
-      "stars": 5873,
+      "stars": 5874,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     }
@@ -54,39 +54,39 @@
       "repo": "nvm",
       "user": "nvm-sh",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96872,
-      "forks": 10723,
+      "stars": 96911,
+      "forks": 10725,
       "language": { "name": "Shell", "color": "#89e051" }
     },
     {
       "repo": "fastify",
       "user": "fastify",
       "description": "Fast and low overhead web framework, for Node.js",
-      "stars": 37574,
-      "forks": 3133,
+      "stars": 37579,
+      "forks": 3136,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
     {
       "repo": "ale",
       "user": "dense-analysis",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "stars": 14023,
-      "forks": 1498,
+      "stars": 14025,
+      "forks": 1499,
       "language": { "name": "Vim Script", "color": "#199f4b" }
     },
     {
       "repo": "knip",
       "user": "webpro-nl",
       "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!",
-      "stars": 12936,
-      "forks": 661,
+      "stars": 12937,
+      "forks": 670,
       "language": { "name": "TypeScript", "color": "#3178c6" }
     },
     {
       "repo": "codimd",
       "user": "hackmdio",
       "description": "CodiMD - Realtime collaborative markdown notes on all platforms.",
-      "stars": 10166,
+      "stars": 10167,
       "forks": 1120,
       "language": { "name": "JavaScript", "color": "#f1e05a" }
     },
@@ -94,7 +94,7 @@
       "repo": "granian",
       "user": "emmett-framework",
       "description": "The Rust HTTP server for Python applications",
-      "stars": 5873,
+      "stars": 5874,
       "forks": 194,
       "language": { "name": "Python", "color": "#3572A5" }
     },
@@ -102,7 +102,7 @@
       "repo": "wetty",
       "user": "butlerx",
       "description": "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)",
-      "stars": 5504,
+      "stars": 5505,
       "forks": 772,
       "language": { "name": "Rust", "color": "#dea584" }
     },
@@ -117,8 +117,8 @@
       "repo": "client_python",
       "user": "prometheus",
       "description": "Prometheus instrumentation library for Python applications",
-      "stars": 4392,
-      "forks": 955,
+      "stars": 4393,
+      "forks": 956,
       "language": { "name": "Python", "color": "#3572A5" }
     },
     {
@@ -134,7 +134,7 @@
       "user": "grafana",
       "description": "",
       "stars": 2017,
-      "forks": 2499,
+      "forks": 2501,
       "language": { "name": "Go Template", "color": "#00ADD8" }
     },
     {
@@ -221,138 +221,117 @@
   "commits": [
     {
       "repo": "butlerx/wetty",
-      "sha": "9d652e4b45b4697012131266054f9d0bdd17e857",
-      "message": "chore(deps): bump thiserror from 2.0.21 to 2.0.24 (#813)",
-      "url": "https://github.com/butlerx/wetty/commit/9d652e4b45b4697012131266054f9d0bdd17e857",
-      "date": "2027-01-01T02:16:48Z"
-    },
-    {
-      "repo": "butlerx/flighty-wall",
-      "sha": "a81922148a44d77e2f679e79d857785d8b45b721",
-      "message": "chore(deps): bump tokio from 1.54.1 to 1.55.0 (#59)",
-      "url": "https://github.com/butlerx/flighty-wall/commit/a81922148a44d77e2f679e79d857785d8b45b721",
-      "date": "2026-12-30T12:26:23Z"
-    },
-    {
-      "repo": "butlerx/flighty-wall",
-      "sha": "ddfe6dc2ef4264ee6c31effd010a02ad47ced4ef",
-      "message": "chore(deps): bump thiserror from 2.0.21 to 2.0.24 (#56)",
-      "url": "https://github.com/butlerx/flighty-wall/commit/ddfe6dc2ef4264ee6c31effd010a02ad47ced4ef",
-      "date": "2026-12-30T12:26:14Z"
+      "sha": "958674aa736c00965e1f7cea00980bdf1eba62ef",
+      "message": "chore(deps): bump the napi group with 3 updates (#812)",
+      "url": "https://github.com/butlerx/wetty/commit/958674aa736c00965e1f7cea00980bdf1eba62ef",
+      "date": "2027-01-01T02:07:26Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "c392f6e6ad7eab432de6af0d925d4b654cecd82b",
-      "message": "build(docker): make both container images from one Dockerfile",
-      "url": "https://github.com/butlerx/wetty/commit/c392f6e6ad7eab432de6af0d925d4b654cecd82b",
-      "date": "2026-12-31T20:54:35Z"
+      "sha": "26b58c57df3eba3b7536ca25f7bd2cdb5685b35e",
+      "message": "ci(deps): bump j178/prek-action from 3.1.2 to 3.1.3 (#807)",
+      "url": "https://github.com/butlerx/wetty/commit/26b58c57df3eba3b7536ca25f7bd2cdb5685b35e",
+      "date": "2027-01-01T01:53:59Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "9551a6274e70352bf3b871b5cf7bd225daaf324e",
-      "message": "fix(auth): load PAM at runtime",
-      "url": "https://github.com/butlerx/wetty/commit/9551a6274e70352bf3b871b5cf7bd225daaf324e",
-      "date": "2026-12-30T12:53:11Z"
+      "sha": "b08f104df21d299587a626df20b879e8282c9a23",
+      "message": "feat(docker): run the standalone program in the container image",
+      "url": "https://github.com/butlerx/wetty/commit/b08f104df21d299587a626df20b879e8282c9a23",
+      "date": "2026-12-31T20:27:37Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "b9d8c0ae1262094c2488a39b2f85d33d3d1e449e",
-      "message": "fix(auth): bind sessions to the signed-in user",
-      "url": "https://github.com/butlerx/wetty/commit/b9d8c0ae1262094c2488a39b2f85d33d3d1e449e",
-      "date": "2026-12-30T12:38:14Z"
+      "sha": "b09d1db95ba0d068f0ffbcceac06585401f35cd4",
+      "message": "refactor: name the program's crate wetty and its command wetty-cli",
+      "url": "https://github.com/butlerx/wetty/commit/b09d1db95ba0d068f0ffbcceac06585401f35cd4",
+      "date": "2026-12-31T20:25:09Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "a187a007e34cf66275774b6b31f072d58db8cd17",
-      "message": "refactor(cli): test the config file where it is read",
-      "url": "https://github.com/butlerx/wetty/commit/a187a007e34cf66275774b6b31f072d58db8cd17",
-      "date": "2026-12-31T20:19:30Z"
+      "sha": "bea8085a70401612082fe3caa61a4d7fbad200a4",
+      "message": "Merge branch 'feat/tailscale-serve-auth' into refactor/client-workspace-state",
+      "url": "https://github.com/butlerx/wetty/commit/bea8085a70401612082fe3caa61a4d7fbad200a4",
+      "date": "2026-12-31T19:20:00Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "97f5ecd7bb20192f32f0f8fd26e3f272f821b558",
-      "message": "feat(cli): warn about unknown arguments instead of refusing them",
-      "url": "https://github.com/butlerx/wetty/commit/97f5ecd7bb20192f32f0f8fd26e3f272f821b558",
-      "date": "2026-12-31T20:19:30Z"
+      "sha": "16b54c1aadefd5806a477f223b6383ec3505d64b",
+      "message": "fix(client): keep notes about hidden panes inside a short tab",
+      "url": "https://github.com/butlerx/wetty/commit/16b54c1aadefd5806a477f223b6383ec3505d64b",
+      "date": "2026-12-31T19:20:00Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "8ec5cc3cfafd72efb88bc9f5b398964a01d92c06",
-      "message": "refactor(config): derive backend and transport names with strum",
-      "url": "https://github.com/butlerx/wetty/commit/8ec5cc3cfafd72efb88bc9f5b398964a01d92c06",
-      "date": "2026-12-30T17:33:11Z"
+      "sha": "49b6126a335b861b25e641e0acdcc673ef2422bc",
+      "message": "Merge branch 'feat/terminal-backends-auth' into feat/tailscale-serve-auth",
+      "url": "https://github.com/butlerx/wetty/commit/49b6126a335b861b25e641e0acdcc673ef2422bc",
+      "date": "2026-12-31T19:20:00Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "ccda5602012f614b423246075a30e23d930e8819",
-      "message": "style(config): restore unquoted JSON5 keys",
-      "url": "https://github.com/butlerx/wetty/commit/ccda5602012f614b423246075a30e23d930e8819",
-      "date": "2026-12-30T12:00:56Z"
+      "sha": "1896476d0d5e1e97bc83127d89796726598adfea",
+      "message": "test(rex): keep the old file open while comparing inode numbers",
+      "url": "https://github.com/butlerx/wetty/commit/1896476d0d5e1e97bc83127d89796726598adfea",
+      "date": "2026-12-31T19:19:59Z"
+    },
+    {
+      "repo": "butlerx/cianbutler.ie",
+      "sha": "187218b1c30284395124ea3d910c211de42912df",
+      "message": "Bump j178/prek-action from 3.1.2 to 3.1.3 (#40)",
+      "url": "https://github.com/butlerx/cianbutler.ie/commit/187218b1c30284395124ea3d910c211de42912df",
+      "date": "2026-12-31T14:03:40Z"
     },
     {
       "repo": "butlerx/wetty",
-      "sha": "5d61750b9db6844764f8fc7faf97911cec111e69",
-      "message": "fix(ssh): report host keys and pick page hosts as main does",
-      "url": "https://github.com/butlerx/wetty/commit/5d61750b9db6844764f8fc7faf97911cec111e69",
-      "date": "2026-12-30T16:55:44Z"
+      "sha": "da3e2c3d30d9e15da650c198435a7772a589696e",
+      "message": "fix(server): keep the Referer from surviving a cross-site redirect",
+      "url": "https://github.com/butlerx/wetty/commit/da3e2c3d30d9e15da650c198435a7772a589696e",
+      "date": "2027-01-01T17:39:28Z"
     },
     {
-      "repo": "butlerx/jetlag",
-      "sha": "7067b7bf70bdd76f03798f521c13d2c911498d15",
-      "message": "build(deps): bump thiserror from 2.0.21 to 2.0.24 (#20)",
-      "url": "https://github.com/butlerx/jetlag/commit/7067b7bf70bdd76f03798f521c13d2c911498d15",
-      "date": "2026-12-30T21:35:27Z"
+      "repo": "butlerx/wetty",
+      "sha": "f149a27770ed708114c62b1e30aa9c2f29d50387",
+      "message": "Merge branch 'feat/terminal-backends-auth' into feat/tailscale-serve-auth",
+      "url": "https://github.com/butlerx/wetty/commit/f149a27770ed708114c62b1e30aa9c2f29d50387",
+      "date": "2026-12-31T18:48:22Z"
+    },
+    {
+      "repo": "butlerx/wetty",
+      "sha": "5b848b2c0b65ed7784f6c9f68ba83bc2f9ca8d7c",
+      "message": "fix(client): reconnect dropped Rex panes and accept a saved size",
+      "url": "https://github.com/butlerx/wetty/commit/5b848b2c0b65ed7784f6c9f68ba83bc2f9ca8d7c",
+      "date": "2026-12-31T18:48:22Z"
     }
   ],
   "contributions": [
     {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5505 },
+      "title": "fix(server): load over plain HTTP, and know the host over HTTP/2",
+      "url": "https://github.com/butlerx/wetty/pull/818",
+      "state": "OPEN",
+      "bodyHTML": "## Summary\n\nThree fixes for pages that load but whose scripts or terminal the browser or server then refuses.\n\n**Plain HTTP (#816).** Every page carried `upgrade-insecure-requests`, so a browser that opened WeTTY at something like `http://192.168.1.78:3030` asked for `/client/wetty.js` over HTTPS, where nothing answers. Browsers generally exempt `localhost`, which hid it. That directive and `Strict-Transport-Security` are now sent only when WeTTY serves HTTPS itself.\n\n**Event streams over plain HTTP.** Browsers send `Sec-Fetch-Site` only to HTTPS and localhost, and leave `Origin` out of same-origin GETs, so the event stream got a 403 on a LAN address even from an allowed origin. WeTTY's page now sends an `X-WeTTY-Client` header, which the origin guard accepts when there is no Fetch Metadata and an `http://` origin is allowed for the host:\n\n- Links, redirects and forms can't set a header.\n- Another site's script needs a CORS preflight, which WeTTY never grants.\n- A DNS-rebinding page is same-origin but on a host that isn't configured, so it is still refused.\n- With only an `https://` origin allowed, a plain HTTP page on the same host is refused.\n- The header is ignored when WeTTY serves HTTPS itself or a proxy sends `X-Forwarded-Proto: https`.\n\nThe existing rule for requests with `Sec-Fetch-Site: same-origin` is unchanged. It matches the host against `http://` and `https://` origins on purpose, because the scheme a proxy uses to reach WeTTY needn't be the browser's, and not every proxy reports it reliably.\n\n`EventSource` can't send headers, so event streams always use `fetch`, as signed-in ones already did. Like `EventSource`, the client refuses an answer whose content type isn't `text/event-stream`, such as a proxy's sign-in page. Their parser now works by line instead of by character: a 70,000-character event takes 0.006 ms instead of 0.6 ms in Node.js, with the same events as before on 200,000 random streams.\n\n**HTTP/2.** HTTP/2 requests have no `Host` header, so WeTTY didn't know which host the browser asked for. With its own certificate:\n\n- same-origin event streams, which browsers send without `Origin`, got a 403\n- the Content-Security-Policy ended in a bare `wss://`\n\nWeTTY now uses the request's `:authority` when there is no `Host`.\n\n## What users may notice\n\nBehind a proxy that adds HTTPS, WeTTY no longer sends `Strict-Transport-Security`. This is intentional: WeTTY can't promise HTTPS for a connection it doesn't terminate. Set it in the proxy if you want it: `docs/https.md` has the nginx and Apache settings.\n\n## Testing\n\n- New tests cover the headers with and without TLS, the host lookup and origin guard for HTTP/2 requests, the client's header, and its refused preflight.\n- Against the built program with `curl`: neither header is sent over HTTP and both are over HTTPS. Over HTTP/2, `/events` went from 403 to 200 and the policy names the host.\n- Over plain HTTP, at a hostname that gets no `localhost` exemption: event streams open in Chrome and Firefox, and the terminal prompt appears in Chrome over a WebSocket. A request with only a `Referer`, as a redirected link sends, gets a 403.\n\n### Attacks on the built program\n\nRun over plain HTTP in Chrome and Firefox, with `--transport sse`, counting the event streams WeTTY opened and refused:\n\n| Page | Opened | Refused |\n| --- | --- | --- |\n| WeTTY at an allowed `http://` origin | 1 | 0 |\n| WeTTY at a hostname that isn't allowed, as after DNS rebinding | 0 | 1 |\n| Another site, trying the six requests below | 0 | 6 |\n\nThe other site tried a script sending `X-WeTTY-Client` (its preflight was refused), the same with `no-cors` (the browser drops the header), an `EventSource`, an image, an image through a redirect, and a form.\n\nBehind an HTTPS proxy with its `https://` origin allowed, the event stream opens in Chrome with `Sec-Fetch-Site: same-origin`. Firefox wasn't tested behind the proxy.\n\nCloses #816\n"
+    },
+    {
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5505 },
       "title": "chore(main): release 5.2.0",
       "url": "https://github.com/butlerx/wetty/pull/796",
       "state": "OPEN",
-      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.2.0](https://github.com/butlerx/wetty/compare/v5.1.1...v5.2.0) (2027-01-01)\n\n\n### Features\n\n* **auth:** sign in through Tailscale Serve without another proxy ([#799](https://github.com/butlerx/wetty/issues/799)) ([1589a83](https://github.com/butlerx/wetty/commit/1589a83fe50bf5b3ad7b2111945fb3bd624c1318))\n* **backends:** add built-in SSH, Rex workspaces and proxy sign-in ([#797](https://github.com/butlerx/wetty/issues/797)) ([962ed7b](https://github.com/butlerx/wetty/commit/962ed7b12f0568441cc5b1ec6e4c47abaf501eb0))\n\n\n### Bug Fixes\n\n* **ci:** build release artifacts from the tagged commit ([15a41ed](https://github.com/butlerx/wetty/commit/15a41ed88e7fb153b6b146ab0e4c051035ecd854))\n* **ci:** resolve Docker metadata for pinned release checkouts ([32722c8](https://github.com/butlerx/wetty/commit/32722c818a0260d57d75ff3d408561f9e643b758))\n\n\n### Code Improvements\n\n* **client:** build the browser side from Preact components ([#801](https://github.com/butlerx/wetty/issues/801)) ([b5e0f63](https://github.com/butlerx/wetty/commit/b5e0f633dbbc7f36bbee500b3480e8dba94d90fd))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
+      "bodyHTML": ":robot: I have created a release *beep* *boop*\n---\n\n\n## [5.2.0](https://github.com/butlerx/wetty/compare/v5.1.1...v5.2.0) (2027-01-01)\n\n\n### Features\n\n* **auth:** sign in through Tailscale Serve without another proxy ([#799](https://github.com/butlerx/wetty/issues/799)) ([1589a83](https://github.com/butlerx/wetty/commit/1589a83fe50bf5b3ad7b2111945fb3bd624c1318))\n* **backends:** add built-in SSH, Rex workspaces and proxy sign-in ([#797](https://github.com/butlerx/wetty/issues/797)) ([962ed7b](https://github.com/butlerx/wetty/commit/962ed7b12f0568441cc5b1ec6e4c47abaf501eb0))\n* **cli:** run WeTTY without Node.js ([#803](https://github.com/butlerx/wetty/issues/803)) ([02910e9](https://github.com/butlerx/wetty/commit/02910e9a9e0f1838599ede57adbde75be09d6ed5))\n\n\n### Bug Fixes\n\n* **ci:** build release artifacts from the tagged commit ([15a41ed](https://github.com/butlerx/wetty/commit/15a41ed88e7fb153b6b146ab0e4c051035ecd854))\n* **ci:** resolve Docker metadata for pinned release checkouts ([32722c8](https://github.com/butlerx/wetty/commit/32722c818a0260d57d75ff3d408561f9e643b758))\n* **cli:** honour null in the config file and bundled or negated flags ([#817](https://github.com/butlerx/wetty/issues/817)) ([0c3301f](https://github.com/butlerx/wetty/commit/0c3301fba3f6a5285f1bc044ef62a0ab43610d2b))\n\n\n### Code Improvements\n\n* **client:** build the browser side from Preact components ([#801](https://github.com/butlerx/wetty/issues/801)) ([b5e0f63](https://github.com/butlerx/wetty/commit/b5e0f633dbbc7f36bbee500b3480e8dba94d90fd))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please)."
     },
     {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5505 },
+      "title": "fix(cli): honour null in the config file and bundled or negated flags",
+      "url": "https://github.com/butlerx/wetty/pull/817",
+      "state": "MERGED",
+      "bodyHTML": "Follow-up to #803, from Copilot's last review of it. Moving the command to Rust changed how it read some settings and flags.\n\n**`null` in the config file** was read as a setting left out:\n\n- **It now hides the environment.** `\"pass\": null` took `SSHPASS`, and `\"allowMissingOrigin\": null` took `ALLOWMISSINGORIGIN`. A `null` now gives the built-in default, and a flag still wins over it. `\"command\": null` and a whole section, such as `\"ssh\": null`, still mean \"left out\", as they always have.\n- **`ssl: { key: null, cert: null }` is refused again.** It started plain HTTP. `ssl: null` and `ssl: {}` still mean HTTP.\n- **`auth.users: null` lets nobody in**, instead of everybody the proxy signs in. An `undefined` one from JavaScript still counts as left out.\n\n**Flags that yargs took** were ignored with a warning:\n\n- **`-xp 8080`**: the unknown `-x` took `-p` with it, so WeTTY listened on the default port. Now only `-x` is ignored, and `-xhp 8080` prints the help.\n- **`--no-allowIframe`**, and the same for the other on/off flags: only `--no-allow-iframe` worked.\n\nWhat follows an unknown short flag still counts as its value, as in `-x8080`, unless it is letters that end in a flag `wetty` has.\n\n## Testing\n\nNew cases cover each of these. All 340 server, 14 command, 5 program and 238 npm tests pass, and so do clippy and the check on the oldest supported Rust.\n"
+    },
+    {
+      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5505 },
       "title": "feat(cli): run WeTTY without Node.js",
       "url": "https://github.com/butlerx/wetty/pull/803",
-      "state": "OPEN",
-      "bodyHTML": "## Summary\n\nWeTTY can run without Node.js. `wetty` is now also a single program with the browser client inside, attached to each GitHub release for the 10 platforms the npm addon supports, with a `SHA256SUMS` file.\n\nThe npm package stays. Its `wetty` command runs the same Rust code as the program, so flags, the config file and environment variables are handled in one place. The JavaScript API (`start()`, `close()`, `wait()`, `getLogger()` and the types) is unchanged. `json5` and `yargs` are no longer dependencies.\n\n| Crate | What it is |\n| --- | --- |\n| `crates/server` | The server, with no Node.js or command-line code |\n| `crates/cli` | The `wetty` command: flags, config file and signals |\n| `crates/wetty` | The standalone program: the command with the client embedded |\n| `crates/node` | The Node.js bindings: the npm command and the JavaScript API |\n\n## Container images\n\n| Tags | Contents |\n| --- | --- |\n| `latest`, `\u003cversion\u003e` | Alpine and the `wetty` program, without Node.js: 24 MB instead of 187 MB on arm64 |\n| `latest-node`, `\u003cversion\u003e-node` | The npm package on Node.js, laid out as the image was before |\n\nFlags, environment variables and the working directory are the same in both. Use a `-node` tag if you run `node ./build/main.js` yourself, or build on the image and need Node.js, npm or the `node` user.\n\n## What users may notice\n\n- Unknown flags are still ignored, but now log a warning, with the flag they look like if there is one.\n- Startup errors go to stderr as plain text, not to stdout as JSON. A malformed flag exits with 2.\n- Setting only one of the SSL key and certificate is refused. Before, WeTTY served plain HTTP.\n- SSL flags win over the config file, like every other flag.\n- Ctrl-C closes terminals cleanly; a second one stops at once.\n\nThe `--sshHost` and `--no-force-ssh` spellings still work.\n\n## Docs\n\nThe README, service guide and A to Z guide recommend the program, and npm for the JavaScript API or for people who prefer it. The Docker guide covers the `-node` tags.\n\n**The download links don't work until the first release with this change**, because older releases have no archives. Release soon after merging.\n\n## Releases\n\n- The archives are attached some minutes after the release is published, once they have built.\n- The two container images are built and published separately, so one failing doesn't hold up the other.\n- To rerun a release for a tag older than this change, turn off the new `publish_binaries` input. It skips the archives and the `-node` image, which those tags can't build.\n\n## Testing\n\n- 354 Rust tests and 235 npm tests pass, with clippy, ESLint and the minimum Rust version check.\n- The program was cross-built locally for all 10 platforms during development. The macOS arm64 one ran with no Node.js on `PATH`.\n- Both container images were run on arm64: they served the page and client files, read a mounted config file, ran a terminal session and stopped cleanly. `start()` also works in the Node.js one. CI builds both for all four image platforms.\n- The release workflow hasn't run: attaching the archives and publishing the images are untested until the next release.\n"
-    },
-    {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
-      "title": "refactor(client): build the browser side from Preact components",
-      "url": "https://github.com/butlerx/wetty/pull/801",
       "state": "MERGED",
-      "bodyHTML": "## Summary\n\nThe browser side is now built from [Preact](https://preactjs.com/) components that read signals, instead of DOM nodes patched by hand and functions on `window`. It should look and work as it did. esbuild and xterm.js stay. Stacked on #799.\n\n```mermaid\nflowchart LR\n    api[api/: requests] --\u003e state[state/: signals, no DOM]\n    state --\u003e ui[ui/: Preact components]\n    wetty[wetty/: xterm.js terminals and sign-in] --\u003e ui\n```\n\n## What changes\n\nIn the order of the commits. Fixes from review follow them:\n\n1. **State:** the Rex workspace's requests, polling, change queue and undo move to `api/` and `state/`. ESLint stops either from touching the DOM.\n2. **Sidebar:** the tree of sessions and tabs becomes components.\n3. **Panes:** the tree of splits becomes a flat list of rectangles, worked out by a plain function. A terminal never moves in the document.\n4. **Settings:** the iframe, its `postMessage` code, and its own script and stylesheet are replaced by a component. Saved settings keep their format.\n5. **Controls:** the controls, on-screen keys and disconnect card leave `index.html`, which is now an empty sidebar and main element.\n6. **Everything else:** the sign-in card, tooltips, download links and the plain terminal's element are components too.\n\n## What visitors may notice\n\n- Moving a tab with Alt and the arrow keys keeps the keyboard focus.\n- Settings are greyed out when there is no terminal to try them on. Before, the button did nothing.\n- \"Tab Stop Width\" is listed once in the settings, not twice.\n- A pane whose session has ended no longer flashes \"Disconnected\" before the next session opens. A lost connection shows it about half a second later than before.\n- \"Terminal Columns\" and \"Terminal Rows\" can be saved (#802).\n- The Tab key visits panes in the order they were opened, then the dividers.\n\n## Compatibility\n\n- `window.pressESC()`, `toggleCTRL()`, `toggleFunctions()` and the like are gone, and so is `window.wetty_term`: scripts that used it will stop working.\n- `toastify-js` is no longer a dependency. The download message stays while the pointer or keyboard is on it.\n- `/client/xterm_config/` is no longer served. The service worker's cache version goes up, so old copies are dropped.\n- The CSP now has `script-src-attr 'none'`, so inline handlers such as `onclick` don't run. `script-src` still allows `'unsafe-inline'`.\n\n## Testing\n\n- 251 TypeScript tests and 321 Rust tests pass, as do ESLint, clippy, type checks and formatting.\n- Compared with the build from after the first commit, in headless Chrome: a plain shell on the real server, and a Rex workspace against a mock server. Terminal sizes, typed input, requests and saved settings were the same. Screenshots were the same apart from up to 1px in where panes split and 4px in the settings panel.\n- Not tested: a real Rex server, SSH in the browser, touch devices, or browsers other than Chrome.\n\n"
-    },
-    {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
-      "title": "feat(auth): sign in through Tailscale Serve without another proxy",
-      "url": "https://github.com/butlerx/wetty/pull/799",
-      "state": "MERGED",
-      "bodyHTML": "## Summary\n\nTailscale Serve can sign people in to WeTTY directly, with no nginx in between. Stacked on #797, which adds proxy sign-in.\n\n```json5\n{\n  server: {\n    socket: '/run/wetty/wetty.sock',\n    allowedOrigins: ['https://wetty.example.ts.net'],\n    auth: {\n      mode: 'proxy',\n      header: 'Tailscale-User-Login',\n      users: { 'alice@example.com': 'alice' },\n    },\n  },\n}\n```\n\n```sh\nsudo tailscale serve --bg unix:/run/wetty/wetty.sock\n```\n\n## What changes\n\n- **`server.auth.header`** (`--auth-header`, `AUTHHEADER`) names the header to read the visitor from. The default is still `Remote-User`. It works for other proxies too.\n- **`server.auth.users`** (config file only) maps the names a proxy sends to usernames, and refuses anyone not listed. An empty list lets no one in. WeTTY refuses to start when it is set with sign-in turned off, or gives someone an unusable username.\n- **`X-Forwarded-Host`**: Serve sends `Host: localhost` to every Unix socket, which broke the origin check for same-origin GETs, where browsers leave out `Origin`. WeTTY now uses `X-Forwarded-Host` there, but only in proxy mode, over a Unix socket, and when `Host` is exactly `localhost`. Two values are refused.\n- **Docs:** a new page, `docs/tailscale.md`, covers keeping WeTTY on a tailnet with or without Tailscale sign-in, limiting access with grants, and checking the setup.\n\n## Security notes\n\n- Serve removes identity headers that the browser sends, and sends none for tagged devices or Funnel, so those can't sign in.\n- `/metrics` needs no sign-in, so anyone who can reach the machine over the tailnet can read it. The docs say so.\n\n## Testing\n\n- Rust and TypeScript tests, lint, formatting, type checks and the minimum Rust version pass.\n- A new integration test sends the headers Serve sends to a Unix socket.\n- The documented config, run through the CLI with curl standing in for Serve: a listed login signs in as its username, and an unlisted login or a forged `Remote-User` gets `401`.\n- Not tested on a real tailnet, and the systemd unit in the docs hasn't been run. Serve's headers, paths and socket support were checked against the Tailscale 1.106.7 source.\n"
-    },
-    {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
-      "title": "feat(backends): add built-in SSH, Rex workspaces and proxy sign-in",
-      "url": "https://github.com/butlerx/wetty/pull/797",
-      "state": "MERGED",
-      "bodyHTML": "## Summary\n\nWeTTY can open a local PTY, an in-process SSH connection, or a Rex workspace with sessions, tabs and split panes. SSH now runs inside the server through `russh` instead of starting the system's `ssh`.\n\nThe login flow is meant to stay as it is on `main`: a page opens a terminal straight away, and the local `login` or the SSH server asks who the visitor is. WeTTY has no sign-in form of its own. Rex is opt-in.\n\n```mermaid\nflowchart TB\n    Browser[Browser visit] --\u003e Session[Terminal session over WebSocket or SSE]\n    Proxy[Optional authenticating proxy] --\u003e Session\n    Session --\u003e PTY[portable-pty: login or a local program]\n    Session --\u003e SSH[russh: remote terminal]\n    Session --\u003e Rex[Rex workspace, only behind the proxy on a Unix socket]\n    Rex --\u003e Alice[Alice's own Rex server]\n    Rex --\u003e Bob[Bob's own Rex server]\n```\n\n## What changes\n\n- **Backends:** choose one with `--backend auto|pty|ssh|rex`. The default, `auto`, picks PTY or SSH the way `main` does.\n- **SSH without the system client:** `ssh` and `sshpass` are no longer needed, and the Docker image no longer includes them. Prompts, connection errors and closing messages follow the OpenSSH client's wording; a changed host key is explained in WeTTY's own words.\n- **Clearer errors:** startup and login errors name the setting, file or address at fault and say what to change, without repeating their causes. The log now says why a proxy sign-in or a Rex connection was refused; the browser still gets the generic message. When a terminal can't start, the page shows why, such as `ssh: connect to host localhost port 22: Connection refused`; it used to say only \"Session ended\". A listen port that is not a whole number from 0 to 65535, such as `--port abc` or an empty `PORT`, now stops startup instead of opening a random port.\n- **Smaller Docker image and npm install:** packages that only the browser bundle uses are now dev dependencies, and the image installs `coreutils-env` instead of `coreutils` and `libgcc`. `node_modules` in the image drops from 42 MB to 4.7 MB. Shells run inside the container get BusyBox's versions of the other core utilities.\n- **OpenSSH configuration:** `~/.ssh/config` and `/etc/ssh/ssh_config` still apply, or the file named by `--ssh-config`. `Match` blocks, `ProxyJump`, `ProxyCommand`, certificates, agents and `SetEnv` work. WeTTY's own settings win over the files. A connection is refused when a host or username with characters special to a shell would go into `Match exec`, `ProxyCommand` or `RemoteCommand`, or when a list such as `Ciphers` names nothing WeTTY supports.\n- **SSH credentials:** `ssh.pass` is never sent to a host or port chosen in the URL. When WeTTY holds the SSH key itself, a visitor signed in through a proxy can't pick another account, including when the key comes from a `Match` block.\n- **SSH host keys:** a host's first key is saved to `~/.ssh/known_hosts`, and a different key later is refused. Naming a file with `ssh.knownHosts` accepts only the hosts in it. `/dev/null` turns checking off, with a warning at startup.\n- **Proxy sign-in (optional):** `server.auth.mode: proxy` accepts `Remote-User` from listed peers, or from a proxy connected over a Unix socket. Without proxy mode, `Remote-User` still fills in the SSH username, as on `main`. Visits expire. Signing out closes their terminals, and makes the browser forget a password it holds for the proxy. With sign-in on, only the Unix socket's owner and group can open it.\n- **Rex:** each user maps to their own OS account and local Rex socket. It requires proxy sign-in over a Unix socket. Remote Rex is left for a separate PR.\n  - The sidebar lists sessions and their tabs. Tabs and sessions are named after the program and folder in them until somebody names them.\n  - Splits resize by dragging. Closing a pane, tab or session doesn't ask first; Undo brings it back for about a minute.\n  - `server.rex.shell` sets the shell for new tabs and panes.\n  - `containers/compose.rex.yaml` starts a two-user setup for trying it.\n- **One interface for every backend:** settings, the on-screen keys and sign out are in a resizable sidebar on the left, instead of floating over the terminal. SSH and PTY terminals show it as a narrow strip until it is opened. Signing in, disconnecting and empty sessions use the same card. The Font Awesome packages are gone.\n- **Base path:** `--base` may now look like a user page. `/ssh/prod` no longer signs in as `prod`.\n\nSetup and limits: [docs/backends.md](https://github.com/butlerx/wetty/blob/feat/terminal-backends-auth/docs/backends.md). Proxy sign-in for nginx, Apache, Traefik and oauth2-proxy: [docs/proxy-auth.md](https://github.com/butlerx/wetty/blob/feat/terminal-backends-auth/docs/proxy-auth.md).\n\n## Differences from `main`\n\n- **Host keys:** `main` didn't check them by default. Now a server whose key changed is refused until its old entry is removed from `known_hosts`.\n- **Unsupported in the built-in client:** Kerberos (GSSAPI), PKCS#11, host-based authentication, and port, agent and X11 forwarding. FIDO keys work only through an agent. WeTTY logs a warning at startup for the ones it finds set for the configured host.\n- **Refused settings:** connections fail if the host sets `CanonicalizeHostname`, `KnownHostsCommand`, `RevokedHostKeys` or `ProxyUseFdpass`, because ignoring those could change which server is trusted.\n- **Empty username:** WeTTY asks for the username again. On `main`, pressing Enter at the prompt ended the login with the `ssh` program's usage text.\n- **Building from source** needs Rust 1.89, up from 1.88.\n\n## Validation\n\n- 249 Rust unit tests, 52 integration tests and 177 TypeScript tests pass, and Clippy and ESLint report no errors. Another 5 unit tests cover the Node addon's options; they need `--features node`, so `mise run //crates/server:test` and CI don't run them.\n- The interface ran in headless Chrome against containers of this branch, with Rex, PTY and SSH to a closed port: names, tabs, splits, undo, settings, keys, resizing the sidebar, sign-out and the error card, and the main Rex and PTY screens at phone size.\n- The container checks below ran on earlier commits of this branch. They haven't been repeated in full since the latest SSH, sign-in and Rex pane fixes, which are covered by the automated tests.\n- Scripted sessions ran through Docker images of `main` and this branch, against real OpenSSH servers and local `login`. 24 ran before the last SSH fixes, and 13 more covered those fixes and the core logins. Apart from invisible carriage returns and container names, the only difference left was the empty-username message, which has since changed as described above.\n- The Rex workspace ran against a real Rex 1.0.1 server for each of two accounts in one container. All 41 checks passed: sessions, tabs, panes, resizing, logout, reattaching after a WeTTY restart, and refusing one user access to the other's session. These checks used the HTTP and WebSocket API, not the browser interface.\n- The proxy examples ran against real nginx, Apache, Traefik and oauth2-proxy containers: sign-in, both transports, logout, and refusing a forged `Remote-User`. oauth2-proxy used its password form, not an OAuth provider. The mod_auth_openidc example wasn't run.\n\n\n"
-    },
-    {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
-      "title": "fix(client): let the settings give the terminal a fixed size",
-      "url": "https://github.com/butlerx/wetty/pull/802",
-      "state": "MERGED",
-      "bodyHTML": "## Summary\n\n\"Terminal Columns\" and \"Terminal Rows\" now work in the settings. Stacked on #801.\n\nxterm.js throws when `cols` or `rows` is among the options given to an open terminal. Setting either one was refused, and because every save includes all the settings, nothing else saved until it was cleared.\n\n## What changes\n\n- One function, `setOptions`, gives a terminal its options and then resizes it. It is used when a terminal opens, when it becomes the active one, when a setting changes, and for the other Rex panes.\n- \"Fit Terminal\" takes effect at once. The fit check reads the saved settings, which were saved only after it ran, so the change showed up at the next one.\n- A size that is blank or zero leaves that side as it is. Setting only columns or only rows works.\n\n## Testing\n\n- 215 client tests pass, with ESLint, type checks and formatting. The fake terminal in the tests now refuses a size as xterm.js does.\n- In headless Chrome against the real server, before and after: with 70 columns and 20 rows set, `stty size` in the shell prints `20 70`, also after reloading the page. Before, the setting was refused.\n- Rex panes were checked against a mock server only.\n"
-    },
-    {
-      "repo": { "url": "https://github.com/butlerx/wetty", "name": "wetty", "owner": "butlerx", "stars": 5504 },
-      "title": "chore(deps): bump minimatch to 11.0.31",
-      "url": "https://github.com/butlerx/wetty/pull/798",
-      "state": "MERGED",
-      "bodyHTML": "Fixes Dependabot alert 236 (medium): minimatch before 11.0.25 can take superlinear time to compile a pattern.\n\n- Raises the `mocha\u003eminimatch` override from `^11.0.8` to `^11.0.25`. The lockfile now has one copy, 11.0.31, instead of 11.0.13 and 11.0.23.\n- Only the test and lint tools use minimatch, so nothing WeTTY ships changes.\n\nESLint passes with a clean install. 121 tests pass locally; the 2 that need the built server addon were left to CI."
+      "bodyHTML": "## Summary\n\nWeTTY can run without Node.js. `wetty` is now also a single program with the browser client inside, attached to each GitHub release for the 10 platforms the npm addon supports, with a `SHA256SUMS` file.\n\nThe npm package stays. Its `wetty` command runs the same Rust code as the program, so flags, the config file and environment variables are handled in one place. The JavaScript API (`start()`, `close()`, `wait()`, `getLogger()` and the types) is unchanged. `json5` and `yargs` are no longer dependencies.\n\n| Crate | What it is |\n| --- | --- |\n| `crates/server` | The server, with no Node.js or command-line code |\n| `crates/cli` | The `wetty` command: flags, config file and signals |\n| `crates/wetty` | The standalone program: the command with the client embedded |\n| `crates/node` | The Node.js bindings: the npm command and the JavaScript API |\n\n## Container images\n\n| Tags | Contents |\n| --- | --- |\n| `latest`, `\u003cversion\u003e` | Alpine and the `wetty` program, without Node.js: 24 MB instead of 187 MB on arm64 |\n| `latest-node`, `\u003cversion\u003e-node` | The npm package on Node.js, laid out as the image was before |\n\nFlags, environment variables and the working directory are the same in both. Use a `-node` tag if you run `node ./build/main.js` yourself, or build on the image and need Node.js, npm or the `node` user.\n\n## What users may notice\n\n- Unknown flags are still ignored, but now log a warning, with the flag they look like if there is one.\n- Startup errors go to stderr as plain text, not to stdout as JSON. A malformed flag exits with 2.\n- Setting only one of the SSL key and certificate is refused. Before, WeTTY served plain HTTP.\n- SSL flags win over the config file, like every other flag.\n- Ctrl-C closes terminals cleanly; a second one stops at once. Both also work while WeTTY is starting.\n- When a flag that takes one value is repeated, the last one counts.\n\nThe `--sshHost` and `--no-force-ssh` spellings still work.\n\n## Docs\n\nThe README, service guide and A to Z guide recommend the program, and npm for the JavaScript API or for people who prefer it. The Docker guide covers the `-node` tags.\n\n**The download links don't work until the first release with this change**, because older releases have no archives. Release soon after merging.\n\n## Releases\n\n- The archives are attached some minutes after the release is published, once they have built.\n- The two container images are built and published separately, so one failing doesn't hold up the other.\n- To rerun a release for a tag older than this change, turn off the new `publish_binaries` input. It skips the archives and the `-node` image, which those tags can't build.\n\n## Testing\n\n- 356 Rust tests and 238 npm tests pass, with clippy, ESLint and the minimum Rust version check.\n- The program was cross-built locally for all 10 platforms during development. The macOS arm64 one ran with no Node.js on `PATH`.\n- Both container images were run on arm64: they served the page and client files, read a mounted config file, ran a terminal session and stopped cleanly. `start()` also works in the Node.js one. CI builds both for all four image platforms.\n- The release workflow hasn't run: attaching the archives and publishing the images are untested until the next release.\n"
     }
   ]
 }
